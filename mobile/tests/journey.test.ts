@@ -117,3 +117,23 @@ test("kana gate: every word uses only kana taught by the end of its chapter", ()
     }
   }
 });
+
+test("stories: lines with a speaker say who, and a different voice only goes with a speaker", () => {
+  let labelled = 0;
+  for (const f of ["hsk1", "hsk2", "hsk3", "n5", "n4", "n3", "sl_a1"]) {
+    const d = JSON.parse(readFileSync(new URL(`../../app/data/stories/${f}.json`, import.meta.url), "utf8"));
+    for (const st of d.stories) {
+      for (const s of st.sentences) {
+        if (s.voice) assert.ok(s.who, `${st.id}: a voice without a speaker`);
+        if (s.who) {
+          labelled++;
+          assert.ok(typeof s.who === "string" && s.who.length <= 20, `${st.id}: speaker name`);
+          assert.ok(!s.voice || s.voice === "m", `${st.id}: voice is m or absent`);
+        }
+        // A line with two quoted speakers is two sentences.
+        assert.ok(!/」「/.test(s.text), `${st.id}: two speakers in one line: ${s.text}`);
+      }
+    }
+  }
+  assert.ok(labelled >= 90, `speakers labelled: ${labelled}`);
+});

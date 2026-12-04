@@ -131,7 +131,9 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Waiter",
+     "voice": "m"
     },
     {
      "text": "Ana reče: »Kavo z mlekom, prosim.«",
@@ -217,7 +219,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Ana"
     },
     {
      "text": "Luka je lačen.",
@@ -385,7 +388,9 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Luka",
+     "voice": "m"
     },
     {
      "text": "Kava in torta sta dobri, pa tudi poceni.",
@@ -1185,7 +1190,9 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Peter",
+     "voice": "m"
     },
     {
      "text": "»Dva evra,« reče prodajalec.",
@@ -1246,7 +1253,9 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Seller",
+     "voice": "m"
     },
     {
      "text": "Peter plača z gotovino.",
@@ -1728,7 +1737,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Friend"
     },
     {
      "text": "»Potem greva jutri na sprehod!«",
@@ -1794,7 +1804,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Nina"
     }
    ],
    "questions": [
@@ -2989,7 +3000,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Doctor"
     },
     {
      "text": "»Glava in grlo. Zelo sem utrujen.«",
@@ -3070,7 +3082,9 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Marko",
+     "voice": "m"
     },
     {
      "text": "Zdravnica mu da zdravilo.",
@@ -3182,7 +3196,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Doctor"
     }
    ],
    "questions": [
@@ -3512,7 +3527,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Everyone"
     },
     {
      "text": "Eva je zelo vesela, plešejo in pojejo do polnoči.",
@@ -3714,7 +3730,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Maja"
     },
     {
      "text": "Jaz sem vaša soseda.",
@@ -3760,7 +3777,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Maja"
     },
     {
      "text": "Zdravo, Maja, dobrodošli!",
@@ -3806,7 +3824,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Host"
     },
     {
      "text": "To je moj mož Tim in to je moja hči Ana.",
@@ -3922,7 +3941,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Host"
     },
     {
      "text": "Ana je še otrok.",
@@ -3968,7 +3988,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Host"
     },
     {
      "text": "Tudi moja mama in moj oče sta tukaj.",
@@ -4054,7 +4075,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Host"
     },
     {
      "text": "Ali je to vaša družina?",
@@ -4110,7 +4132,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Maja"
     },
     {
      "text": "Ja, to je naša družina.",
@@ -4171,7 +4194,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Host"
     },
     {
      "text": "Hvala in nasvidenje!",
@@ -4207,7 +4231,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Maja"
     }
    ],
    "questions": [
@@ -4659,7 +4684,9 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Brother",
+     "voice": "m"
     },
     {
      "text": "Ja, ja. Vedno kmalu!",
@@ -4715,7 +4742,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Sister"
     }
    ],
    "questions": [
@@ -5435,7 +5463,9 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Tim",
+     "voice": "m"
     },
     {
      "text": "Pošta je blizu, naravnost do trga in levo.",
@@ -5526,7 +5556,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Passer-by"
     },
     {
      "text": "Pa banka?",
@@ -5552,7 +5583,9 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Tim",
+     "voice": "m"
     },
     {
      "text": "Banka je desno, pri cerkvi.",
@@ -5613,7 +5646,8 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Passer-by"
     },
     {
      "text": "Hvala! In avtobusna postaja?",
@@ -5664,7 +5698,9 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Tim",
+     "voice": "m"
     },
     {
      "text": "Postaja je daleč. Tukaj je taksi.",
@@ -5735,7 +5771,9 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Taxi driver",
+     "voice": "m"
     },
     {
      "text": "Ne, hvala. Moje kolo je tukaj!",
@@ -5811,7 +5849,9 @@
        "",
        ""
       ]
-     ]
+     ],
+     "who": "Tim",
+     "voice": "m"
     }
    ],
    "questions": [

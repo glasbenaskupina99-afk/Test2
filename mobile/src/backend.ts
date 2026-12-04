@@ -976,6 +976,7 @@ function loadStories(section) {
         st.title_en = ov[`${st.id}|title`] || st.title_en;
         st.sentences.forEach((x, i) => {
           x.en = ov[`${st.id}|s${i}`] || x.en;
+          if (x.who) x.who = ov[`who|${x.who}`] || x.who;
           for (const t of x.tokens || []) if (t[2]) t[2] = ov[`tok|${t[2]}`] || t[2];
         });
         (st.questions || []).forEach((q, i) => {

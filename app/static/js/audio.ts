@@ -204,7 +204,7 @@ async function playSlice(slice: ArrayBuffer, rate: number, myId: number): Promis
   }
 }
 
-async function speakNeural(text: string, lang: string, rate: number, myId: number): Promise<"handled" | "missing"> {
+async function speakNeural(text: string, lang: string, rate: number, myId: number, voice = ""): Promise<"handled" | "missing"> {
   if (typeof navigator !== "undefined" && navigator.webdriver) return "missing";
   const key = normAudioKey(text);
   if (!key) return "handled";
@@ -214,7 +214,8 @@ async function speakNeural(text: string, lang: string, rate: number, myId: numbe
   const pack = await loadPack(code);
   if (myId !== speakId) return "handled";
   if (pack) {
-    const slice = pack.index[key] || pack.index[stripAudioPunct(key)];
+    // A speaker with another voice ("m" = male) has their own clip, "m|text"; without one the standard voice reads it.
+    const slice = (voice && (pack.index[`${voice}|${key}`] || pack.index[`${voice}|${stripAudioPunct(key)}`])) || pack.index[key] || pack.index[stripAudioPunct(key)];
     if (slice) {
       const [off, len] = slice;
       await playSlice(pack.bin.slice(off, off + len), rate, myId);
@@ -233,7 +234,7 @@ export function stopSpeaking() {
   if ("speechSynthesis" in window) speechSynthesis.cancel();
 }
 
-export async function speak(text, { slow = false } = {}) {
+export async function speak(text, { slow = false, voice = "" }: { slow?: boolean; voice?: string } = {}) {
   const raw = String(text || "").trim();
   if (!raw) return;
   stopSpeaking();
@@ -241,7 +242,7 @@ export async function speak(text, { slow = false } = {}) {
   const rate0 = Number(state.settings?.tts_rate || 0.8);
   const rate = slow ? Math.max(0.4, rate0 - 0.35) : rate0;
   const lang = T.speechLang();
-  const status = await speakNeural(raw, lang, rate, myId);
+  const status = await speakNeural(raw, lang, rate, myId, voice);
   if (status !== "missing" || myId !== speakId) return;
   warnNoVoice();
   if (native()?.speak) return native().speak(raw, rate, lang).catch(() => {});

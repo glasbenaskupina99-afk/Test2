@@ -704,6 +704,26 @@ test("grammar: a rule missed twice comes back soon, shows as weak in the book, a
   if (next) assert.equal(next.earlier[0].id, a, "the weak rule is the first to come back");
 });
 
+test("stories: who speaks is shown next to the line", async () => {
+  const { page, api } = await fresh();
+  await start(page);
+  await page.click(".tut-top .link-btn");
+  const id = edition === "heritage" ? "sl-s1" : "zh1-s2";
+  const st = await api(`/api/stories/${id}`);
+  const spoken = st.sentences.filter((x: any) => x.who);
+  assert.ok(spoken.length >= 1, "a line has a speaker");
+  const m = spoken.find((x: any) => x.voice === "m");
+  assert.ok(m, "a man's line carries the male voice");
+  const words = await api("/api/words");
+  await api("/api/learn/complete", { method: "POST", body: { word_ids: words.slice(0, 80).map((w: any) => w.id), xp: 0 } });
+  await go(page, "#/", ".home-head");
+  await page.locator(".tile", { hasText: "Listen" }).first().click();
+  await page.locator(".mode-opt", { hasText: "Stories" }).click();
+  await page.locator(".story-item", { hasText: st.title }).first().click();
+  await page.waitForSelector(".story-reader .st-who");
+  assert.equal(await page.locator(".story-reader .st-who").first().innerText(), spoken[0].who);
+});
+
 test("stories: tap a word for its meaning, then a short quiz", async () => {
   const { page, errors, api } = await fresh();
   await start(page);

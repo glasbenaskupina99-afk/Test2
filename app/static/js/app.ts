@@ -752,17 +752,20 @@ async function storyReader(id) {
     stopAuto();
     speak(tok.t);
   };
+  // Who is speaking: a name tag in a colour of their own (the order they first appear in).
+  const speakers = [...new Set(st.sentences.map((x) => x.who).filter(Boolean))];
   const sentences = st.sentences.map((x) => {
     const en = h("button", { class: "g-en-reveal small", onclick: () => en.replaceWith(h("div", { class: "st-en small" }, x.en)) }, "👁 Translation");
     return h(
       "div",
-      { class: "st-sent" },
+      { class: "st-sent" + (x.who ? ` st-speaker st-c${speakers.indexOf(x.who) % 4}` : "") },
+      x.who ? h("div", { class: "st-who" }, x.who) : null,
       h(
         "p",
         { class: "st-text hz" },
         x.tokens.map((tok) => (tok.punct ? h("span", {}, tok.t) : h("span", { class: "tok" + (tok.word_id && !tok.learned ? " new" : "") + (!tok.word_id ? " out" : ""), onclick: (e) => showWord(tok, e.currentTarget) }, tok.t)))
       ),
-      h("div", { class: "row", style: { alignItems: "center", gap: "8px" } }, iconBtn("speaker", "speaker sm", () => { stopAuto(); speak(x.text); }, "Listen"), en)
+      h("div", { class: "row", style: { alignItems: "center", gap: "8px" } }, iconBtn("speaker", "speaker sm", () => { stopAuto(); speak(x.text, { voice: x.voice }); }, "Listen"), en)
     );
   });
   let playing = false;
@@ -784,7 +787,7 @@ async function storyReader(id) {
         if (!playing) return stopSpeaking();
         for (const x of st.sentences) {
           if (!playing || mine !== run) return;
-          await speak(x.text);
+          await speak(x.text, { voice: x.voice });
           await new Promise((r) => setTimeout(r, 350));
         }
         if (mine !== run) return;

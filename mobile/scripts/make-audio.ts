@@ -18,11 +18,18 @@ const DATA = join(ROOT, "app", "data");
 const CACHE = join(ROOT, "mobile", ".audio-cache");
 const read = (p: string) => JSON.parse(readFileSync(join(DATA, p), "utf8"));
 
-const VOICES: Record<string, { voice: string; lang: string }> = {
-  sl: { voice: "sl-SI-PetraNeural", lang: "sl-SI" },
-  zh: { voice: "zh-CN-XiaoxiaoNeural", lang: "zh-CN" },
-  ja: { voice: "ja-JP-NanamiNeural", lang: "ja-JP" },
+const VOICES: Record<string, { voice: string; lang: string; male: string }> = {
+  sl: { voice: "sl-SI-PetraNeural", lang: "sl-SI", male: "sl-SI-RokNeural" },
+  zh: { voice: "zh-CN-XiaoxiaoNeural", lang: "zh-CN", male: "zh-CN-YunxiNeural" },
+  ja: { voice: "ja-JP-NanamiNeural", lang: "ja-JP", male: "ja-JP-KeitaNeural" },
 };
+const STORY_FILES: Record<string, string[]> = { sl: ["sl_a1"], zh: ["hsk1", "hsk2", "hsk3"], ja: ["n5", "n4", "n3"] };
+/** Story lines that have a speaker: read in the speaker's voice (men: the male voice, stored as "m|text"). */
+function dialogue(lang: string): { text: string; male: boolean }[] {
+  const out: { text: string; male: boolean }[] = [];
+  for (const f of STORY_FILES[lang] || []) for (const st of read(`stories/${f}.json`).stories) for (const s of st.sentences) if (s.who) out.push({ text: s.text, male: s.voice === "m" });
+  return out;
+}
 const FORMAT = "audio-24khz-48kbitrate-mono-mp3";
 
 /** The key the app looks a text up by (audio.ts: normAudioKey + stripAudioPunct). */
@@ -64,21 +71,23 @@ function texts(lang: string): string[] {
     for (const f of ["japanese_kana.json", "japanese_n5.json"]) for (const u of read(f).units) for (const w of u.words) add(w[0]);
     for (const ws of Object.values<any>(read("kana_gate.json"))) for (const w of ws) add(w[0]); // kana gate words
   }
+  // Lines with a speaker are read aloud in every language (sl stories are covered above).
+  for (const d of dialogue(lang)) add(d.text);
   // Everything the current pack already covers stays covered.
   const old = join(DATA, "audio", `${lang}.json`);
-  if (existsSync(old)) for (const k of Object.keys(JSON.parse(readFileSync(old, "utf8")))) add(k);
+  if (existsSync(old)) for (const k of Object.keys(JSON.parse(readFileSync(old, "utf8")))) if (!k.startsWith("m|")) add(k);
   return [...out].sort();
 }
 
 const esc = (t: string) => t.replace(/[<>&'"]/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", "'": "&apos;", '"': "&quot;" })[c]!);
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-async function synthesize(text: string, lang: string): Promise<Buffer> {
+async function synthesize(text: string, lang: string, voiceName?: string): Promise<Buffer> {
   const key = process.env.AZURE_SPEECH_KEY;
   const region = process.env.AZURE_SPEECH_REGION;
   if (!key || !region) throw new Error("Set AZURE_SPEECH_KEY and AZURE_SPEECH_REGION (e.g. westeurope)");
   const v = VOICES[lang];
-  const ssml = `<speak version="1.0" xml:lang="${v.lang}"><voice name="${v.voice}">${esc(text)}</voice></speak>`;
+  const ssml = `<speak version="1.0" xml:lang="${v.lang}"><voice name="${voiceName || v.voice}">${esc(text)}</voice></speak>`;
   for (let attempt = 0; ; attempt++) {
     const r = await fetch(`https://${region}.tts.speech.microsoft.com/cognitiveservices/v1`, {
       method: "POST",
@@ -114,13 +123,18 @@ async function main() {
   }
   const dir = join(CACHE, lang);
   mkdirSync(dir, { recursive: true });
-  const file = (t: string) => join(dir, createHash("sha1").update(`${VOICES[lang].voice}|${FORMAT}|${t}`).digest("hex") + ".mp3");
+  // Men's lines get a second clip in the male voice, stored under "m|text".
+  if (!sample) for (const d of dialogue(lang)) if (d.male && hasLetters(audioKey(d.text))) list.push("m|" + audioKey(d.text));
+  list = [...new Set(list)];
+  const voiceOf = (t: string) => (t.startsWith("m|") ? VOICES[lang].male : VOICES[lang].voice);
+  const plain = (t: string) => (t.startsWith("m|") ? t.slice(2) : t);
+  const file = (t: string) => join(dir, createHash("sha1").update(`${voiceOf(t)}|${FORMAT}|${plain(t)}`).digest("hex") + ".mp3");
   const todo = list.filter((t) => !existsSync(file(t)));
   const chars = todo.reduce((n, t) => n + t.length, 0);
   console.log(`${lang}: ${list.length} texts, ${todo.length} to synthesize (${chars} characters)`);
   let done = 0;
   for (const t of todo) {
-    writeFileSync(file(t), await synthesize(t, lang));
+    writeFileSync(file(t), await synthesize(plain(t), lang, voiceOf(t)));
     if (++done % 25 === 0 || done === todo.length) console.log(`  ${done}/${todo.length}`);
     await sleep(Number(process.env.AZURE_DELAY_MS || 250));
   }

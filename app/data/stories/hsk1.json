@@ -3545,6 +3545,2117 @@
      "answer": 3
     }
    ]
+  },
+  {
+   "id": "zh1-c1",
+   "chapter": 0,
+   "title": "初次见面",
+   "title_en": "Meeting for the first time",
+   "sentences": [
+    {
+     "text": "早，王先生！",
+     "en": "Good morning, Mr. Wang!",
+     "tokens": [
+      [
+       "早",
+       "zǎo",
+       "early"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "王",
+       "Wáng",
+       "Wang (name)"
+      ],
+      [
+       "先生",
+       "xiān sheng",
+       "Mr.; sir"
+      ],
+      [
+       "！",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "早，李小姐！请进，请坐。",
+     "en": "Good morning, Miss Li! Please come in, please sit down.",
+     "tokens": [
+      [
+       "早",
+       "zǎo",
+       "early"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "李",
+       "Lǐ",
+       "Li (name)"
+      ],
+      [
+       "小姐",
+       "xiǎo jiě",
+       "Miss; young lady"
+      ],
+      [
+       "！",
+       "",
+       ""
+      ],
+      [
+       "请进",
+       "qǐng jìn",
+       "please come in"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "请坐",
+       "qǐng zuò",
+       "please sit down"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "谢谢！请问，您叫什么名字？",
+     "en": "Thank you! Excuse me, what is your name?",
+     "tokens": [
+      [
+       "谢谢",
+       "xiè xie",
+       "thank you"
+      ],
+      [
+       "！",
+       "",
+       ""
+      ],
+      [
+       "请问",
+       "qǐng wèn",
+       "excuse me, may I ask"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "您",
+       "nín",
+       "you (polite)"
+      ],
+      [
+       "叫",
+       "jiào",
+       "to be called; to call"
+      ],
+      [
+       "什么",
+       "shén me",
+       "what"
+      ],
+      [
+       "名字",
+       "míng zi",
+       "name"
+      ],
+      [
+       "？",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "对不起，我不认识您的家人。",
+     "en": "Sorry, I don't know your family.",
+     "tokens": [
+      [
+       "对不起",
+       "duì bu qǐ",
+       "sorry"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "不",
+       "bù",
+       "not; no"
+      ],
+      [
+       "认识",
+       "rèn shi",
+       "to know (someone); to recognize"
+      ],
+      [
+       "您",
+       "nín",
+       "you (polite)"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "家人",
+       "jiā rén",
+       "family members"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "没关系，我来介绍：他是我哥哥，她是我姐姐。",
+     "en": "It doesn't matter, let me introduce them: he is my older brother, she is my older sister.",
+     "tokens": [
+      [
+       "没关系",
+       "méi guān xi",
+       "it doesn't matter; no problem"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "来",
+       "lái",
+       "to come"
+      ],
+      [
+       "介绍",
+       "jiè shào",
+       "to introduce"
+      ],
+      [
+       "：",
+       "",
+       ""
+      ],
+      [
+       "他",
+       "tā",
+       "he; him"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "哥哥",
+       "gē ge",
+       "older brother"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "她",
+       "tā",
+       "she; her"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "姐姐",
+       "jiě jie",
+       "older sister"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "谢谢，不客气，再见！",
+     "en": "Thank you, you're welcome, goodbye!",
+     "tokens": [
+      [
+       "谢谢",
+       "xiè xie",
+       "thank you"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "不客气",
+       "bú kè qi",
+       "you're welcome"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "再见",
+       "zài jiàn",
+       "goodbye"
+      ],
+      [
+       "！",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who does Mr. Wang ask to come in and sit down?",
+     "options": [
+      "His brother",
+      "Miss Li",
+      "His mother",
+      "A teacher"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who does Mr. Wang introduce?",
+     "options": [
+      "His brother and sister",
+      "His mother and father",
+      "His son and daughter",
+      "His grandparents"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do they say at the end?",
+     "options": [
+      "Sorry",
+      "Excuse me",
+      "Goodbye",
+      "Please come in"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "zh1-c2",
+   "chapter": 1,
+   "title": "朋友的生日",
+   "title_en": "A friend's birthday",
+   "sentences": [
+    {
+     "text": "今天几月几号？",
+     "en": "What month and day is it today?",
+     "tokens": [
+      [
+       "今天",
+       "jīn tiān",
+       "today"
+      ],
+      [
+       "几",
+       "jǐ",
+       "how many (small numbers); several"
+      ],
+      [
+       "月",
+       "yuè",
+       "month; moon"
+      ],
+      [
+       "几",
+       "jǐ",
+       "how many (small numbers); several"
+      ],
+      [
+       "号",
+       "hào",
+       "day of month; number"
+      ],
+      [
+       "？",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "今天五月五号，明天五月六号。",
+     "en": "Today is May 5th, tomorrow is May 6th.",
+     "tokens": [
+      [
+       "今天",
+       "jīn tiān",
+       "today"
+      ],
+      [
+       "五",
+       "wǔ",
+       "five"
+      ],
+      [
+       "月",
+       "yuè",
+       "month; moon"
+      ],
+      [
+       "五",
+       "wǔ",
+       "five"
+      ],
+      [
+       "号",
+       "hào",
+       "day of month; number"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "明天",
+       "míng tiān",
+       "tomorrow"
+      ],
+      [
+       "五",
+       "wǔ",
+       "five"
+      ],
+      [
+       "月",
+       "yuè",
+       "month; moon"
+      ],
+      [
+       "六",
+       "liù",
+       "six"
+      ],
+      [
+       "号",
+       "hào",
+       "day of month; number"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "明天是我朋友的生日。",
+     "en": "Tomorrow is my friend's birthday.",
+     "tokens": [
+      [
+       "明天",
+       "míng tiān",
+       "tomorrow"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "朋友",
+       "péng you",
+       "friend"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "生日",
+       "shēng rì",
+       "birthday"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "她是女孩儿，我们是好朋友。",
+     "en": "She is a girl, and we are good friends.",
+     "tokens": [
+      [
+       "她",
+       "tā",
+       "she; her"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "女孩儿",
+       "nǚ háir",
+       "girl"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "好朋友",
+       "hǎo péng you",
+       "good friend"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "明天我去她家，你呢？",
+     "en": "Tomorrow I'm going to her home, how about you?",
+     "tokens": [
+      [
+       "明天",
+       "míng tiān",
+       "tomorrow"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "去",
+       "qù",
+       "to go"
+      ],
+      [
+       "她",
+       "tā",
+       "she; her"
+      ],
+      [
+       "家",
+       "jiā",
+       "home; family"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "你",
+       "nǐ",
+       "you"
+      ],
+      [
+       "呢",
+       "ne",
+       "particle (and you? / what about?)"
+      ],
+      [
+       "？",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我也去！我们明天去吧！",
+     "en": "I'm going too! Let's go tomorrow!",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "去",
+       "qù",
+       "to go"
+      ],
+      [
+       "！",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "明天",
+       "míng tiān",
+       "tomorrow"
+      ],
+      [
+       "去",
+       "qù",
+       "to go"
+      ],
+      [
+       "吧",
+       "ba",
+       "(suggestion particle)"
+      ],
+      [
+       "！",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the date tomorrow?",
+     "options": [
+      "May 5th",
+      "May 6th",
+      "June 5th",
+      "June 6th"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Whose birthday is it tomorrow?",
+     "options": [
+      "The speaker's",
+      "A teacher's",
+      "A friend's",
+      "A brother's"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where are they going tomorrow?",
+     "options": [
+      "To the shop",
+      "To school",
+      "To a restaurant",
+      "To her home"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "zh1-c3",
+   "chapter": 2,
+   "title": "早饭和晚饭",
+   "title_en": "Breakfast and dinner",
+   "sentences": [
+    {
+     "text": "早上七点，我在家吃早饭。",
+     "en": "At seven in the morning I eat breakfast at home.",
+     "tokens": [
+      [
+       "早上",
+       "zǎo shang",
+       "early morning"
+      ],
+      [
+       "七",
+       "qī",
+       "seven"
+      ],
+      [
+       "点",
+       "diǎn",
+       "o'clock; a little"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "在家",
+       "zài jiā",
+       "to be at home"
+      ],
+      [
+       "吃",
+       "chī",
+       "to eat"
+      ],
+      [
+       "早饭",
+       "zǎo fàn",
+       "breakfast"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我吃面包和鸡蛋，喝牛奶。",
+     "en": "I eat bread and eggs and drink milk.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "吃",
+       "chī",
+       "to eat"
+      ],
+      [
+       "面包",
+       "miàn bāo",
+       "bread"
+      ],
+      [
+       "和",
+       "hé",
+       "and; with"
+      ],
+      [
+       "鸡蛋",
+       "jī dàn",
+       "egg"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "喝",
+       "hē",
+       "to drink"
+      ],
+      [
+       "牛奶",
+       "niú nǎi",
+       "milk"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "妈妈吃包子，喝茶。",
+     "en": "Mom eats steamed buns and drinks tea.",
+     "tokens": [
+      [
+       "妈妈",
+       "mā ma",
+       "mom; mother"
+      ],
+      [
+       "吃",
+       "chī",
+       "to eat"
+      ],
+      [
+       "包子",
+       "bāo zi",
+       "steamed stuffed bun"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "喝",
+       "hē",
+       "to drink"
+      ],
+      [
+       "茶",
+       "chá",
+       "tea"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "中午十二点，我们吃午饭。",
+     "en": "At twelve noon we eat lunch.",
+     "tokens": [
+      [
+       "中午",
+       "zhōng wǔ",
+       "noon"
+      ],
+      [
+       "十",
+       "shí",
+       "ten"
+      ],
+      [
+       "二",
+       "èr",
+       "two"
+      ],
+      [
+       "点",
+       "diǎn",
+       "o'clock; a little"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "吃",
+       "chī",
+       "to eat"
+      ],
+      [
+       "午饭",
+       "wǔ fàn",
+       "lunch"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我很饿，米饭很好吃。",
+     "en": "I am very hungry, and the rice is delicious.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "饿",
+       "è",
+       "hungry"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "米饭",
+       "mǐ fàn",
+       "cooked rice"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "好吃",
+       "hǎo chī",
+       "tasty; delicious"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "晚上六点半，我们回家吃晚饭。",
+     "en": "At half past six in the evening we go home for dinner.",
+     "tokens": [
+      [
+       "晚上",
+       "wǎn shang",
+       "evening"
+      ],
+      [
+       "六",
+       "liù",
+       "six"
+      ],
+      [
+       "点",
+       "diǎn",
+       "o'clock; a little"
+      ],
+      [
+       "半",
+       "bàn",
+       "half"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "回家",
+       "huí jiā",
+       "to go home"
+      ],
+      [
+       "吃",
+       "chī",
+       "to eat"
+      ],
+      [
+       "晚饭",
+       "wǎn fàn",
+       "dinner"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "When does the speaker eat breakfast?",
+     "options": [
+      "At six",
+      "At seven",
+      "At eight",
+      "At twelve"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Mom eat?",
+     "options": [
+      "Bread",
+      "Eggs",
+      "Steamed buns",
+      "Noodles"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When do they eat dinner?",
+     "options": [
+      "At 6:30 in the evening",
+      "At noon",
+      "At 7 in the morning",
+      "At 8:30 in the evening"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "zh1-c4",
+   "chapter": 3,
+   "title": "汉语课",
+   "title_en": "Chinese class",
+   "sentences": [
+    {
+     "text": "王老师教我们汉语。",
+     "en": "Teacher Wang teaches us Chinese.",
+     "tokens": [
+      [
+       "王",
+       "Wáng",
+       "Wang (name)"
+      ],
+      [
+       "老师",
+       "lǎo shī",
+       "teacher"
+      ],
+      [
+       "教",
+       "jiāo",
+       "to teach"
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "汉语",
+       "hàn yǔ",
+       "Chinese (language)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我是大学生，今天上午有汉语课。",
+     "en": "I am a university student, and this morning I have a Chinese class.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "大学生",
+       "dà xué shēng",
+       "college student"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "今天",
+       "jīn tiān",
+       "today"
+      ],
+      [
+       "上午",
+       "shàng wǔ",
+       "morning (before noon)"
+      ],
+      [
+       "有",
+       "yǒu",
+       "to have; there is"
+      ],
+      [
+       "汉语",
+       "hàn yǔ",
+       "Chinese (language)"
+      ],
+      [
+       "课",
+       "kè",
+       "class; lesson"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "老师问：“这个字怎么写？”",
+     "en": "The teacher asks: “How do you write this character?”",
+     "tokens": [
+      [
+       "老师",
+       "lǎo shī",
+       "teacher"
+      ],
+      [
+       "问",
+       "wèn",
+       "to ask"
+      ],
+      [
+       "：",
+       "",
+       ""
+      ],
+      [
+       "“",
+       "",
+       ""
+      ],
+      [
+       "这个",
+       "zhè ge",
+       "this"
+      ],
+      [
+       "字",
+       "zì",
+       "character; word (written)"
+      ],
+      [
+       "怎么",
+       "zěn me",
+       "how; why"
+      ],
+      [
+       "写",
+       "xiě",
+       "to write"
+      ],
+      [
+       "？",
+       "",
+       ""
+      ],
+      [
+       "”",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "同学说：“我不明白。”",
+     "en": "A classmate says: “I don't understand.”",
+     "tokens": [
+      [
+       "同学",
+       "tóng xué",
+       "classmate"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "：",
+       "",
+       ""
+      ],
+      [
+       "“",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "不",
+       "bù",
+       "not; no"
+      ],
+      [
+       "明白",
+       "míng bai",
+       "to understand; clear"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "”",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "老师告诉我们，我们写汉字，读课文。",
+     "en": "The teacher tells us, and we write characters and read the text.",
+     "tokens": [
+      [
+       "老师",
+       "lǎo shī",
+       "teacher"
+      ],
+      [
+       "告诉",
+       "gào su",
+       "to tell"
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "写",
+       "xiě",
+       "to write"
+      ],
+      [
+       "汉字",
+       "hàn zì",
+       "Chinese character"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "读",
+       "dú",
+       "to read (aloud); to study"
+      ],
+      [
+       "课文",
+       "kè wén",
+       "text (lesson)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "下课了，同学们都很累。",
+     "en": "Class is over, and the classmates are all very tired.",
+     "tokens": [
+      [
+       "下课",
+       "xià kè",
+       "class is over"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "同学们",
+       "tóng xué men",
+       "classmates"
+      ],
+      [
+       "都",
+       "dōu",
+       "all; both"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "累",
+       "lèi",
+       "tired"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who teaches the class?",
+     "options": [
+      "A doctor",
+      "Teacher Wang",
+      "A classmate",
+      "Mom"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the classmate say?",
+     "options": [
+      "I am hungry",
+      "I am tired",
+      "I don't understand",
+      "I am sick"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How do the classmates feel after class?",
+     "options": [
+      "Tired",
+      "Angry",
+      "Hungry",
+      "Happy"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "zh1-c5",
+   "chapter": 4,
+   "title": "去图书馆",
+   "title_en": "To the library",
+   "sentences": [
+    {
+     "text": "星期天早上，我七点起床。",
+     "en": "On Sunday morning I get up at seven.",
+     "tokens": [
+      [
+       "星期天",
+       "xīng qī tiān",
+       "Sunday"
+      ],
+      [
+       "早上",
+       "zǎo shang",
+       "early morning"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "七",
+       "qī",
+       "seven"
+      ],
+      [
+       "点",
+       "diǎn",
+       "o'clock; a little"
+      ],
+      [
+       "起床",
+       "qǐ chuáng",
+       "to get up"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我穿好衣服，拿上手机和书包。",
+     "en": "I put on my clothes and take my phone and schoolbag.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "穿",
+       "chuān",
+       "to wear; to put on"
+      ],
+      [
+       "好",
+       "hǎo",
+       "good; well"
+      ],
+      [
+       "衣服",
+       "yī fu",
+       "clothes"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "拿",
+       "ná",
+       "to take; to hold"
+      ],
+      [
+       "上",
+       "shàng",
+       "up; on; above"
+      ],
+      [
+       "手机",
+       "shǒu jī",
+       "mobile phone"
+      ],
+      [
+       "和",
+       "hé",
+       "and; with"
+      ],
+      [
+       "书包",
+       "shū bāo",
+       "schoolbag"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "图书馆在路口的左边，我坐汽车去。",
+     "en": "The library is on the left side of the intersection, and I go by bus.",
+     "tokens": [
+      [
+       "图书馆",
+       "tú shū guǎn",
+       "library"
+      ],
+      [
+       "在",
+       "zài",
+       "at; in; to be (located)"
+      ],
+      [
+       "路口",
+       "lù kǒu",
+       "intersection"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "左边",
+       "zuǒ bian",
+       "left side"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "坐",
+       "zuò",
+       "to sit; to travel by"
+      ],
+      [
+       "汽车",
+       "qì chē",
+       "car"
+      ],
+      [
+       "去",
+       "qù",
+       "to go"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我下车，找到了图书馆。",
+     "en": "I get off the bus and find the library.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "下车",
+       "xià chē",
+       "to get off (a vehicle)"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "找到",
+       "zhǎo dào",
+       "to find"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "图书馆",
+       "tú shū guǎn",
+       "library"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我坐在电脑旁边，读书，上网。",
+     "en": "I sit next to a computer, read and go online.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "坐",
+       "zuò",
+       "to sit; to travel by"
+      ],
+      [
+       "在",
+       "zài",
+       "at; in; to be (located)"
+      ],
+      [
+       "电脑",
+       "diàn nǎo",
+       "computer"
+      ],
+      [
+       "旁边",
+       "páng biān",
+       "beside; next to"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "读书",
+       "dú shū",
+       "to read; to study"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "上网",
+       "shàng wǎng",
+       "to go online"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "晚上我回家，睡觉前看电视。",
+     "en": "In the evening I go home and watch TV before sleeping.",
+     "tokens": [
+      [
+       "晚上",
+       "wǎn shang",
+       "evening"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "回家",
+       "huí jiā",
+       "to go home"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "睡觉",
+       "shuì jiào",
+       "to sleep"
+      ],
+      [
+       "前",
+       "qián",
+       "front; before"
+      ],
+      [
+       "看",
+       "kàn",
+       "to look; to watch; to read"
+      ],
+      [
+       "电视",
+       "diàn shì",
+       "television"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "When does the speaker get up?",
+     "options": [
+      "At six",
+      "At seven",
+      "At eight",
+      "At nine"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does the speaker get to the library?",
+     "options": [
+      "By train",
+      "By plane",
+      "By bus",
+      "By taxi"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does the speaker sit in the library?",
+     "options": [
+      "Next to a computer",
+      "In front of the door",
+      "Upstairs",
+      "Behind the books"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "zh1-c6",
+   "chapter": 5,
+   "title": "好天气",
+   "title_en": "Nice weather",
+   "sentences": [
+    {
+     "text": "今天天气真好，不冷也不热。",
+     "en": "The weather is really nice today, neither cold nor hot.",
+     "tokens": [
+      [
+       "今天",
+       "jīn tiān",
+       "today"
+      ],
+      [
+       "天气",
+       "tiān qì",
+       "weather"
+      ],
+      [
+       "真",
+       "zhēn",
+       "really; truly"
+      ],
+      [
+       "好",
+       "hǎo",
+       "good; well"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "不",
+       "bù",
+       "not; no"
+      ],
+      [
+       "冷",
+       "lěng",
+       "cold"
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "不",
+       "bù",
+       "not; no"
+      ],
+      [
+       "热",
+       "rè",
+       "hot"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "昨天下雨，风很大。",
+     "en": "Yesterday it rained and the wind was strong.",
+     "tokens": [
+      [
+       "昨天",
+       "zuó tiān",
+       "yesterday"
+      ],
+      [
+       "下雨",
+       "xià yǔ",
+       "to rain"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "风",
+       "fēng",
+       "wind"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "大",
+       "dà",
+       "big; large"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我想去山上，那里的树和花很好看。",
+     "en": "I want to go up the mountain, where the trees and flowers are beautiful.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "想",
+       "xiǎng",
+       "to want; to think; to miss"
+      ],
+      [
+       "去",
+       "qù",
+       "to go"
+      ],
+      [
+       "山",
+       "shān",
+       "mountain"
+      ],
+      [
+       "上",
+       "shàng",
+       "up; on; above"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "那里",
+       "nà li",
+       "there"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "树",
+       "shù",
+       "tree"
+      ],
+      [
+       "和",
+       "hé",
+       "and; with"
+      ],
+      [
+       "花",
+       "huā",
+       "flower; to spend"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "好看",
+       "hǎo kàn",
+       "good-looking"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "山很高，路很远，我走得很慢。",
+     "en": "The mountain is high and the road is far, so I walk slowly.",
+     "tokens": [
+      [
+       "山",
+       "shān",
+       "mountain"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "高",
+       "gāo",
+       "tall; high"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "路",
+       "lù",
+       "road; way"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "远",
+       "yuǎn",
+       "far"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "走",
+       "zǒu",
+       "to walk; to leave"
+      ],
+      [
+       "得",
+       "de",
+       "(complement marker)"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "慢",
+       "màn",
+       "slow"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我很高兴，你呢？",
+     "en": "I am very happy, how about you?",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "高兴",
+       "gāo xìng",
+       "happy; glad"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "你",
+       "nǐ",
+       "you"
+      ],
+      [
+       "呢",
+       "ne",
+       "particle (and you? / what about?)"
+      ],
+      [
+       "？",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我觉得今天很好玩儿，我不会忘记。",
+     "en": "I think today is a lot of fun, and I won't forget it.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "觉得",
+       "jué de",
+       "to think; to feel"
+      ],
+      [
+       "今天",
+       "jīn tiān",
+       "today"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "好玩儿",
+       "hǎo wánr",
+       "fun; interesting"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "不",
+       "bù",
+       "not; no"
+      ],
+      [
+       "会",
+       "huì",
+       "can; know how to; will"
+      ],
+      [
+       "忘记",
+       "wàng jì",
+       "to forget"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was the weather like yesterday?",
+     "options": [
+      "Hot",
+      "Rainy and windy",
+      "Snowy",
+      "Cold"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the speaker want to see?",
+     "options": [
+      "A museum",
+      "Cars",
+      "Trees and flowers",
+      "A movie"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does the speaker feel?",
+     "options": [
+      "Angry",
+      "Tired",
+      "Sad",
+      "Happy"
+     ],
+     "answer": 3
+    }
+   ]
   }
  ]
 }

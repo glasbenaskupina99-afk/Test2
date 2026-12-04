@@ -2924,6 +2924,3700 @@
      "answer": 3
     }
    ]
+  },
+  {
+   "id": "ja5-c1",
+   "chapter": 0,
+   "title": "はじめまして",
+   "title_en": "Nice to meet you",
+   "sentences": [
+    {
+     "text": "はじめまして。私は田中です。",
+     "reading": "はじめまして。わたしはたなかです。",
+     "en": "Nice to meet you. I am Tanaka.",
+     "tokens": [
+      [
+       "はじめまして",
+       "はじめまして",
+       "nice to meet you"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "田中",
+       "たなか",
+       "Tanaka (name)"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "私は学生です。友だちは二人です。",
+     "reading": "わたしはがくせいです。ともだちはふたりです。",
+     "en": "I am a student. I have two friends.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "学生",
+       "がくせい",
+       "student"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "友だち",
+       "ともだち",
+       "friend"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "二人",
+       "ふたり",
+       "two people"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "友だちの名前は山田さんと佐藤さんです。",
+     "reading": "ともだちのなまえはやまださんとさとうさんです。",
+     "en": "My friends' names are Mr. Yamada and Ms. Sato.",
+     "tokens": [
+      [
+       "友だち",
+       "ともだち",
+       "friend"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "名前",
+       "なまえ",
+       "name"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "山田",
+       "やまだ",
+       "Yamada (name)"
+      ],
+      [
+       "さん",
+       "さん",
+       "Mr.; Ms."
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "佐藤",
+       "さとう",
+       "Sato (name)"
+      ],
+      [
+       "さん",
+       "さん",
+       "Mr.; Ms."
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "山田さんは日本人です。佐藤さんも日本人です。",
+     "reading": "やまださんはにほんじんです。さとうさんもにほんじんです。",
+     "en": "Mr. Yamada is Japanese. Ms. Sato is Japanese too.",
+     "tokens": [
+      [
+       "山田",
+       "やまだ",
+       "Yamada (name)"
+      ],
+      [
+       "さん",
+       "さん",
+       "Mr.; Ms."
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "日本人",
+       "にほんじん",
+       "Japanese person"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "佐藤",
+       "さとう",
+       "Sato (name)"
+      ],
+      [
+       "さん",
+       "さん",
+       "Mr.; Ms."
+      ],
+      [
+       "も",
+       "も",
+       "(also)"
+      ],
+      [
+       "日本人",
+       "にほんじん",
+       "Japanese person"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "山田さんのお金は千円です。佐藤さんのお金は五百円です。",
+     "reading": "やまださんのおかねはせんえんです。さとうさんのおかねはごひゃくえんです。",
+     "en": "Mr. Yamada's money is 1,000 yen. Ms. Sato's money is 500 yen.",
+     "tokens": [
+      [
+       "山田",
+       "やまだ",
+       "Yamada (name)"
+      ],
+      [
+       "さん",
+       "さん",
+       "Mr.; Ms."
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "お金",
+       "おかね",
+       "money"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "千円",
+       "せんえん",
+       "1,000 yen"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "佐藤",
+       "さとう",
+       "Sato (name)"
+      ],
+      [
+       "さん",
+       "さん",
+       "Mr.; Ms."
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "お金",
+       "おかね",
+       "money"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "五百円",
+       "ごひゃくえん",
+       "500 yen"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "どうぞよろしくおねがいします。",
+     "reading": "どうぞよろしくおねがいします。",
+     "en": "Pleased to meet you.",
+     "tokens": [
+      [
+       "どうぞよろしく",
+       "どうぞよろしく",
+       "pleased to meet you"
+      ],
+      [
+       "おねがいします",
+       "おねがいします",
+       "please (requesting)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the speaker's job?",
+     "options": [
+      "Teacher",
+      "Student",
+      "Doctor",
+      "Shop clerk"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many friends does the speaker have?",
+     "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How much money does Ms. Sato have?",
+     "options": [
+      "100 yen",
+      "500 yen",
+      "1,000 yen",
+      "10,000 yen"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "ja5-c2",
+   "chapter": 1,
+   "title": "月曜日",
+   "title_en": "Monday",
+   "sentences": [
+    {
+     "text": "今日は月曜日です。",
+     "reading": "きょうはげつようびです。",
+     "en": "Today is Monday.",
+     "tokens": [
+      [
+       "今日",
+       "きょう",
+       "today"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "月曜日",
+       "げつようび",
+       "Monday"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "「いってきます。」「いってらっしゃい。」",
+     "reading": "「いってきます。」「いってらっしゃい。」",
+     "en": "“I'm off.” “Have a good day.”",
+     "tokens": [
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "いってきます",
+       "いってきます",
+       "I'm off; see you later"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "」",
+       "",
+       ""
+      ],
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "いってらっしゃい",
+       "いってらっしゃい",
+       "have a good day; take care"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "」",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "午前は学校です。午後は友だちと本を読みます。",
+     "reading": "ごぜんはがっこうです。ごごはともだちとほんをよみます。",
+     "en": "In the morning it is school. In the afternoon I read a book with a friend.",
+     "tokens": [
+      [
+       "午前",
+       "ごぜん",
+       "morning; a.m."
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "学校",
+       "がっこう",
+       "school"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "午後",
+       "ごご",
+       "afternoon"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "友だち",
+       "ともだち",
+       "friend"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "本",
+       "ほん",
+       "book"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "読みます",
+       "よみます",
+       "to read"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "毎日、一杯のコーヒーを飲みます。",
+     "reading": "まいにち、いっぱいのこーひーをのみます。",
+     "en": "Every day I drink one cup of coffee.",
+     "tokens": [
+      [
+       "毎日",
+       "まいにち",
+       "every day"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "一杯",
+       "いっぱい",
+       "one cup; full"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "コーヒー",
+       "こーひー",
+       "coffee"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "飲みます",
+       "のみます",
+       "to drink"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "「ただいま。」「おかえりなさい。」",
+     "reading": "「ただいま。」「おかえりなさい。」",
+     "en": "“I'm home.” “Welcome home.”",
+     "tokens": [
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "ただいま",
+       "ただいま",
+       "I'm home"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "」",
+       "",
+       ""
+      ],
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "おかえりなさい",
+       "おかえりなさい",
+       "welcome home"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "」",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "明日は火曜日です。はい、時間があります。",
+     "reading": "あしたはかようびです。はい、じかんがあります。",
+     "en": "Tomorrow is Tuesday. Yes, I have time.",
+     "tokens": [
+      [
+       "明日",
+       "あした",
+       "tomorrow"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "火曜日",
+       "かようび",
+       "Tuesday"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "はい",
+       "はい",
+       "yes"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "時間",
+       "じかん",
+       "time"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "あります",
+       "あります",
+       "there are"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What day is it today?",
+     "options": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Friday"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the speaker do in the afternoon?",
+     "options": [
+      "Goes to school",
+      "Sleeps",
+      "Reads a book with a friend",
+      "Buys coffee"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What day is tomorrow?",
+     "options": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Saturday"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "ja5-c3",
+   "chapter": 2,
+   "title": "あれは何ですか",
+   "title_en": "What is that?",
+   "sentences": [
+    {
+     "text": "「これは何ですか。」",
+     "reading": "「これはなにですか。」",
+     "en": "“What is this?”",
+     "tokens": [
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "これ",
+       "これ",
+       "this (one)"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "何",
+       "なに",
+       "what"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "か",
+       "か",
+       "(question)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "」",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "「それは花です。」",
+     "reading": "「それははなです。」",
+     "en": "“That is a flower.”",
+     "tokens": [
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "それ",
+       "それ",
+       "it"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "花",
+       "はな",
+       "flower"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "」",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "「あの山は何ですか。」",
+     "reading": "「あのやまはなにですか。」",
+     "en": "“What is that mountain?”",
+     "tokens": [
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "あの",
+       "あの",
+       "that ~ over there"
+      ],
+      [
+       "山",
+       "やま",
+       "mountain"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "何",
+       "なに",
+       "what"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "か",
+       "か",
+       "(question)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "」",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "「あれは富士山です。」",
+     "reading": "「あれはふじさんです。」",
+     "en": "“That is Mt. Fuji.”",
+     "tokens": [
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "あれ",
+       "あれ",
+       "that (one over there)"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "富士山",
+       "ふじさん",
+       "Mt. Fuji"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "」",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "「今日の天気はどうですか。」",
+     "reading": "「きょうのてんきはどうですか。」",
+     "en": "“How is the weather today?”",
+     "tokens": [
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "今日",
+       "きょう",
+       "today"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "天気",
+       "てんき",
+       "weather"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "どう",
+       "どう",
+       "how"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "か",
+       "か",
+       "(question)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "」",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "「雨です。あなたは元気ですか。」",
+     "reading": "「あめです。あなたはげんきですか。」",
+     "en": "“It is raining. Are you well?”",
+     "tokens": [
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "雨",
+       "あめ",
+       "rain"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "あなた",
+       "あなた",
+       "you"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "元気",
+       "げんき",
+       "healthy"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "か",
+       "か",
+       "(question)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "」",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the first thing the speaker asks about?",
+     "options": [
+      "A flower",
+      "A mountain",
+      "The weather",
+      "The time"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the mountain?",
+     "options": [
+      "Mt. Fuji",
+      "A river",
+      "A tree",
+      "A hill"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the weather today?",
+     "options": [
+      "Sunny",
+      "Rainy",
+      "Snowy",
+      "Windy"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "ja5-c4",
+   "chapter": 3,
+   "title": "駅へ行く",
+   "title_en": "Going to the station",
+   "sentences": [
+    {
+     "text": "四月です。学校は駅の前です。",
+     "reading": "しがつです。がっこうはえきのまえです。",
+     "en": "It is April. The school is in front of the station.",
+     "tokens": [
+      [
+       "四月",
+       "しがつ",
+       "April"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "学校",
+       "がっこう",
+       "school"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "駅",
+       "えき",
+       "station"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "前",
+       "まえ",
+       "front; before"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "私は毎日、駅に行きます。",
+     "reading": "わたしはまいにち、えきにいきます。",
+     "en": "I go to the station every day.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "毎日",
+       "まいにち",
+       "every day"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "駅",
+       "えき",
+       "station"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "行きます",
+       "いきます",
+       "to go"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "駅の右に店があります。",
+     "reading": "えきのみぎにみせがあります。",
+     "en": "There is a shop to the right of the station.",
+     "tokens": [
+      [
+       "駅",
+       "えき",
+       "station"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "右",
+       "みぎ",
+       "right"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "店",
+       "みせ",
+       "shop"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "あります",
+       "あります",
+       "there are"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "店で水を飲みます。",
+     "reading": "みせでみずをのみます。",
+     "en": "I drink water at the shop.",
+     "tokens": [
+      [
+       "店",
+       "みせ",
+       "shop"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "水",
+       "みず",
+       "water"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "飲みます",
+       "のみます",
+       "to drink"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "友だちに会います。",
+     "reading": "ともだちにあいます。",
+     "en": "I meet my friend.",
+     "tokens": [
+      [
+       "友だち",
+       "ともだち",
+       "friend"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "会います",
+       "あいます",
+       "to meet"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "友だちは先生と話します。",
+     "reading": "ともだちはせんせいとはなします。",
+     "en": "My friend talks with the teacher.",
+     "tokens": [
+      [
+       "友だち",
+       "ともだち",
+       "friend"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "先生",
+       "せんせい",
+       "teacher"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "話します",
+       "はなします",
+       "to speak"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the school?",
+     "options": [
+      "Behind the shop",
+      "In front of the station",
+      "Next to the bank",
+      "Far away"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the speaker drink at the shop?",
+     "options": [
+      "Tea",
+      "Coffee",
+      "Water",
+      "Juice"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who does the friend talk with?",
+     "options": [
+      "The speaker",
+      "A teacher",
+      "A shop clerk",
+      "A doctor"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "ja5-c5",
+   "chapter": 4,
+   "title": "週末",
+   "title_en": "The weekend",
+   "sentences": [
+    {
+     "text": "昨日は土曜日でした。",
+     "reading": "きのうはどようびでした。",
+     "en": "Yesterday was Saturday.",
+     "tokens": [
+      [
+       "昨日",
+       "きのう",
+       "yesterday"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "土曜日",
+       "どようび",
+       "Saturday"
+      ],
+      [
+       "でした",
+       "でした",
+       "was"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "今年の誕生日は来月です。",
+     "reading": "ことしのたんじょうびはらいげつです。",
+     "en": "This year my birthday is next month.",
+     "tokens": [
+      [
+       "今年",
+       "ことし",
+       "this year"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "誕生日",
+       "たんじょうび",
+       "birthday"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "来月",
+       "らいげつ",
+       "next month"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "毎朝、私はゆっくり起きます。",
+     "reading": "まいあさ、わたしはゆっくりおきます。",
+     "en": "Every morning I get up slowly.",
+     "tokens": [
+      [
+       "毎朝",
+       "まいあさ",
+       "every morning"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "ゆっくり",
+       "ゆっくり",
+       "leisurely"
+      ],
+      [
+       "起きます",
+       "おきます",
+       "get up"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "週末は、とても時間があります。",
+     "reading": "しゅうまつは、とてもじかんがあります。",
+     "en": "At the weekend I have a lot of time.",
+     "tokens": [
+      [
+       "週末",
+       "しゅうまつ",
+       "weekend"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "とても",
+       "とても",
+       "very"
+      ],
+      [
+       "時間",
+       "じかん",
+       "time"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "あります",
+       "あります",
+       "there are"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "夕方、友だちと一緒に出かけます。",
+     "reading": "ゆうがた、ともだちといっしょにでかけます。",
+     "en": "In the evening I go out together with a friend.",
+     "tokens": [
+      [
+       "夕方",
+       "ゆうがた",
+       "evening"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "友だち",
+       "ともだち",
+       "friend"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "一緒に",
+       "いっしょに",
+       "together"
+      ],
+      [
+       "出かけます",
+       "でかけます",
+       "to go out"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "毎晩、新しい本を読みます。",
+     "reading": "まいばん、あたらしいほんをよみます。",
+     "en": "Every night I read a new book.",
+     "tokens": [
+      [
+       "毎晩",
+       "まいばん",
+       "every night"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "新しい",
+       "あたらしい",
+       "new"
+      ],
+      [
+       "本",
+       "ほん",
+       "book"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "読みます",
+       "よみます",
+       "to read"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What day was yesterday?",
+     "options": [
+      "Friday",
+      "Saturday",
+      "Sunday",
+      "Monday"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When is the speaker's birthday?",
+     "options": [
+      "Next month",
+      "Last month",
+      "Tomorrow",
+      "Next year"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the speaker read every night?",
+     "options": [
+      "A new book",
+      "The news",
+      "A magazine",
+      "A postcard"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ja5-c6",
+   "chapter": 5,
+   "title": "私の家族",
+   "title_en": "My family",
+   "sentences": [
+    {
+     "text": "私の家族は四人です。",
+     "reading": "わたしのかぞくはよにんです。",
+     "en": "There are four people in my family.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "家族",
+       "かぞく",
+       "family"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "四人",
+       "よにん",
+       "four people"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "お父さんは会社に行きます。",
+     "reading": "おとうさんはかいしゃにいきます。",
+     "en": "My father goes to a company.",
+     "tokens": [
+      [
+       "お父さん",
+       "おとうさん",
+       "father (polite)"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "会社",
+       "かいしゃ",
+       "company"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "行きます",
+       "いきます",
+       "to go"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "お母さんは先生です。",
+     "reading": "おかあさんはせんせいです。",
+     "en": "My mother is a teacher.",
+     "tokens": [
+      [
+       "お母さん",
+       "おかあさん",
+       "mother (polite)"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "先生",
+       "せんせい",
+       "teacher"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "お兄さんは大学生です。お姉さんは高校生です。",
+     "reading": "おにいさんはだいがくせいです。おねえさんはこうこうせいです。",
+     "en": "My older brother is a university student. My older sister is a high-school student.",
+     "tokens": [
+      [
+       "お兄さん",
+       "おにいさん",
+       "older brother (polite)"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "大学生",
+       "だいがくせい",
+       "university student"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "お姉さん",
+       "おねえさん",
+       "older sister (polite)"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "高校生",
+       "こうこうせい",
+       "high school student"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "私は日本語と英語を話します。",
+     "reading": "わたしはにほんごとえいごをはなします。",
+     "en": "I speak Japanese and English.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "日本語",
+       "にほんご",
+       "Japanese"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "英語",
+       "えいご",
+       "English (language)"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "話します",
+       "はなします",
+       "to speak"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "家族はみんな元気です。",
+     "reading": "かぞくはみんなげんきです。",
+     "en": "Everyone in the family is well.",
+     "tokens": [
+      [
+       "家族",
+       "かぞく",
+       "family"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "みんな",
+       "みんな",
+       "everyone"
+      ],
+      [
+       "元気",
+       "げんき",
+       "healthy"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many people are in the family?",
+     "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is the speaker's mother?",
+     "options": [
+      "A student",
+      "A teacher",
+      "A doctor",
+      "A company worker"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What languages does the speaker speak?",
+     "options": [
+      "Japanese and English",
+      "Chinese and Japanese",
+      "English and French",
+      "Only Japanese"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ja5-c7",
+   "chapter": 6,
+   "title": "学校の一日",
+   "title_en": "A day at school",
+   "sentences": [
+    {
+     "text": "毎朝六時に起きて、顔を洗います。",
+     "reading": "まいあさろくじにおきて、かおをあらいます。",
+     "en": "Every morning I get up at six and wash my face.",
+     "tokens": [
+      [
+       "毎朝",
+       "まいあさ",
+       "every morning"
+      ],
+      [
+       "六時",
+       "ろくじ",
+       "six o'clock"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "起きて",
+       "おきて",
+       "got up and"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "顔",
+       "かお",
+       "face"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "洗います",
+       "あらいます",
+       "to wash"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "それから学校に行きます。",
+     "reading": "それからがっこうにいきます。",
+     "en": "After that I go to school.",
+     "tokens": [
+      [
+       "それから",
+       "それから",
+       "after that"
+      ],
+      [
+       "学校",
+       "がっこう",
+       "school"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "行きます",
+       "いきます",
+       "to go"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "教室に黒板と机があります。",
+     "reading": "きょうしつにこくばんとつくえがあります。",
+     "en": "In the classroom there is a blackboard and desks.",
+     "tokens": [
+      [
+       "教室",
+       "きょうしつ",
+       "classroom"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "黒板",
+       "こくばん",
+       "blackboard"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "机",
+       "つくえ",
+       "desk"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "あります",
+       "あります",
+       "there are"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "先生は日本語を話します。",
+     "reading": "せんせいはにほんごをはなします。",
+     "en": "The teacher speaks Japanese.",
+     "tokens": [
+      [
+       "先生",
+       "せんせい",
+       "teacher"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "日本語",
+       "にほんご",
+       "Japanese"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "話します",
+       "はなします",
+       "to speak"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "私は鉛筆で平仮名を書きます。",
+     "reading": "わたしはえんぴつでひらがなをかきます。",
+     "en": "I write hiragana with a pencil.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "鉛筆",
+       "えんぴつ",
+       "pencil"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "平仮名",
+       "ひらがな",
+       "hiragana"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "書きます",
+       "かきます",
+       "to write"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "分かりません。教科書を見ます。",
+     "reading": "わかりません。きょうかしょをみます。",
+     "en": "I don't understand. I look at the textbook.",
+     "tokens": [
+      [
+       "分かりません",
+       "わかりません",
+       "to understand"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "教科書",
+       "きょうかしょ",
+       "textbook"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "見ます",
+       "みます",
+       "to see; to watch"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "夜は顔を洗って、寝ます。",
+     "reading": "よるはかおをあらって、ねます。",
+     "en": "At night I wash my face and go to sleep.",
+     "tokens": [
+      [
+       "夜",
+       "よる",
+       "night"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "顔",
+       "かお",
+       "face"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "洗って",
+       "あらって",
+       "to wash"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "寝ます",
+       "ねます",
+       "to sleep; to go to bed"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "When does the speaker get up?",
+     "options": [
+      "At five",
+      "At six",
+      "At seven",
+      "At eight"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the speaker write with a pencil?",
+     "options": [
+      "Hiragana",
+      "Katakana",
+      "Kanji",
+      "Numbers"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the speaker do when they don't understand?",
+     "options": [
+      "Ask a friend",
+      "Look at the textbook",
+      "Go home",
+      "Sleep"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "ja5-c8",
+   "chapter": 7,
+   "title": "カフェで",
+   "title_en": "At the café",
+   "sentences": [
+    {
+     "text": "土曜日に、友だちとカフェに行きます。",
+     "reading": "どようびに、ともだちとかふぇにいきます。",
+     "en": "On Saturday I go to a café with a friend.",
+     "tokens": [
+      [
+       "土曜日",
+       "どようび",
+       "Saturday"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "友だち",
+       "ともだち",
+       "friend"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "カフェ",
+       "かふぇ",
+       "café"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "行きます",
+       "いきます",
+       "to go"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "私はコーヒーを飲みます。友だちはジュースを飲みます。",
+     "reading": "わたしはこーひーをのみます。ともだちはじゅーすをのみます。",
+     "en": "I drink coffee. My friend drinks juice.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "コーヒー",
+       "こーひー",
+       "coffee"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "飲みます",
+       "のみます",
+       "to drink"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "友だち",
+       "ともだち",
+       "friend"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "ジュース",
+       "じゅーす",
+       "juice"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "飲みます",
+       "のみます",
+       "to drink"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "ケーキもひとつ買います。",
+     "reading": "けーきもひとつかいます。",
+     "en": "I also buy one cake.",
+     "tokens": [
+      [
+       "ケーキ",
+       "けーき",
+       "cake"
+      ],
+      [
+       "も",
+       "も",
+       "(also)"
+      ],
+      [
+       "ひとつ",
+       "ひとつ",
+       "one (thing)"
+      ],
+      [
+       "買います",
+       "かいます",
+       "to buy"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "友だちはサラダとスープを頼みます。",
+     "reading": "ともだちはさらだとすーぷをたのみます。",
+     "en": "My friend orders a salad and soup.",
+     "tokens": [
+      [
+       "友だち",
+       "ともだち",
+       "friend"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "サラダ",
+       "さらだ",
+       "salad"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "スープ",
+       "すーぷ",
+       "soup"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "頼みます",
+       "たのみます",
+       "to ask; to request"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "店は駅の近くです。",
+     "reading": "みせはえきのちかくです。",
+     "en": "The shop is near the station.",
+     "tokens": [
+      [
+       "店",
+       "みせ",
+       "shop"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "駅",
+       "えき",
+       "station"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "近く",
+       "ちかく",
+       "near; nearby"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "帰りは電車に乗ります。",
+     "reading": "かえりはでんしゃにのります。",
+     "en": "I go home by train.",
+     "tokens": [
+      [
+       "帰り",
+       "かえり",
+       "way home"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "電車",
+       "でんしゃ",
+       "train"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "乗ります",
+       "のります",
+       "to ride; to get on"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "家で、テレビを見ます。",
+     "reading": "いえで、てれびをみます。",
+     "en": "At home I watch TV.",
+     "tokens": [
+      [
+       "家",
+       "いえ",
+       "house; home"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "テレビ",
+       "てれび",
+       "TV"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "見ます",
+       "みます",
+       "to see; to watch"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the speaker drink?",
+     "options": [
+      "Juice",
+      "Coffee",
+      "Milk",
+      "Beer"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the friend order?",
+     "options": [
+      "Cake",
+      "Curry",
+      "Salad and soup",
+      "Bread"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does the speaker go home?",
+     "options": [
+      "By bus",
+      "By train",
+      "By car",
+      "On foot"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "ja5-c9",
+   "chapter": 8,
+   "title": "新しいシャツ",
+   "title_en": "A new shirt",
+   "sentences": [
+    {
+     "text": "今日はデパートに行きます。",
+     "reading": "きょうはでぱーとにいきます。",
+     "en": "Today I go to a department store.",
+     "tokens": [
+      [
+       "今日",
+       "きょう",
+       "today"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "デパート",
+       "でぱーと",
+       "department store"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "行きます",
+       "いきます",
+       "to go"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "白いシャツと新しいスカートを見ます。",
+     "reading": "しろいしゃつとあたらしいすかーとをみます。",
+     "en": "I look at a white shirt and a new skirt.",
+     "tokens": [
+      [
+       "白い",
+       "しろい",
+       "white"
+      ],
+      [
+       "シャツ",
+       "しゃつ",
+       "shirt"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "新しい",
+       "あたらしい",
+       "new"
+      ],
+      [
+       "スカート",
+       "すかーと",
+       "skirt"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "見ます",
+       "みます",
+       "to see; to watch"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "このシャツはとても軽いです。",
+     "reading": "このしゃつはとてもかるいです。",
+     "en": "This shirt is very light.",
+     "tokens": [
+      [
+       "この",
+       "この",
+       "this"
+      ],
+      [
+       "シャツ",
+       "しゃつ",
+       "shirt"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "とても",
+       "とても",
+       "very"
+      ],
+      [
+       "軽い",
+       "かるい",
+       "light (weight)"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "でも、ポケットが小さいです。",
+     "reading": "でも、ぽけっとがちいさいです。",
+     "en": "But the pockets are small.",
+     "tokens": [
+      [
+       "でも",
+       "でも",
+       "but"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "ポケット",
+       "ぽけっと",
+       "pocket"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "小さい",
+       "ちいさい",
+       "small"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "エレベーターで二階に上がります。",
+     "reading": "えれべーたーでにかいにあがります。",
+     "en": "I go up to the second floor by elevator.",
+     "tokens": [
+      [
+       "エレベーター",
+       "えれべーたー",
+       "elevator"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "二階",
+       "にかい",
+       "second floor; upstairs"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "上がります",
+       "あがります",
+       "to go up; to rise"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "かばんは四角くて、とても丈夫です。",
+     "reading": "かばんはしかくくて、とてもじょうぶです。",
+     "en": "The bag is square and very sturdy.",
+     "tokens": [
+      [
+       "かばん",
+       "かばん",
+       "bag"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "四角くて",
+       "しかくくて",
+       "square"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "とても",
+       "とても",
+       "very"
+      ],
+      [
+       "丈夫",
+       "じょうぶ",
+       "sturdy; strong"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "レストランでカレーを食べます。",
+     "reading": "れすとらんでかれーをたべます。",
+     "en": "I eat curry at a restaurant.",
+     "tokens": [
+      [
+       "レストラン",
+       "れすとらん",
+       "restaurant"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "カレー",
+       "かれー",
+       "curry"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "食べます",
+       "たべます",
+       "to eat"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "今日は嬉しいです。",
+     "reading": "きょうはうれしいです。",
+     "en": "I am happy today.",
+     "tokens": [
+      [
+       "今日",
+       "きょう",
+       "today"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "嬉しい",
+       "うれしい",
+       "happy; glad"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where does the speaker go today?",
+     "options": [
+      "A department store",
+      "A school",
+      "A station",
+      "A hotel"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the shirt like?",
+     "options": [
+      "Heavy",
+      "Very light",
+      "Too big",
+      "Red"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the speaker eat at the restaurant?",
+     "options": [
+      "Salad",
+      "Cake",
+      "Curry",
+      "Bread"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "ja5-c10",
+   "chapter": 9,
+   "title": "晩ご飯",
+   "title_en": "Dinner",
+   "sentences": [
+    {
+     "text": "今晩の晩ご飯はカレーです。",
+     "reading": "こんばんのばんごはんはかれーです。",
+     "en": "Tonight's dinner is curry.",
+     "tokens": [
+      [
+       "今晩",
+       "こんばん",
+       "this evening; tonight"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "晩ご飯",
+       "ばんごはん",
+       "dinner"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "カレー",
+       "かれー",
+       "curry"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "このカレーはとても辛いです。",
+     "reading": "このかれーはとてもからいです。",
+     "en": "This curry is very spicy.",
+     "tokens": [
+      [
+       "この",
+       "この",
+       "this"
+      ],
+      [
+       "カレー",
+       "かれー",
+       "curry"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "とても",
+       "とても",
+       "very"
+      ],
+      [
+       "辛い",
+       "からい",
+       "spicy"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "私は甘いお菓子が好きです。",
+     "reading": "わたしはあまいおかしがすきです。",
+     "en": "I like sweet snacks.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "甘い",
+       "あまい",
+       "sweet"
+      ],
+      [
+       "お菓子",
+       "おかし",
+       "sweets"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "好き",
+       "すき",
+       "like"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "弟は辛いカレーが大嫌いです。",
+     "reading": "おとうとはからいかれーがだいきらいです。",
+     "en": "My younger brother hates spicy curry.",
+     "tokens": [
+      [
+       "弟",
+       "おとうと",
+       "younger brother"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "辛い",
+       "からい",
+       "spicy"
+      ],
+      [
+       "カレー",
+       "かれー",
+       "curry"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "大嫌い",
+       "だいきらい",
+       "hated"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "卵と豚肉も入れます。",
+     "reading": "たまごとぶたにくもいれます。",
+     "en": "I also put in eggs and pork.",
+     "tokens": [
+      [
+       "卵",
+       "たまご",
+       "egg"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "豚肉",
+       "ぶたにく",
+       "pork"
+      ],
+      [
+       "も",
+       "も",
+       "(also)"
+      ],
+      [
+       "入れます",
+       "いれます",
+       "to put in"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "食事のあと、静かに紅茶を飲みます。",
+     "reading": "しょくじのあと、しずかにこうちゃをのみます。",
+     "en": "After the meal I quietly drink black tea.",
+     "tokens": [
+      [
+       "食事",
+       "しょくじ",
+       "meal"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "あと",
+       "あと",
+       "after"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "静か",
+       "しずか",
+       "quiet"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "紅茶",
+       "こうちゃ",
+       "black tea"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "飲みます",
+       "のみます",
+       "to drink"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "今日は大変でしたが、とても嬉しいです。",
+     "reading": "きょうはたいへんでしたが、とてもうれしいです。",
+     "en": "Today was tough, but I am very happy.",
+     "tokens": [
+      [
+       "今日",
+       "きょう",
+       "today"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "大変",
+       "たいへん",
+       "hard"
+      ],
+      [
+       "でした",
+       "でした",
+       "was"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "とても",
+       "とても",
+       "very"
+      ],
+      [
+       "嬉しい",
+       "うれしい",
+       "happy; glad"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is for dinner?",
+     "options": [
+      "Sushi",
+      "Curry",
+      "Salad",
+      "Noodles"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the younger brother hate?",
+     "options": [
+      "Sweet snacks",
+      "Spicy curry",
+      "Eggs",
+      "Black tea"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the speaker drink after the meal?",
+     "options": [
+      "Coffee",
+      "Water",
+      "Black tea",
+      "Milk"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "ja5-c11",
+   "chapter": 10,
+   "title": "旅行の準備",
+   "title_en": "Packing for a trip",
+   "sentences": [
+    {
+     "text": "来週、外国旅行に行きます。",
+     "reading": "らいしゅう、がいこくりょこうにいきます。",
+     "en": "Next week I'm going on a trip abroad.",
+     "tokens": [
+      [
+       "来週",
+       "らいしゅう",
+       "next week"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "外国旅行",
+       "がいこくりょこう",
+       "trip abroad"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "行きます",
+       "いきます",
+       "to go"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "飛行機の切符を買います。",
+     "reading": "ひこうきのきっぷをかいます。",
+     "en": "I buy a plane ticket.",
+     "tokens": [
+      [
+       "飛行機",
+       "ひこうき",
+       "airplane"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "切符",
+       "きっぷ",
+       "ticket"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "買います",
+       "かいます",
+       "to buy"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "郵便局で葉書と切手を買います。",
+     "reading": "ゆうびんきょくではがきときってをかいます。",
+     "en": "At the post office I buy postcards and stamps.",
+     "tokens": [
+      [
+       "郵便局",
+       "ゆうびんきょく",
+       "post office"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "葉書",
+       "はがき",
+       "postcard"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "切手",
+       "きって",
+       "stamp"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "買います",
+       "かいます",
+       "to buy"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "雨ですから、傘と上着も用意します。",
+     "reading": "あめですから、かさとうわぎもよういします。",
+     "en": "Since it is rainy I prepare an umbrella and a jacket too.",
+     "tokens": [
+      [
+       "雨",
+       "あめ",
+       "rain"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "から",
+       "から",
+       "from"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "傘",
+       "かさ",
+       "umbrella"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "上着",
+       "うわぎ",
+       "jacket"
+      ],
+      [
+       "も",
+       "も",
+       "(also)"
+      ],
+      [
+       "用意します",
+       "よういします",
+       "to prepare"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "家の窓と戸を閉めます。",
+     "reading": "いえのまどととをしめます。",
+     "en": "I close the windows and doors of the house.",
+     "tokens": [
+      [
+       "家",
+       "いえ",
+       "house; home"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "窓",
+       "まど",
+       "window"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "戸",
+       "と",
+       "door"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "閉めます",
+       "しめます",
+       "to close"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "玄関で靴を履きます。",
+     "reading": "げんかんでくつをはきます。",
+     "en": "I put on my shoes at the entrance.",
+     "tokens": [
+      [
+       "玄関",
+       "げんかん",
+       "entrance; front door"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "靴",
+       "くつ",
+       "shoes"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "履きます",
+       "はきます",
+       "to put on (shoes; pants)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "「いってきます。」",
+     "reading": "「いってきます。」",
+     "en": "“I'm off.”",
+     "tokens": [
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "いってきます",
+       "いってきます",
+       "I'm off; see you later"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "」",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the speaker going next week?",
+     "options": [
+      "To school",
+      "Abroad",
+      "To a shop",
+      "To the mountains"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the speaker buy at the post office?",
+     "options": [
+      "Tickets",
+      "Postcards and stamps",
+      "Shoes",
+      "An umbrella"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does the speaker put on shoes?",
+     "options": [
+      "At the station",
+      "At the entrance",
+      "In the garden",
+      "In the shop"
+     ],
+     "answer": 1
+    }
+   ]
   }
  ]
 }

@@ -6337,6 +6337,6029 @@
      "answer": 0
     }
    ]
+  },
+  {
+   "id": "zh3-c1",
+   "chapter": 0,
+   "title": "新工作",
+   "title_en": "A new job",
+   "sentences": [
+    {
+     "text": "我的父亲是工程师，母亲是大夫。",
+     "en": "My father is an engineer and my mother is a doctor.",
+     "tokens": [
+      [
+       "我的",
+       "wǒ de",
+       "my"
+      ],
+      [
+       "父亲",
+       "fù qīn",
+       "father"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "工程师",
+       "gōng chéng shī",
+       "engineer"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "母亲",
+       "mǔ qīn",
+       "mother"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "大夫",
+       "dài fu",
+       "doctor"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "他们想让我也有一个好职业。",
+     "en": "They want me to have a good career too.",
+     "tokens": [
+      [
+       "他们",
+       "tā men",
+       "they; them"
+      ],
+      [
+       "想",
+       "xiǎng",
+       "to want; to think; to miss"
+      ],
+      [
+       "让",
+       "ràng",
+       "to let; to make"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "有",
+       "yǒu",
+       "to have; there is"
+      ],
+      [
+       "一个",
+       "yí gè",
+       "a"
+      ],
+      [
+       "好",
+       "hǎo",
+       "good; well"
+      ],
+      [
+       "职业",
+       "zhí yè",
+       "occupation; profession"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "今年我想就业，去一家公司工作。",
+     "en": "This year I want to get a job and work for a company.",
+     "tokens": [
+      [
+       "今年",
+       "jīn nián",
+       "this year"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "想",
+       "xiǎng",
+       "to want; to think; to miss"
+      ],
+      [
+       "就业",
+       "jiù yè",
+       "to get a job; employment"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "去",
+       "qù",
+       "to go"
+      ],
+      [
+       "一家",
+       "yì jiā",
+       "whole family"
+      ],
+      [
+       "公司",
+       "gōng sī",
+       "company"
+      ],
+      [
+       "工作",
+       "gōng zuò",
+       "work; job; to work"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "老板是一个亲切的人，他问我：“你有什么资格？”",
+     "en": "The boss is a warm person, and he asks me: “What qualifications do you have?”",
+     "tokens": [
+      [
+       "老板",
+       "lǎo bǎn",
+       "boss"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "一个",
+       "yí gè",
+       "a"
+      ],
+      [
+       "亲切",
+       "qīn qiè",
+       "warm; cordial"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "人",
+       "rén",
+       "person; people"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "他",
+       "tā",
+       "he; him"
+      ],
+      [
+       "问",
+       "wèn",
+       "to ask"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "：",
+       "",
+       ""
+      ],
+      [
+       "“",
+       "",
+       ""
+      ],
+      [
+       "你",
+       "nǐ",
+       "you"
+      ],
+      [
+       "有",
+       "yǒu",
+       "to have; there is"
+      ],
+      [
+       "什么",
+       "shén me",
+       "what"
+      ],
+      [
+       "资格",
+       "zī gé",
+       "qualifications"
+      ],
+      [
+       "？",
+       "",
+       ""
+      ],
+      [
+       "”",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我说我愿意负责这个任务，也想做志愿者。",
+     "en": "I say I am willing to take charge of this task and would also like to be a volunteer.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "愿意",
+       "yuàn yì",
+       "to be willing"
+      ],
+      [
+       "负责",
+       "fù zé",
+       "to be responsible for"
+      ],
+      [
+       "这个",
+       "zhè ge",
+       "this"
+      ],
+      [
+       "任务",
+       "rèn wu",
+       "task; mission"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "想",
+       "xiǎng",
+       "to want; to think; to miss"
+      ],
+      [
+       "做",
+       "zuò",
+       "to do; to make"
+      ],
+      [
+       "志愿者",
+       "zhì yuàn zhě",
+       "volunteer"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "老板说，工资不高，但是事业很有意思。",
+     "en": "The boss says the wages are not high, but the career is very interesting.",
+     "tokens": [
+      [
+       "老板",
+       "lǎo bǎn",
+       "boss"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "工资",
+       "gōng zī",
+       "wages; salary"
+      ],
+      [
+       "不",
+       "bù",
+       "not; no"
+      ],
+      [
+       "高",
+       "gāo",
+       "tall; high"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "但是",
+       "dàn shì",
+       "but"
+      ],
+      [
+       "事业",
+       "shì yè",
+       "career; cause"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "有意思",
+       "yǒu yì si",
+       "interesting"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "领导和员工都很亲切，我很想留下来。",
+     "en": "The leaders and the staff are all warm, and I very much want to stay.",
+     "tokens": [
+      [
+       "领导",
+       "lǐng dǎo",
+       "leader; to lead"
+      ],
+      [
+       "和",
+       "hé",
+       "and; with"
+      ],
+      [
+       "员工",
+       "yuán gōng",
+       "employee; staff"
+      ],
+      [
+       "都",
+       "dōu",
+       "all; both"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "亲切",
+       "qīn qiè",
+       "warm; cordial"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "想",
+       "xiǎng",
+       "to want; to think; to miss"
+      ],
+      [
+       "留下",
+       "liú xià",
+       "to stay; to leave behind"
+      ],
+      [
+       "来",
+       "lái",
+       "to come"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the speaker's father do?",
+     "options": [
+      "He is a doctor",
+      "He is an engineer",
+      "He is a police officer",
+      "He is a boss"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the boss say about the wages?",
+     "options": [
+      "They are very high",
+      "They are not high",
+      "There are none",
+      "They are paid in cash"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the speaker want to do at the end?",
+     "options": [
+      "Leave",
+      "Retire",
+      "Stay",
+      "Study abroad"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "zh3-c2",
+   "chapter": 1,
+   "title": "在实验室",
+   "title_en": "In the laboratory",
+   "sentences": [
+    {
+     "text": "我在大学的实验室工作，专业是科技。",
+     "en": "I work in a university laboratory, and my major is science and technology.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "在",
+       "zài",
+       "at; in; to be (located)"
+      ],
+      [
+       "大学",
+       "dà xué",
+       "university"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "实验室",
+       "shí yàn shì",
+       "laboratory"
+      ],
+      [
+       "工作",
+       "gōng zuò",
+       "work; job; to work"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "专业",
+       "zhuān yè",
+       "major; specialty; professional"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "科技",
+       "kē jì",
+       "science and technology"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "今天部门要开会，主任主持会议。",
+     "en": "Today the department has a meeting, and the director hosts it.",
+     "tokens": [
+      [
+       "今天",
+       "jīn tiān",
+       "today"
+      ],
+      [
+       "部门",
+       "bù mén",
+       "department"
+      ],
+      [
+       "要",
+       "yào",
+       "to want; will"
+      ],
+      [
+       "开会",
+       "kāi huì",
+       "to have a meeting"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "主任",
+       "zhǔ rèn",
+       "director; head"
+      ],
+      [
+       "主持",
+       "zhǔ chí",
+       "to host; to preside over"
+      ],
+      [
+       "会议",
+       "huì yì",
+       "meeting; conference"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "一位专家发言，说这个技术是新的发明。",
+     "en": "An expert speaks and says this technology is a new invention.",
+     "tokens": [
+      [
+       "一位",
+       "yí wèi",
+       "a (polite)"
+      ],
+      [
+       "专家",
+       "zhuān jiā",
+       "expert"
+      ],
+      [
+       "发言",
+       "fā yán",
+       "to make a speech; statement"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "这个",
+       "zhè ge",
+       "this"
+      ],
+      [
+       "技术",
+       "jì shù",
+       "technology; technique"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "新",
+       "xīn",
+       "new"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "发明",
+       "fā míng",
+       "to invent; invention"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "他的理论很有意思，同学们都想理解。",
+     "en": "His theory is very interesting, and the students all want to understand it.",
+     "tokens": [
+      [
+       "他的",
+       "tā de",
+       "his"
+      ],
+      [
+       "理论",
+       "lǐ lùn",
+       "theory"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "有意思",
+       "yǒu yì si",
+       "interesting"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "同学们",
+       "tóng xué men",
+       "classmates"
+      ],
+      [
+       "都",
+       "dōu",
+       "all; both"
+      ],
+      [
+       "想",
+       "xiǎng",
+       "to want; to think; to miss"
+      ],
+      [
+       "理解",
+       "lǐ jiě",
+       "to understand"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我请教他怎么安装这个设备。",
+     "en": "I ask him how to install this equipment.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "请教",
+       "qǐng jiào",
+       "to ask for advice"
+      ],
+      [
+       "他",
+       "tā",
+       "he; him"
+      ],
+      [
+       "怎么",
+       "zěn me",
+       "how; why"
+      ],
+      [
+       "安装",
+       "ān zhuāng",
+       "to install"
+      ],
+      [
+       "这个",
+       "zhè ge",
+       "this"
+      ],
+      [
+       "设备",
+       "shè bèi",
+       "equipment"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "他说在互联网上查一下，输入名字就可以了。",
+     "en": "He says to look it up on the internet and just type in the name.",
+     "tokens": [
+      [
+       "他",
+       "tā",
+       "he; him"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "在",
+       "zài",
+       "at; in; to be (located)"
+      ],
+      [
+       "互联网",
+       "hù lián wǎng",
+       "internet"
+      ],
+      [
+       "上",
+       "shàng",
+       "up; on; above"
+      ],
+      [
+       "查",
+       "chá",
+       "to check; to look up"
+      ],
+      [
+       "一下",
+       "yí xià",
+       "a bit; once"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "输入",
+       "shū rù",
+       "to input; to import"
+      ],
+      [
+       "名字",
+       "míng zi",
+       "name"
+      ],
+      [
+       "就",
+       "jiù",
+       "just; then"
+      ],
+      [
+       "可以",
+       "kě yǐ",
+       "can; may"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我体会到，学习新的东西需要好的主意。",
+     "en": "I realize that learning new things takes good ideas.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "体会",
+       "tǐ huì",
+       "to realize; understanding"
+      ],
+      [
+       "到",
+       "dào",
+       "to arrive; to reach"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "学习",
+       "xué xí",
+       "to study; to learn"
+      ],
+      [
+       "新",
+       "xīn",
+       "new"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "东西",
+       "dōng xi",
+       "thing; stuff"
+      ],
+      [
+       "需要",
+       "xū yào",
+       "to need; needs"
+      ],
+      [
+       "好",
+       "hǎo",
+       "good; well"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "主意",
+       "zhǔ yi",
+       "idea; plan"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who hosts the meeting?",
+     "options": [
+      "The director",
+      "A student",
+      "The expert",
+      "A reporter"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the expert talk about?",
+     "options": [
+      "A new invention",
+      "A football match",
+      "A trip",
+      "The weather"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the speaker ask the expert?",
+     "options": [
+      "How to cook",
+      "How to install the equipment",
+      "How to pay",
+      "How to move house"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "zh3-c3",
+   "chapter": 2,
+   "title": "搬家",
+   "title_en": "Moving house",
+   "sentences": [
+    {
+     "text": "我们家要搬家，房东说房租不高。",
+     "en": "Our family is moving, and the landlord says the rent is not high.",
+     "tokens": [
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "家",
+       "jiā",
+       "home; family"
+      ],
+      [
+       "要",
+       "yào",
+       "to want; will"
+      ],
+      [
+       "搬家",
+       "bān jiā",
+       "to move house"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "房东",
+       "fáng dōng",
+       "landlord"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "房租",
+       "fáng zū",
+       "rent"
+      ],
+      [
+       "不",
+       "bù",
+       "not; no"
+      ],
+      [
+       "高",
+       "gāo",
+       "tall; high"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "新房屋有两个卫生间，还有沙发和空调。",
+     "en": "The new house has two bathrooms, as well as a sofa and air conditioning.",
+     "tokens": [
+      [
+       "新",
+       "xīn",
+       "new"
+      ],
+      [
+       "房屋",
+       "fáng wū",
+       "house; building"
+      ],
+      [
+       "有",
+       "yǒu",
+       "to have; there is"
+      ],
+      [
+       "两",
+       "liǎng",
+       "two (with measure words)"
+      ],
+      [
+       "个",
+       "gè",
+       "general measure word"
+      ],
+      [
+       "卫生间",
+       "wèi shēng jiān",
+       "bathroom; toilet"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "还有",
+       "hái yǒu",
+       "also; in addition"
+      ],
+      [
+       "沙发",
+       "shā fā",
+       "sofa"
+      ],
+      [
+       "和",
+       "hé",
+       "and; with"
+      ],
+      [
+       "空调",
+       "kōng tiáo",
+       "air conditioner"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "妈妈说家具的价格很贵，我们先买书架。",
+     "en": "Mom says the furniture is expensive, so we buy a bookshelf first.",
+     "tokens": [
+      [
+       "妈妈",
+       "mā ma",
+       "mom; mother"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "家具",
+       "jiā jù",
+       "furniture"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "价格",
+       "jià gé",
+       "price"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "贵",
+       "guì",
+       "expensive"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "先",
+       "xiān",
+       "first; in advance"
+      ],
+      [
+       "买",
+       "mǎi",
+       "to buy"
+      ],
+      [
+       "书架",
+       "shū jià",
+       "bookshelf"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我去商场买了衬衫、裤子和裙子。",
+     "en": "I go to the mall and buy a shirt, trousers and a skirt.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "去",
+       "qù",
+       "to go"
+      ],
+      [
+       "商场",
+       "shāng chǎng",
+       "shopping mall"
+      ],
+      [
+       "买",
+       "mǎi",
+       "to buy"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "衬衫",
+       "chèn shān",
+       "shirt"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "裤子",
+       "kù zi",
+       "trousers"
+      ],
+      [
+       "和",
+       "hé",
+       "and; with"
+      ],
+      [
+       "裙子",
+       "qún zi",
+       "skirt"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我用现金支付，一共一百块人民币。",
+     "en": "I pay in cash, one hundred yuan in total.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "用",
+       "yòng",
+       "to use"
+      ],
+      [
+       "现金",
+       "xiàn jīn",
+       "cash"
+      ],
+      [
+       "支付",
+       "zhī fù",
+       "to pay"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "一共",
+       "yí gòng",
+       "altogether"
+      ],
+      [
+       "一",
+       "yī",
+       "one"
+      ],
+      [
+       "百",
+       "bǎi",
+       "hundred"
+      ],
+      [
+       "块",
+       "kuài",
+       "yuan (unit of money, spoken)"
+      ],
+      [
+       "人民币",
+       "rén mín bì",
+       "RMB; Chinese yuan"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "晚上我们搬进新家，爸爸很高兴。",
+     "en": "In the evening we move into the new home, and Dad is very happy.",
+     "tokens": [
+      [
+       "晚上",
+       "wǎn shang",
+       "evening"
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "搬",
+       "bān",
+       "to move (sth)"
+      ],
+      [
+       "进",
+       "jìn",
+       "to enter"
+      ],
+      [
+       "新",
+       "xīn",
+       "new"
+      ],
+      [
+       "家",
+       "jiā",
+       "home; family"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "爸爸",
+       "bà ba",
+       "dad; father"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "高兴",
+       "gāo xìng",
+       "happy; glad"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the landlord say about the rent?",
+     "options": [
+      "It is high",
+      "It is not high",
+      "It is free",
+      "It is too low"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do they buy first?",
+     "options": [
+      "A sofa",
+      "Air conditioning",
+      "A bookshelf",
+      "A bed"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How does the speaker pay?",
+     "options": [
+      "By phone",
+      "In cash",
+      "With a card",
+      "In dollars"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "zh3-c4",
+   "chapter": 3,
+   "title": "我的家乡",
+   "title_en": "My hometown",
+   "sentences": [
+    {
+     "text": "我的家乡在农村，那里的景色很美。",
+     "en": "My hometown is in the countryside, and the scenery there is beautiful.",
+     "tokens": [
+      [
+       "我的",
+       "wǒ de",
+       "my"
+      ],
+      [
+       "家乡",
+       "jiā xiāng",
+       "hometown"
+      ],
+      [
+       "在",
+       "zài",
+       "at; in; to be (located)"
+      ],
+      [
+       "农村",
+       "nóng cūn",
+       "countryside"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "那里",
+       "nà li",
+       "there"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "景色",
+       "jǐng sè",
+       "scenery"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "美",
+       "měi",
+       "beautiful"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "春天天气暖和，阳光很好。",
+     "en": "In spring the weather is warm and the sunshine is lovely.",
+     "tokens": [
+      [
+       "春天",
+       "chūn tiān",
+       "spring"
+      ],
+      [
+       "天气",
+       "tiān qì",
+       "weather"
+      ],
+      [
+       "暖和",
+       "nuǎn huo",
+       "warm"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "阳光",
+       "yáng guāng",
+       "sunshine"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "好",
+       "hǎo",
+       "good; well"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "村里有桥，有山，还有很多牛、羊和马。",
+     "en": "The village has a bridge and mountains, and also many cows, sheep and horses.",
+     "tokens": [
+      [
+       "村",
+       "cūn",
+       "village"
+      ],
+      [
+       "里",
+       "lǐ",
+       "inside"
+      ],
+      [
+       "有",
+       "yǒu",
+       "to have; there is"
+      ],
+      [
+       "桥",
+       "qiáo",
+       "bridge"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "有",
+       "yǒu",
+       "to have; there is"
+      ],
+      [
+       "山",
+       "shān",
+       "mountain"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "还有",
+       "hái yǒu",
+       "also; in addition"
+      ],
+      [
+       "很多",
+       "hěn duō",
+       "many"
+      ],
+      [
+       "牛",
+       "niú",
+       "cow; ox"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "羊",
+       "yáng",
+       "sheep; goat"
+      ],
+      [
+       "和",
+       "hé",
+       "and; with"
+      ],
+      [
+       "马",
+       "mǎ",
+       "horse"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "农民在地里种白菜，也种苹果。",
+     "en": "Farmers grow Chinese cabbage in the fields and also grow apples.",
+     "tokens": [
+      [
+       "农民",
+       "nóng mín",
+       "farmer"
+      ],
+      [
+       "在",
+       "zài",
+       "at; in; to be (located)"
+      ],
+      [
+       "地",
+       "de",
+       "adverbial particle"
+      ],
+      [
+       "里",
+       "lǐ",
+       "inside"
+      ],
+      [
+       "种",
+       "zhǒng",
+       "kind; type; to plant"
+      ],
+      [
+       "白菜",
+       "bái cài",
+       "Chinese cabbage"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "种",
+       "zhǒng",
+       "kind; type; to plant"
+      ],
+      [
+       "苹果",
+       "píng guǒ",
+       "apple"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我最喜欢喝奶茶和果汁，也爱吃甜的东西。",
+     "en": "I like drinking milk tea and fruit juice best, and I also love sweet things.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "最",
+       "zuì",
+       "most"
+      ],
+      [
+       "喜欢",
+       "xǐ huan",
+       "to like"
+      ],
+      [
+       "喝",
+       "hē",
+       "to drink"
+      ],
+      [
+       "奶茶",
+       "nǎi chá",
+       "milk tea"
+      ],
+      [
+       "和",
+       "hé",
+       "and; with"
+      ],
+      [
+       "果汁",
+       "guǒ zhī",
+       "fruit juice"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "爱",
+       "ài",
+       "to love"
+      ],
+      [
+       "吃",
+       "chī",
+       "to eat"
+      ],
+      [
+       "甜",
+       "tián",
+       "sweet"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "东西",
+       "dōng xi",
+       "thing; stuff"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "现在我住在城市，我很想回到家乡。",
+     "en": "Now I live in the city, and I really want to go back to my hometown.",
+     "tokens": [
+      [
+       "现在",
+       "xiàn zài",
+       "now"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "住",
+       "zhù",
+       "to live (somewhere)"
+      ],
+      [
+       "在",
+       "zài",
+       "at; in; to be (located)"
+      ],
+      [
+       "城市",
+       "chéng shì",
+       "city"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "想",
+       "xiǎng",
+       "to want; to think; to miss"
+      ],
+      [
+       "回到",
+       "huí dào",
+       "to return to"
+      ],
+      [
+       "家乡",
+       "jiā xiāng",
+       "hometown"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the speaker's hometown?",
+     "options": [
+      "In a big city",
+      "By the sea",
+      "In the countryside",
+      "In Beijing"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What do the farmers grow?",
+     "options": [
+      "Rice and tea",
+      "Chinese cabbage and apples",
+      "Bananas",
+      "Flowers"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does the speaker live now?",
+     "options": [
+      "In the village",
+      "In the city",
+      "In the mountains",
+      "Abroad"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "zh3-c5",
+   "chapter": 4,
+   "title": "去旅行",
+   "title_en": "A trip",
+   "sentences": [
+    {
+     "text": "我们坐飞机前往南部，旅行社给我们找了旅馆。",
+     "en": "We fly to the south, and the travel agency finds us a hotel.",
+     "tokens": [
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "坐",
+       "zuò",
+       "to sit; to travel by"
+      ],
+      [
+       "飞机",
+       "fēi jī",
+       "airplane"
+      ],
+      [
+       "前往",
+       "qián wǎng",
+       "to go to; to head for"
+      ],
+      [
+       "南部",
+       "nán bù",
+       "southern part"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "旅行社",
+       "lǚ xíng shè",
+       "travel agency"
+      ],
+      [
+       "给",
+       "gěi",
+       "to give; for"
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "找",
+       "zhǎo",
+       "to look for"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "旅馆",
+       "lǚ guǎn",
+       "hotel"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "到达机场，我们先拿行李，再给海关看身份证。",
+     "en": "On arriving at the airport, we first collect our luggage and then show our ID cards to customs.",
+     "tokens": [
+      [
+       "到达",
+       "dào dá",
+       "to arrive; to reach"
+      ],
+      [
+       "机场",
+       "jī chǎng",
+       "airport"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "先",
+       "xiān",
+       "first; in advance"
+      ],
+      [
+       "拿",
+       "ná",
+       "to take; to hold"
+      ],
+      [
+       "行李",
+       "xíng li",
+       "luggage"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "再",
+       "zài",
+       "again"
+      ],
+      [
+       "给",
+       "gěi",
+       "to give; for"
+      ],
+      [
+       "海关",
+       "hǎi guān",
+       "customs"
+      ],
+      [
+       "看",
+       "kàn",
+       "to look; to watch; to read"
+      ],
+      [
+       "身份证",
+       "shēn fèn zhèng",
+       "ID card"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "路线很长，我们先坐车，再划船。",
+     "en": "The route is long, so we first take a car and then row a boat.",
+     "tokens": [
+      [
+       "路线",
+       "lù xiàn",
+       "route"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "长",
+       "zhǎng",
+       "to grow; head; chief"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "先",
+       "xiān",
+       "first; in advance"
+      ],
+      [
+       "坐",
+       "zuò",
+       "to sit; to travel by"
+      ],
+      [
+       "车",
+       "chē",
+       "vehicle; car"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "再",
+       "zài",
+       "again"
+      ],
+      [
+       "划船",
+       "huá chuán",
+       "to row a boat"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我的手指受伤了，很痛。",
+     "en": "My finger gets hurt, and it really hurts.",
+     "tokens": [
+      [
+       "我的",
+       "wǒ de",
+       "my"
+      ],
+      [
+       "手指",
+       "shǒu zhǐ",
+       "finger"
+      ],
+      [
+       "受伤",
+       "shòu shāng",
+       "to get injured"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "痛",
+       "tòng",
+       "pain; painful"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "朋友说：“去医院吧！”",
+     "en": "My friend says: “Go to the hospital!”",
+     "tokens": [
+      [
+       "朋友",
+       "péng you",
+       "friend"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "：",
+       "",
+       ""
+      ],
+      [
+       "“",
+       "",
+       ""
+      ],
+      [
+       "去",
+       "qù",
+       "to go"
+      ],
+      [
+       "医院",
+       "yī yuàn",
+       "hospital"
+      ],
+      [
+       "吧",
+       "ba",
+       "(suggestion particle)"
+      ],
+      [
+       "！",
+       "",
+       ""
+      ],
+      [
+       "”",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "医生说没有毛病，我可以继续旅行。",
+     "en": "The doctor says there is nothing wrong and I can keep travelling.",
+     "tokens": [
+      [
+       "医生",
+       "yī shēng",
+       "doctor"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "没有",
+       "méi yǒu",
+       "not have; there is not; did not"
+      ],
+      [
+       "毛病",
+       "máo bìng",
+       "fault; problem; illness"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "可以",
+       "kě yǐ",
+       "can; may"
+      ],
+      [
+       "继续",
+       "jì xù",
+       "to continue"
+      ],
+      [
+       "旅行",
+       "lǚ xíng",
+       "to travel; trip"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "How do they get to the south?",
+     "options": [
+      "By train",
+      "By plane",
+      "By car",
+      "By boat"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do they show to customs?",
+     "options": [
+      "Tickets",
+      "ID cards",
+      "Phones",
+      "A map"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens to the speaker?",
+     "options": [
+      "A finger is hurt",
+      "A leg is broken",
+      "Luggage is lost",
+      "A passport is lost"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "zh3-c6",
+   "chapter": 5,
+   "title": "足球比赛",
+   "title_en": "A football match",
+   "sentences": [
+    {
+     "text": "今天是足球决赛，球迷们都来了。",
+     "en": "Today is the football final, and the fans have all come.",
+     "tokens": [
+      [
+       "今天",
+       "jīn tiān",
+       "today"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "足球",
+       "zú qiú",
+       "football; soccer"
+      ],
+      [
+       "决赛",
+       "jué sài",
+       "final (match)"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "球迷",
+       "qiú mí",
+       "(sports) fan"
+      ],
+      [
+       "们",
+       "men",
+       "(plural suffix)"
+      ],
+      [
+       "都",
+       "dōu",
+       "all; both"
+      ],
+      [
+       "来",
+       "lái",
+       "to come"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "两个队的选手都很认真。",
+     "en": "The players of both teams are very serious.",
+     "tokens": [
+      [
+       "两",
+       "liǎng",
+       "two (with measure words)"
+      ],
+      [
+       "个",
+       "gè",
+       "general measure word"
+      ],
+      [
+       "队",
+       "duì",
+       "team; line"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "选手",
+       "xuǎn shǒu",
+       "contestant; athlete"
+      ],
+      [
+       "都",
+       "dōu",
+       "all; both"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "认真",
+       "rèn zhēn",
+       "serious; conscientious"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "教练说：“我们一定要赢！”",
+     "en": "The coach says: “We must win!”",
+     "tokens": [
+      [
+       "教练",
+       "jiào liàn",
+       "coach"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "：",
+       "",
+       ""
+      ],
+      [
+       "“",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "一定",
+       "yí dìng",
+       "certainly; must"
+      ],
+      [
+       "要",
+       "yào",
+       "to want; will"
+      ],
+      [
+       "赢",
+       "yíng",
+       "to win"
+      ],
+      [
+       "！",
+       "",
+       ""
+      ],
+      [
+       "”",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "对手先得分，我们落后了。",
+     "en": "The opponents score first and we fall behind.",
+     "tokens": [
+      [
+       "对手",
+       "duì shǒu",
+       "opponent"
+      ],
+      [
+       "先",
+       "xiān",
+       "first; in advance"
+      ],
+      [
+       "得分",
+       "dé fēn",
+       "to score; score"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "落后",
+       "luò hòu",
+       "to fall behind; backward"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "比赛快结束的时候，我们的队员得分了。",
+     "en": "Just before the match ends, one of our team members scores.",
+     "tokens": [
+      [
+       "比赛",
+       "bǐ sài",
+       "match; competition"
+      ],
+      [
+       "快",
+       "kuài",
+       "fast; quickly"
+      ],
+      [
+       "结束",
+       "jié shù",
+       "to end; to finish"
+      ],
+      [
+       "的时候",
+       "de shí hou",
+       "when"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "队员",
+       "duì yuán",
+       "team member"
+      ],
+      [
+       "得分",
+       "dé fēn",
+       "to score; score"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我们赢了，大家一起跳舞，唱歌。",
+     "en": "We win, and everyone dances and sings together.",
+     "tokens": [
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "赢",
+       "yíng",
+       "to win"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "大家",
+       "dà jiā",
+       "everyone"
+      ],
+      [
+       "一起",
+       "yì qǐ",
+       "together"
+      ],
+      [
+       "跳舞",
+       "tiào wǔ",
+       "to dance"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "唱歌",
+       "chàng gē",
+       "to sing"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "电视台的记者直播了这个比赛。",
+     "en": "The TV station's reporter broadcasts the match live.",
+     "tokens": [
+      [
+       "电视台",
+       "diàn shì tái",
+       "TV station"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "记者",
+       "jì zhě",
+       "reporter"
+      ],
+      [
+       "直播",
+       "zhí bō",
+       "live broadcast; to stream live"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "这个",
+       "zhè ge",
+       "this"
+      ],
+      [
+       "比赛",
+       "bǐ sài",
+       "match; competition"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What match is it?",
+     "options": [
+      "A basketball final",
+      "A football final",
+      "A swimming race",
+      "A chess game"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens first?",
+     "options": [
+      "We score",
+      "The opponents score",
+      "The coach leaves",
+      "It rains"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who broadcasts the match live?",
+     "options": [
+      "A coach",
+      "A fan",
+      "A TV reporter",
+      "A player"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "zh3-c8",
+   "chapter": 7,
+   "title": "早起的习惯",
+   "title_en": "The early-rising habit",
+   "sentences": [
+    {
+     "text": "自从去年开始，我总是早起。",
+     "en": "Since last year I have always got up early.",
+     "tokens": [
+      [
+       "自从",
+       "zì cóng",
+       "since"
+      ],
+      [
+       "去年",
+       "qù nián",
+       "last year"
+      ],
+      [
+       "开始",
+       "kāi shǐ",
+       "to start; beginning"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "总是",
+       "zǒng shì",
+       "always"
+      ],
+      [
+       "早",
+       "zǎo",
+       "early"
+      ],
+      [
+       "起",
+       "qǐ",
+       "to get up; to rise"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "通常我六点起床，慢慢地吃早饭。",
+     "en": "Usually I get up at six and eat breakfast slowly.",
+     "tokens": [
+      [
+       "通常",
+       "tōng cháng",
+       "usually; normally"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "六",
+       "liù",
+       "six"
+      ],
+      [
+       "点",
+       "diǎn",
+       "o'clock; a little"
+      ],
+      [
+       "起床",
+       "qǐ chuáng",
+       "to get up"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "慢慢",
+       "màn màn",
+       "slowly"
+      ],
+      [
+       "地",
+       "de",
+       "adverbial particle"
+      ],
+      [
+       "吃",
+       "chī",
+       "to eat"
+      ],
+      [
+       "早饭",
+       "zǎo fàn",
+       "breakfast"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我每天都要学习，至少学习两个小时。",
+     "en": "I study every day, for at least two hours.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "每天",
+       "měi tiān",
+       "every day"
+      ],
+      [
+       "都",
+       "dōu",
+       "all; both"
+      ],
+      [
+       "要",
+       "yào",
+       "to want; will"
+      ],
+      [
+       "学习",
+       "xué xí",
+       "to study; to learn"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "至少",
+       "zhì shǎo",
+       "at least"
+      ],
+      [
+       "学习",
+       "xué xí",
+       "to study; to learn"
+      ],
+      [
+       "两",
+       "liǎng",
+       "two (with measure words)"
+      ],
+      [
+       "个",
+       "gè",
+       "general measure word"
+      ],
+      [
+       "小时",
+       "xiǎo shí",
+       "hour"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "大约八点，我赶紧出门，赶快去学校。",
+     "en": "At about eight I hurry out of the door and rush to school.",
+     "tokens": [
+      [
+       "大约",
+       "dà yuē",
+       "approximately; about"
+      ],
+      [
+       "八",
+       "bā",
+       "eight"
+      ],
+      [
+       "点",
+       "diǎn",
+       "o'clock; a little"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "赶紧",
+       "gǎn jǐn",
+       "hurriedly; quickly"
+      ],
+      [
+       "出门",
+       "chū mén",
+       "to go out"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "赶快",
+       "gǎn kuài",
+       "quickly; at once"
+      ],
+      [
+       "去",
+       "qù",
+       "to go"
+      ],
+      [
+       "学校",
+       "xué xiào",
+       "school"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "有时候下雨，我提前出发，这样可以及时到。",
+     "en": "When it rains I set off early, so that I can arrive in time.",
+     "tokens": [
+      [
+       "有时候",
+       "yǒu shí hou",
+       "sometimes"
+      ],
+      [
+       "下雨",
+       "xià yǔ",
+       "to rain"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "提前",
+       "tí qián",
+       "in advance; to move up"
+      ],
+      [
+       "出发",
+       "chū fā",
+       "to set off"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "这样",
+       "zhè yàng",
+       "like this"
+      ],
+      [
+       "可以",
+       "kě yǐ",
+       "can; may"
+      ],
+      [
+       "及时",
+       "jí shí",
+       "timely; promptly"
+      ],
+      [
+       "到",
+       "dào",
+       "to arrive; to reach"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "整个学期，我每天都这样，简直像一台机器！",
+     "en": "All semester I do this every day, simply like a machine!",
+     "tokens": [
+      [
+       "整个",
+       "zhěng gè",
+       "whole; entire"
+      ],
+      [
+       "学期",
+       "xué qī",
+       "semester; term"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "每天",
+       "měi tiān",
+       "every day"
+      ],
+      [
+       "都",
+       "dōu",
+       "all; both"
+      ],
+      [
+       "这样",
+       "zhè yàng",
+       "like this"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "简直",
+       "jiǎn zhí",
+       "simply; virtually"
+      ],
+      [
+       "像",
+       "xiàng",
+       "to resemble; like"
+      ],
+      [
+       "一",
+       "yī",
+       "one"
+      ],
+      [
+       "台",
+       "tái",
+       "platform; (measure word for machines)"
+      ],
+      [
+       "机器",
+       "jī qì",
+       "machine"
+      ],
+      [
+       "！",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "朋友们说我好好学习，各种功课都做得相当好。",
+     "en": "My friends say I study hard and do all kinds of homework quite well.",
+     "tokens": [
+      [
+       "朋友们",
+       "péng you men",
+       "friends"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "好好",
+       "hǎo hǎo",
+       "well; properly"
+      ],
+      [
+       "学习",
+       "xué xí",
+       "to study; to learn"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "各种",
+       "gè zhǒng",
+       "all kinds of"
+      ],
+      [
+       "功课",
+       "gōng kè",
+       "homework; schoolwork"
+      ],
+      [
+       "都",
+       "dōu",
+       "all; both"
+      ],
+      [
+       "做",
+       "zuò",
+       "to do; to make"
+      ],
+      [
+       "得",
+       "dé",
+       "to get; to obtain"
+      ],
+      [
+       "相当",
+       "xiāng dāng",
+       "quite; equivalent"
+      ],
+      [
+       "好",
+       "hǎo",
+       "good; well"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "When does the speaker usually get up?",
+     "options": [
+      "At five",
+      "At six",
+      "At seven",
+      "At eight"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How long does the speaker study each day?",
+     "options": [
+      "At least two hours",
+      "Half an hour",
+      "All day",
+      "Only at weekends"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the speaker do when it rains?",
+     "options": [
+      "Stays at home",
+      "Sets off early",
+      "Takes a taxi",
+      "Skips class"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "zh3-c9",
+   "chapter": 8,
+   "title": "考试以前",
+   "title_en": "Before the exam",
+   "sentences": [
+    {
+     "text": "明天有一个重要的考试，我很紧张。",
+     "en": "Tomorrow there is an important exam, and I am nervous.",
+     "tokens": [
+      [
+       "明天",
+       "míng tiān",
+       "tomorrow"
+      ],
+      [
+       "有",
+       "yǒu",
+       "to have; there is"
+      ],
+      [
+       "一个",
+       "yí gè",
+       "a"
+      ],
+      [
+       "重要",
+       "zhòng yào",
+       "important"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "考试",
+       "kǎo shì",
+       "exam; to take an exam"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "紧张",
+       "jǐn zhāng",
+       "nervous; tense"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "其实我准备得很好，但是还是有点儿不安。",
+     "en": "Actually I have prepared well, but I still feel a little uneasy.",
+     "tokens": [
+      [
+       "其实",
+       "qí shí",
+       "actually"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "准备",
+       "zhǔn bèi",
+       "to prepare; to plan"
+      ],
+      [
+       "得",
+       "dé",
+       "to get; to obtain"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "好",
+       "hǎo",
+       "good; well"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "但是",
+       "dàn shì",
+       "but"
+      ],
+      [
+       "还是",
+       "hái shi",
+       "or; still; had better"
+      ],
+      [
+       "有点儿",
+       "yǒu diǎnr",
+       "a little; somewhat"
+      ],
+      [
+       "不安",
+       "bù ān",
+       "uneasy; restless"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "老师说：“不要害怕，你们当然可以！”",
+     "en": "The teacher says: “Don't be afraid, of course you can do it!”",
+     "tokens": [
+      [
+       "老师",
+       "lǎo shī",
+       "teacher"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "：",
+       "",
+       ""
+      ],
+      [
+       "“",
+       "",
+       ""
+      ],
+      [
+       "不要",
+       "bú yào",
+       "don't"
+      ],
+      [
+       "害怕",
+       "hài pà",
+       "to be afraid"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "你们",
+       "nǐ men",
+       "you (plural)"
+      ],
+      [
+       "当然",
+       "dāng rán",
+       "of course"
+      ],
+      [
+       "可以",
+       "kě yǐ",
+       "can; may"
+      ],
+      [
+       "！",
+       "",
+       ""
+      ],
+      [
+       "”",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "另外，爸爸妈妈也希望我不要太紧张。",
+     "en": "Besides, my parents also hope I won't be too nervous.",
+     "tokens": [
+      [
+       "另外",
+       "lìng wài",
+       "in addition; besides"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "爸爸",
+       "bà ba",
+       "dad; father"
+      ],
+      [
+       "妈妈",
+       "mā ma",
+       "mom; mother"
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "希望",
+       "xī wàng",
+       "to hope; hope"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "不要",
+       "bú yào",
+       "don't"
+      ],
+      [
+       "太",
+       "tài",
+       "too (much); extremely"
+      ],
+      [
+       "紧张",
+       "jǐn zhāng",
+       "nervous; tense"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "首先，我有能力考好；其次，我也很幸运。",
+     "en": "First, I have the ability to do well; second, I am also lucky.",
+     "tokens": [
+      [
+       "首先",
+       "shǒu xiān",
+       "first of all"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "有",
+       "yǒu",
+       "to have; there is"
+      ],
+      [
+       "能力",
+       "néng lì",
+       "ability"
+      ],
+      [
+       "考",
+       "kǎo",
+       "to take an exam"
+      ],
+      [
+       "好",
+       "hǎo",
+       "good; well"
+      ],
+      [
+       "；",
+       "",
+       ""
+      ],
+      [
+       "其次",
+       "qí cì",
+       "secondly; next"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "幸运",
+       "xìng yùn",
+       "lucky"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "要是考得不好，我只好再来一次。",
+     "en": "If I don't do well, I'll just have to try again.",
+     "tokens": [
+      [
+       "要是",
+       "yào shi",
+       "if"
+      ],
+      [
+       "考",
+       "kǎo",
+       "to take an exam"
+      ],
+      [
+       "得",
+       "dé",
+       "to get; to obtain"
+      ],
+      [
+       "不",
+       "bù",
+       "not; no"
+      ],
+      [
+       "好",
+       "hǎo",
+       "good; well"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "只好",
+       "zhǐ hǎo",
+       "to have no choice but to"
+      ],
+      [
+       "再",
+       "zài",
+       "again"
+      ],
+      [
+       "来",
+       "lái",
+       "to come"
+      ],
+      [
+       "一",
+       "yī",
+       "one"
+      ],
+      [
+       "次",
+       "cì",
+       "time (occurrence)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "只有认真，才会有好的结果。",
+     "en": "Only by being serious will there be a good result.",
+     "tokens": [
+      [
+       "只有",
+       "zhǐ yǒu",
+       "only; only if"
+      ],
+      [
+       "认真",
+       "rèn zhēn",
+       "serious; conscientious"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "才",
+       "cái",
+       "only then; just"
+      ],
+      [
+       "会",
+       "huì",
+       "can; know how to; will"
+      ],
+      [
+       "有",
+       "yǒu",
+       "to have; there is"
+      ],
+      [
+       "好",
+       "hǎo",
+       "good; well"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "结果",
+       "jié guǒ",
+       "result; as a result"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "How does the speaker feel before the exam?",
+     "options": [
+      "Angry",
+      "Sleepy",
+      "Nervous",
+      "Bored"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the teacher say?",
+     "options": [
+      "Don't be afraid",
+      "Go home",
+      "Study more",
+      "The exam is cancelled"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What will the speaker do if the result is bad?",
+     "options": [
+      "Stop studying",
+      "Try again",
+      "Change school",
+      "Cry"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "zh3-c10",
+   "chapter": 9,
+   "title": "我的朋友",
+   "title_en": "My friend",
+   "sentences": [
+    {
+     "text": "我的朋友小李性格很好，很积极，也很主动。",
+     "en": "My friend Xiao Li has a good character, and is very positive and takes the initiative.",
+     "tokens": [
+      [
+       "我的",
+       "wǒ de",
+       "my"
+      ],
+      [
+       "朋友",
+       "péng you",
+       "friend"
+      ],
+      [
+       "小李",
+       "Xiǎo Lǐ",
+       "Xiao Li (name)"
+      ],
+      [
+       "性格",
+       "xìng gé",
+       "personality; character"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "好",
+       "hǎo",
+       "good; well"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "积极",
+       "jī jí",
+       "active; positive"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "主动",
+       "zhǔ dòng",
+       "on one's own initiative"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "他有很多优点，比如坚强，也很可靠。",
+     "en": "He has many good points, such as being strong and reliable.",
+     "tokens": [
+      [
+       "他",
+       "tā",
+       "he; him"
+      ],
+      [
+       "有",
+       "yǒu",
+       "to have; there is"
+      ],
+      [
+       "很多",
+       "hěn duō",
+       "many"
+      ],
+      [
+       "优点",
+       "yōu diǎn",
+       "merit; strong point"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "比如",
+       "bǐ rú",
+       "for example"
+      ],
+      [
+       "坚强",
+       "jiān qiáng",
+       "strong; firm"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "可靠",
+       "kě kào",
+       "reliable"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "当然，他也有缺点：房间总是很乱。",
+     "en": "Of course he also has a fault: his room is always messy.",
+     "tokens": [
+      [
+       "当然",
+       "dāng rán",
+       "of course"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "他",
+       "tā",
+       "he; him"
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "有",
+       "yǒu",
+       "to have; there is"
+      ],
+      [
+       "缺点",
+       "quē diǎn",
+       "shortcoming"
+      ],
+      [
+       "：",
+       "",
+       ""
+      ],
+      [
+       "房间",
+       "fáng jiān",
+       "room"
+      ],
+      [
+       "总是",
+       "zǒng shì",
+       "always"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "乱",
+       "luàn",
+       "messy; at random"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "他的书包又旧又破，但是他看起来很高兴。",
+     "en": "His schoolbag is old and torn, but he looks very happy.",
+     "tokens": [
+      [
+       "他的",
+       "tā de",
+       "his"
+      ],
+      [
+       "书包",
+       "shū bāo",
+       "schoolbag"
+      ],
+      [
+       "又",
+       "yòu",
+       "again; also"
+      ],
+      [
+       "旧",
+       "jiù",
+       "old; used"
+      ],
+      [
+       "又",
+       "yòu",
+       "again; also"
+      ],
+      [
+       "破",
+       "pò",
+       "broken; to break"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "但是",
+       "dàn shì",
+       "but"
+      ],
+      [
+       "他",
+       "tā",
+       "he; him"
+      ],
+      [
+       "看起来",
+       "kàn qǐ lai",
+       "to look; it seems"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "高兴",
+       "gāo xìng",
+       "happy; glad"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "他的歌声很动人，唱得很精彩。",
+     "en": "His singing voice is moving and he sings wonderfully.",
+     "tokens": [
+      [
+       "他的",
+       "tā de",
+       "his"
+      ],
+      [
+       "歌声",
+       "gē shēng",
+       "singing voice"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "动人",
+       "dòng rén",
+       "moving; touching"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "唱",
+       "chàng",
+       "to sing"
+      ],
+      [
+       "得",
+       "dé",
+       "to get; to obtain"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "精彩",
+       "jīng cǎi",
+       "wonderful; brilliant"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "有些事情很复杂，但是他觉得很简单，不怕麻烦。",
+     "en": "Some things are complicated, but he finds them simple and doesn't fear trouble.",
+     "tokens": [
+      [
+       "有些",
+       "yǒu xiē",
+       "some; somewhat"
+      ],
+      [
+       "事情",
+       "shì qing",
+       "matter; thing"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "复杂",
+       "fù zá",
+       "complicated"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "但是",
+       "dàn shì",
+       "but"
+      ],
+      [
+       "他",
+       "tā",
+       "he; him"
+      ],
+      [
+       "觉得",
+       "jué de",
+       "to think; to feel"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "简单",
+       "jiǎn dān",
+       "simple"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "不",
+       "bù",
+       "not; no"
+      ],
+      [
+       "怕",
+       "pà",
+       "to be afraid"
+      ],
+      [
+       "麻烦",
+       "má fan",
+       "trouble; troublesome; to bother"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我觉得他是一个完美的朋友。",
+     "en": "I think he is a perfect friend.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "觉得",
+       "jué de",
+       "to think; to feel"
+      ],
+      [
+       "他",
+       "tā",
+       "he; him"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "一个",
+       "yí gè",
+       "a"
+      ],
+      [
+       "完美",
+       "wán měi",
+       "perfect"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "朋友",
+       "péng you",
+       "friend"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is Xiao Li's fault?",
+     "options": [
+      "His room is always messy",
+      "He is always late",
+      "He is lazy",
+      "He sings badly"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is his schoolbag like?",
+     "options": [
+      "New and clean",
+      "Old and torn",
+      "Big and heavy",
+      "Red"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the speaker think of him?",
+     "options": [
+      "He is a perfect friend",
+      "He is too noisy",
+      "He is boring",
+      "He is not reliable"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "zh3-c11",
+   "chapter": 10,
+   "title": "城市的变化",
+   "title_en": "How the city has changed",
+   "sentences": [
+    {
+     "text": "十年以来，我们的城市发生了很大的变化。",
+     "en": "In the ten years since, our city has changed a great deal.",
+     "tokens": [
+      [
+       "十",
+       "shí",
+       "ten"
+      ],
+      [
+       "年",
+       "nián",
+       "year"
+      ],
+      [
+       "以来",
+       "yǐ lái",
+       "since"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "城市",
+       "chéng shì",
+       "city"
+      ],
+      [
+       "发生",
+       "fā shēng",
+       "to happen"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "大",
+       "dà",
+       "big; large"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "变化",
+       "biàn huà",
+       "change; to change"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "新的路和楼建成了，城市发展得很快。",
+     "en": "New roads and buildings have been completed, and the city has grown fast.",
+     "tokens": [
+      [
+       "新",
+       "xīn",
+       "new"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "路",
+       "lù",
+       "road; way"
+      ],
+      [
+       "和",
+       "hé",
+       "and; with"
+      ],
+      [
+       "楼",
+       "lóu",
+       "building; floor"
+      ],
+      [
+       "建成",
+       "jiàn chéng",
+       "to complete (building)"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "城市",
+       "chéng shì",
+       "city"
+      ],
+      [
+       "发展",
+       "fā zhǎn",
+       "to develop; development"
+      ],
+      [
+       "得",
+       "dé",
+       "to get; to obtain"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "快",
+       "kuài",
+       "fast; quickly"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "人越来越多，车也增加了。",
+     "en": "There are more and more people, and the number of cars has also grown.",
+     "tokens": [
+      [
+       "人",
+       "rén",
+       "person; people"
+      ],
+      [
+       "越来越",
+       "yuè lái yuè",
+       "more and more"
+      ],
+      [
+       "多",
+       "duō",
+       "many; much"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "车",
+       "chē",
+       "vehicle; car"
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "增加",
+       "zēng jiā",
+       "to increase"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "大家开始节约用水，不再浪费。",
+     "en": "Everyone has started to save water and no longer wastes it.",
+     "tokens": [
+      [
+       "大家",
+       "dà jiā",
+       "everyone"
+      ],
+      [
+       "开始",
+       "kāi shǐ",
+       "to start; beginning"
+      ],
+      [
+       "节约",
+       "jié yuē",
+       "to save; to economize"
+      ],
+      [
+       "用",
+       "yòng",
+       "to use"
+      ],
+      [
+       "水",
+       "shuǐ",
+       "water"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "不",
+       "bù",
+       "not; no"
+      ],
+      [
+       "再",
+       "zài",
+       "again"
+      ],
+      [
+       "浪费",
+       "làng fèi",
+       "to waste"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "旧的房子消失了，新的公园建立起来。",
+     "en": "Old houses have disappeared and new parks have been established.",
+     "tokens": [
+      [
+       "旧",
+       "jiù",
+       "old; used"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "房子",
+       "fáng zi",
+       "house"
+      ],
+      [
+       "消失",
+       "xiāo shī",
+       "to disappear"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "新",
+       "xīn",
+       "new"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "公园",
+       "gōng yuán",
+       "park"
+      ],
+      [
+       "建立",
+       "jiàn lì",
+       "to establish"
+      ],
+      [
+       "起来",
+       "qǐ lai",
+       "to get up; to rise"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "去年，一个新的学校成立了，孩子们很高兴。",
+     "en": "Last year a new school was founded, and the children are very happy.",
+     "tokens": [
+      [
+       "去年",
+       "qù nián",
+       "last year"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "一个",
+       "yí gè",
+       "a"
+      ],
+      [
+       "新",
+       "xīn",
+       "new"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "学校",
+       "xué xiào",
+       "school"
+      ],
+      [
+       "成立",
+       "chéng lì",
+       "to found; to establish"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "孩子",
+       "hái zi",
+       "child"
+      ],
+      [
+       "们",
+       "men",
+       "(plural suffix)"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "高兴",
+       "gāo xìng",
+       "happy; glad"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我觉得，这些变化是一种进步。",
+     "en": "I think these changes are a kind of progress.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "觉得",
+       "jué de",
+       "to think; to feel"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "这些",
+       "zhè xiē",
+       "these"
+      ],
+      [
+       "变化",
+       "biàn huà",
+       "change; to change"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "一",
+       "yī",
+       "one"
+      ],
+      [
+       "种",
+       "zhǒng",
+       "kind; type; to plant"
+      ],
+      [
+       "进步",
+       "jìn bù",
+       "progress; to improve"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "How long has the city been changing?",
+     "options": [
+      "One year",
+      "Ten years",
+      "Twenty years",
+      "Five years"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What has started to be saved?",
+     "options": [
+      "Money",
+      "Time",
+      "Water",
+      "Paper"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was founded last year?",
+     "options": [
+      "A park",
+      "A new school",
+      "A factory",
+      "A hospital"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "zh3-c12",
+   "chapter": 11,
+   "title": "一起做计划",
+   "title_en": "Making a plan together",
+   "sentences": [
+    {
+     "text": "周末我们想一起去旅行，大家开会安排。",
+     "en": "We want to travel together at the weekend, and everyone meets to arrange it.",
+     "tokens": [
+      [
+       "周末",
+       "zhōu mò",
+       "weekend"
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "想",
+       "xiǎng",
+       "to want; to think; to miss"
+      ],
+      [
+       "一起",
+       "yì qǐ",
+       "together"
+      ],
+      [
+       "去",
+       "qù",
+       "to go"
+      ],
+      [
+       "旅行",
+       "lǚ xíng",
+       "to travel; trip"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "大家",
+       "dà jiā",
+       "everyone"
+      ],
+      [
+       "开会",
+       "kāi huì",
+       "to have a meeting"
+      ],
+      [
+       "安排",
+       "ān pái",
+       "to arrange; arrangement"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "小王建议去海边，大家都同意。",
+     "en": "Xiao Wang suggests going to the seaside, and everyone agrees.",
+     "tokens": [
+      [
+       "小王",
+       "Xiǎo Wáng",
+       "Xiao Wang (name)"
+      ],
+      [
+       "建议",
+       "jiàn yì",
+       "to suggest; suggestion"
+      ],
+      [
+       "去",
+       "qù",
+       "to go"
+      ],
+      [
+       "海边",
+       "hǎi biān",
+       "seaside"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "大家",
+       "dà jiā",
+       "everyone"
+      ],
+      [
+       "都",
+       "dōu",
+       "all; both"
+      ],
+      [
+       "同意",
+       "tóng yì",
+       "to agree"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "只有小李反对，他怕下雨。",
+     "en": "Only Xiao Li objects, because he is afraid of rain.",
+     "tokens": [
+      [
+       "只有",
+       "zhǐ yǒu",
+       "only; only if"
+      ],
+      [
+       "小李",
+       "Xiǎo Lǐ",
+       "Xiao Li (name)"
+      ],
+      [
+       "反对",
+       "fǎn duì",
+       "to oppose"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "他",
+       "tā",
+       "he; him"
+      ],
+      [
+       "怕",
+       "pà",
+       "to be afraid"
+      ],
+      [
+       "下雨",
+       "xià yǔ",
+       "to rain"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我们互相合作，制定了一个计划。",
+     "en": "We cooperate with each other and draw up a plan.",
+     "tokens": [
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "互相",
+       "hù xiāng",
+       "each other"
+      ],
+      [
+       "合作",
+       "hé zuò",
+       "to cooperate"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "制定",
+       "zhì dìng",
+       "to draw up; to formulate"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "一个",
+       "yí gè",
+       "a"
+      ],
+      [
+       "计划",
+       "jì huà",
+       "plan; to plan"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我们决定提前订旅馆，也要注意天气。",
+     "en": "We decide to book a hotel in advance and also to watch the weather.",
+     "tokens": [
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "决定",
+       "jué dìng",
+       "to decide; decision"
+      ],
+      [
+       "提前",
+       "tí qián",
+       "in advance; to move up"
+      ],
+      [
+       "订",
+       "dìng",
+       "to book; to subscribe"
+      ],
+      [
+       "旅馆",
+       "lǚ guǎn",
+       "hotel"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "要",
+       "yào",
+       "to want; will"
+      ],
+      [
+       "注意",
+       "zhù yì",
+       "to pay attention"
+      ],
+      [
+       "天气",
+       "tiān qì",
+       "weather"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "小李最后也支持了这个决定。",
+     "en": "In the end Xiao Li also supports the decision.",
+     "tokens": [
+      [
+       "小李",
+       "Xiǎo Lǐ",
+       "Xiao Li (name)"
+      ],
+      [
+       "最后",
+       "zuì hòu",
+       "finally; last"
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "支持",
+       "zhī chí",
+       "to support"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "这个",
+       "zhè ge",
+       "this"
+      ],
+      [
+       "决定",
+       "jué dìng",
+       "to decide; decision"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我们互相握手，大家都很高兴。",
+     "en": "We shake hands with each other, and everyone is very happy.",
+     "tokens": [
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "互相",
+       "hù xiāng",
+       "each other"
+      ],
+      [
+       "握手",
+       "wò shǒu",
+       "to shake hands"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "大家",
+       "dà jiā",
+       "everyone"
+      ],
+      [
+       "都",
+       "dōu",
+       "all; both"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "高兴",
+       "gāo xìng",
+       "happy; glad"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where does Xiao Wang suggest going?",
+     "options": [
+      "To the mountains",
+      "To the seaside",
+      "To Beijing",
+      "To a museum"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Xiao Li object?",
+     "options": [
+      "He is afraid of rain",
+      "He is busy",
+      "He has no money",
+      "He doesn't like travel"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do they decide to do?",
+     "options": [
+      "Book a hotel in advance",
+      "Stay at home",
+      "Take a train",
+      "Cancel the trip"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "zh3-c13",
+   "chapter": 12,
+   "title": "一个小事故",
+   "title_en": "A small accident",
+   "sentences": [
+    {
+     "text": "昨天路上发生了一个小事故，没有人受伤。",
+     "en": "Yesterday a small accident happened on the road, and nobody was hurt.",
+     "tokens": [
+      [
+       "昨天",
+       "zuó tiān",
+       "yesterday"
+      ],
+      [
+       "路上",
+       "lù shang",
+       "on the way"
+      ],
+      [
+       "发生",
+       "fā shēng",
+       "to happen"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "一个",
+       "yí gè",
+       "a"
+      ],
+      [
+       "小",
+       "xiǎo",
+       "small; little"
+      ],
+      [
+       "事故",
+       "shì gù",
+       "accident"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "没有",
+       "méi yǒu",
+       "not have; there is not; did not"
+      ],
+      [
+       "人",
+       "rén",
+       "person; people"
+      ],
+      [
+       "受伤",
+       "shòu shāng",
+       "to get injured"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "警察很快到了现场，调查了事故的情况。",
+     "en": "The police quickly reached the scene and investigated what had happened.",
+     "tokens": [
+      [
+       "警察",
+       "jǐng chá",
+       "police; police officer"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "快",
+       "kuài",
+       "fast; quickly"
+      ],
+      [
+       "到",
+       "dào",
+       "to arrive; to reach"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "现场",
+       "xiàn chǎng",
+       "scene; on the spot"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "调查",
+       "diào chá",
+       "to investigate; survey"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "事故",
+       "shì gù",
+       "accident"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "情况",
+       "qíng kuàng",
+       "situation"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "原因是那个人太累了。",
+     "en": "The reason was that the person was too tired.",
+     "tokens": [
+      [
+       "原因",
+       "yuán yīn",
+       "reason; cause"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "那",
+       "nà",
+       "that"
+      ],
+      [
+       "个人",
+       "gè rén",
+       "individual; personal"
+      ],
+      [
+       "太",
+       "tài",
+       "too (much); extremely"
+      ],
+      [
+       "累",
+       "lèi",
+       "tired"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "警察说，这样的危险很常见，要注意防止。",
+     "en": "The police say such dangers are common and we must be careful to prevent them.",
+     "tokens": [
+      [
+       "警察",
+       "jǐng chá",
+       "police; police officer"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "这样",
+       "zhè yàng",
+       "like this"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "危险",
+       "wēi xiǎn",
+       "danger; dangerous"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "常见",
+       "cháng jiàn",
+       "common; commonly seen"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "要",
+       "yào",
+       "to want; will"
+      ],
+      [
+       "注意",
+       "zhù yì",
+       "to pay attention"
+      ],
+      [
+       "防止",
+       "fáng zhǐ",
+       "to prevent"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "大家一起解决了问题，没有更大的麻烦。",
+     "en": "Everyone solved the problem together, and there was no bigger trouble.",
+     "tokens": [
+      [
+       "大家",
+       "dà jiā",
+       "everyone"
+      ],
+      [
+       "一起",
+       "yì qǐ",
+       "together"
+      ],
+      [
+       "解决",
+       "jiě jué",
+       "to solve"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "问题",
+       "wèn tí",
+       "question; problem"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "没有",
+       "méi yǒu",
+       "not have; there is not; did not"
+      ],
+      [
+       "更",
+       "gèng",
+       "more; even more"
+      ],
+      [
+       "大",
+       "dà",
+       "big; large"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "麻烦",
+       "má fan",
+       "trouble; troublesome; to bother"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "他保证以后会更小心，也会好好休息。",
+     "en": "He promises to be more careful in future and to get enough rest.",
+     "tokens": [
+      [
+       "他",
+       "tā",
+       "he; him"
+      ],
+      [
+       "保证",
+       "bǎo zhèng",
+       "to guarantee"
+      ],
+      [
+       "以后",
+       "yǐ hòu",
+       "after; later"
+      ],
+      [
+       "会",
+       "huì",
+       "can; know how to; will"
+      ],
+      [
+       "更",
+       "gèng",
+       "more; even more"
+      ],
+      [
+       "小心",
+       "xiǎo xīn",
+       "careful; to be careful"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "会",
+       "huì",
+       "can; know how to; will"
+      ],
+      [
+       "好好",
+       "hǎo hǎo",
+       "well; properly"
+      ],
+      [
+       "休息",
+       "xiū xi",
+       "to rest"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "这件事证明，保护自己很重要。",
+     "en": "This matter proves that protecting yourself is important.",
+     "tokens": [
+      [
+       "这",
+       "zhè",
+       "this"
+      ],
+      [
+       "件",
+       "jiàn",
+       "measure word for clothes, matters"
+      ],
+      [
+       "事",
+       "shì",
+       "matter; thing"
+      ],
+      [
+       "证明",
+       "zhèng míng",
+       "to prove; proof"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "保护",
+       "bǎo hù",
+       "to protect"
+      ],
+      [
+       "自己",
+       "zì jǐ",
+       "oneself"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "重要",
+       "zhòng yào",
+       "important"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Was anyone hurt?",
+     "options": [
+      "Yes, many people",
+      "Yes, one person",
+      "No one",
+      "A police officer"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the accident happen?",
+     "options": [
+      "The road was wet",
+      "The person was too tired",
+      "A car broke down",
+      "It was dark"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the person promise?",
+     "options": [
+      "To be more careful",
+      "To drive faster",
+      "To pay money",
+      "To leave town"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "zh3-c14",
+   "chapter": 13,
+   "title": "学汉语的经验",
+   "title_en": "Experience in learning Chinese",
+   "sentences": [
+    {
+     "text": "学汉语需要坚持，这是我的经验。",
+     "en": "Learning Chinese takes persistence; that is my experience.",
+     "tokens": [
+      [
+       "学",
+       "xué",
+       "to learn"
+      ],
+      [
+       "汉语",
+       "hàn yǔ",
+       "Chinese (language)"
+      ],
+      [
+       "需要",
+       "xū yào",
+       "to need; needs"
+      ],
+      [
+       "坚持",
+       "jiān chí",
+       "to persist; to insist"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "这",
+       "zhè",
+       "this"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "我的",
+       "wǒ de",
+       "my"
+      ],
+      [
+       "经验",
+       "jīng yàn",
+       "experience"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我每天保持学习，尽量多说多听。",
+     "en": "I keep studying every day and try to speak and listen as much as possible.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "每天",
+       "měi tiān",
+       "every day"
+      ],
+      [
+       "保持",
+       "bǎo chí",
+       "to keep; to maintain"
+      ],
+      [
+       "学习",
+       "xué xí",
+       "to study; to learn"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "尽量",
+       "jǐn liàng",
+       "as much as possible"
+      ],
+      [
+       "多",
+       "duō",
+       "many; much"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "多",
+       "duō",
+       "many; much"
+      ],
+      [
+       "听",
+       "tīng",
+       "to listen; to hear"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "开始的时候，这很困难，我常常觉得奇怪。",
+     "en": "At the start it was difficult, and I often found it strange.",
+     "tokens": [
+      [
+       "开始",
+       "kāi shǐ",
+       "to start; beginning"
+      ],
+      [
+       "的时候",
+       "de shí hou",
+       "when"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "这",
+       "zhè",
+       "this"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "困难",
+       "kùn nan",
+       "difficulty; difficult"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "常常",
+       "cháng cháng",
+       "often"
+      ],
+      [
+       "觉得",
+       "jué de",
+       "to think; to feel"
+      ],
+      [
+       "奇怪",
+       "qí guài",
+       "strange"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "但是我深入学习，慢慢适应了。",
+     "en": "But I studied more deeply and slowly got used to it.",
+     "tokens": [
+      [
+       "但是",
+       "dàn shì",
+       "but"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "深入",
+       "shēn rù",
+       "to go deep into; thorough"
+      ],
+      [
+       "学习",
+       "xué xí",
+       "to study; to learn"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "慢慢",
+       "màn màn",
+       "slowly"
+      ],
+      [
+       "适应",
+       "shì yìng",
+       "to adapt"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我利用手机，每天读一点儿，写一点儿。",
+     "en": "I use my phone to read a little and write a little every day.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "利用",
+       "lì yòng",
+       "to use; to make use of"
+      ],
+      [
+       "手机",
+       "shǒu jī",
+       "mobile phone"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "每天",
+       "měi tiān",
+       "every day"
+      ],
+      [
+       "读",
+       "dú",
+       "to read (aloud); to study"
+      ],
+      [
+       "一点儿",
+       "yì diǎnr",
+       "a little"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "写",
+       "xiě",
+       "to write"
+      ],
+      [
+       "一点儿",
+       "yì diǎnr",
+       "a little"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "突然有一天，我发现自己可以表达想法了。",
+     "en": "Suddenly one day I found that I could express my ideas.",
+     "tokens": [
+      [
+       "突然",
+       "tū rán",
+       "sudden; suddenly"
+      ],
+      [
+       "有一天",
+       "yǒu yì tiān",
+       "one day"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "发现",
+       "fā xiàn",
+       "to discover; to find"
+      ],
+      [
+       "自己",
+       "zì jǐ",
+       "oneself"
+      ],
+      [
+       "可以",
+       "kě yǐ",
+       "can; may"
+      ],
+      [
+       "表达",
+       "biǎo dá",
+       "to express"
+      ],
+      [
+       "想法",
+       "xiǎng fǎ",
+       "idea; opinion"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "这个过程很有价值，我基本上喜欢上了汉语。",
+     "en": "The process was valuable, and I have basically come to like Chinese.",
+     "tokens": [
+      [
+       "这个",
+       "zhè ge",
+       "this"
+      ],
+      [
+       "过程",
+       "guò chéng",
+       "process"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "有",
+       "yǒu",
+       "to have; there is"
+      ],
+      [
+       "价值",
+       "jià zhí",
+       "value"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "基本上",
+       "jī běn shàng",
+       "basically; mainly"
+      ],
+      [
+       "喜欢",
+       "xǐ huan",
+       "to like"
+      ],
+      [
+       "上",
+       "shàng",
+       "up; on; above"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "汉语",
+       "hàn yǔ",
+       "Chinese (language)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does learning Chinese need?",
+     "options": [
+      "Persistence",
+      "A lot of money",
+      "A teacher in China",
+      "A big dictionary"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the speaker use every day?",
+     "options": [
+      "A newspaper",
+      "A phone",
+      "A radio",
+      "A TV"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happened suddenly one day?",
+     "options": [
+      "The speaker could express ideas",
+      "The speaker forgot words",
+      "A teacher left",
+      "An exam was set"
+     ],
+     "answer": 0
+    }
+   ]
   }
  ]
 }

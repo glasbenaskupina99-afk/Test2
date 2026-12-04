@@ -63,6 +63,8 @@ for (const level of LEVELS) {
     }
     // Every chapter but kana ends with its gate.
     for (const c of p.chapters) assert.equal(c.stones[c.stones.length - 1].kind === "gate", level[0] !== "Kana", `chapter ${c.n + 1} ends with a gate`);
+    // Every chapter of a course with stories has one to read.
+    if (stories.length) for (const c of p.chapters) assert.ok(c.stones.some((s) => s.kind === "story"), `${level[0]} chapter ${c.n + 1} has a story`);
     // Stories: each one on the path once.
     assert.deepEqual(stones.filter((s) => s.kind === "story").map((s) => s.story).sort(), stories.map((s: any) => s.id).sort());
   });

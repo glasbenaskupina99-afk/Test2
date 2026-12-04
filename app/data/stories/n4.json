@@ -5175,6 +5175,3827 @@
      "answer": 2
     }
    ]
+  },
+  {
+   "id": "ja4-c1",
+   "chapter": 0,
+   "title": "春の予定",
+   "title_en": "Plans for spring",
+   "sentences": [
+    {
+     "text": "春になりました。家族みんなで花見に行く予定です。",
+     "reading": "はるになりました。かぞくみんなではなみにいくよていです。",
+     "en": "Spring has come. The whole family plans to go cherry-blossom viewing.",
+     "tokens": [
+      [
+       "春",
+       "はる",
+       "spring"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "なりました",
+       "なりました",
+       "became"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "家族",
+       "かぞく",
+       "family"
+      ],
+      [
+       "みんな",
+       "みんな",
+       "everyone"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "花見",
+       "はなみ",
+       "cherry-blossom viewing"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "行く",
+       "いく",
+       "to go"
+      ],
+      [
+       "予定",
+       "よてい",
+       "plan"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "両親と兄と姉も来ます。",
+     "reading": "りょうしんとあにとあねもきます。",
+     "en": "My parents, older brother and older sister are coming too.",
+     "tokens": [
+      [
+       "両親",
+       "りょうしん",
+       "parents"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "兄",
+       "あに",
+       "(my) older brother"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "姉",
+       "あね",
+       "(my) older sister"
+      ],
+      [
+       "も",
+       "も",
+       "(also)"
+      ],
+      [
+       "来ます",
+       "きます",
+       "to come"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "私は準備をして、予定を確認しました。",
+     "reading": "わたしはじゅんびをして、よていをかくにんしました。",
+     "en": "I got ready and checked the plan.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "準備",
+       "じゅんび",
+       "preparation"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "して",
+       "して",
+       "doing"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "予定",
+       "よてい",
+       "plan"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "確認",
+       "かくにん",
+       "check"
+      ],
+      [
+       "しました",
+       "しました",
+       "did"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "犬も一緒に行きます。",
+     "reading": "いぬもいっしょにいきます。",
+     "en": "The dog is coming along too.",
+     "tokens": [
+      [
+       "犬",
+       "いぬ",
+       "dog"
+      ],
+      [
+       "も",
+       "も",
+       "(also)"
+      ],
+      [
+       "一緒に",
+       "いっしょに",
+       "together"
+      ],
+      [
+       "行きます",
+       "いきます",
+       "to go"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "空気はまだ少し寒いですが、花はとてもきれいです。",
+     "reading": "くうきはまだすこしさむいですが、はなはとてもきれいです。",
+     "en": "The air is still a little cold, but the flowers are very pretty.",
+     "tokens": [
+      [
+       "空気",
+       "くうき",
+       "air"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "まだ",
+       "まだ",
+       "still; not yet"
+      ],
+      [
+       "少し",
+       "すこし",
+       "a little"
+      ],
+      [
+       "寒い",
+       "さむい",
+       "cold"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "花",
+       "はな",
+       "flower"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "とても",
+       "とても",
+       "very"
+      ],
+      [
+       "きれい",
+       "きれい",
+       "pretty; clean"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "会社の同僚も来る予定でしたが、都合が悪くて欠席です。",
+     "reading": "かいしゃのどうりょうもくるよていでしたが、つごうがわるくてけっせきです。",
+     "en": "A colleague from work was going to come too, but it's inconvenient for him, so he is absent.",
+     "tokens": [
+      [
+       "会社",
+       "かいしゃ",
+       "company"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "同僚",
+       "どうりょう",
+       "colleague"
+      ],
+      [
+       "も",
+       "も",
+       "(also)"
+      ],
+      [
+       "来る",
+       "くる",
+       "to come"
+      ],
+      [
+       "予定",
+       "よてい",
+       "plan"
+      ],
+      [
+       "でした",
+       "でした",
+       "was"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "都合",
+       "つごう",
+       "convenience; circumstances"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "悪くて",
+       "わるくて",
+       "bad (and)"
+      ],
+      [
+       "欠席",
+       "けっせき",
+       "absence"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "来年も、また家族で花見に行きたいです。",
+     "reading": "らいねんも、またかぞくではなみにいきたいです。",
+     "en": "Next year I want to go cherry-blossom viewing with my family again.",
+     "tokens": [
+      [
+       "来年",
+       "らいねん",
+       "next year"
+      ],
+      [
+       "も",
+       "も",
+       "(also)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "また",
+       "また",
+       "again"
+      ],
+      [
+       "家族",
+       "かぞく",
+       "family"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "花見",
+       "はなみ",
+       "cherry-blossom viewing"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "行きたい",
+       "いきたい",
+       "to go"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the family plan to do?",
+     "options": [
+      "Go to the sea",
+      "Go cherry-blossom viewing",
+      "Climb a mountain",
+      "Visit a shrine"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who comes along too?",
+     "options": [
+      "The dog",
+      "A cat",
+      "A bird",
+      "A goldfish"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why can the colleague not come?",
+     "options": [
+      "It is inconvenient for him",
+      "He is ill",
+      "He is on a trip",
+      "It rains"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ja4-c2",
+   "chapter": 1,
+   "title": "本屋で",
+   "title_en": "At the bookshop",
+   "sentences": [
+    {
+     "text": "町の本屋は、駅の近くにあります。",
+     "reading": "まちのほんやは、えきのちかくにあります。",
+     "en": "The town's bookshop is near the station.",
+     "tokens": [
+      [
+       "町",
+       "まち",
+       "town"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "本屋",
+       "ほんや",
+       "bookshop"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "駅",
+       "えき",
+       "station"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "近く",
+       "ちかく",
+       "near"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "あります",
+       "あります",
+       "there are"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "このあいだ、店員さんに質問しました。",
+     "reading": "このあいだ、てんいんさんにしつもんしました。",
+     "en": "The other day I asked a shop assistant a question.",
+     "tokens": [
+      [
+       "このあいだ",
+       "このあいだ",
+       "the other day"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "店員",
+       "てんいん",
+       "shop assistant"
+      ],
+      [
+       "さん",
+       "さん",
+       "Ms."
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "質問",
+       "しつもん",
+       "question"
+      ],
+      [
+       "しました",
+       "しました",
+       "did"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "私は日本語を勉強しています。漢字はなかなか難しいです。",
+     "reading": "わたしはにほんごをべんきょうしています。かんじはなかなかむずかしいです。",
+     "en": "I am studying Japanese. Kanji are quite difficult.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "日本語",
+       "にほんご",
+       "Japanese"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "勉強",
+       "べんきょう",
+       "study"
+      ],
+      [
+       "しています",
+       "しています",
+       "is doing"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "漢字",
+       "かんじ",
+       "kanji"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "なかなか",
+       "なかなか",
+       "quite; not easily"
+      ],
+      [
+       "難しい",
+       "むずかしい",
+       "difficult"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "店員さんは親切に教えてくれました。",
+     "reading": "てんいんさんはしんせつにおしえてくれました。",
+     "en": "The shop assistant kindly taught me.",
+     "tokens": [
+      [
+       "店員",
+       "てんいん",
+       "shop assistant"
+      ],
+      [
+       "さん",
+       "さん",
+       "Ms."
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "親切",
+       "しんせつ",
+       "kind"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "教えて",
+       "おしえて",
+       "tell"
+      ],
+      [
+       "くれました",
+       "くれました",
+       "(for us)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "買い物のあと、公園を歩きました。",
+     "reading": "かいもののあと、こうえんをあるきました。",
+     "en": "After shopping I walked in the park.",
+     "tokens": [
+      [
+       "買い物",
+       "かいもの",
+       "shopping"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "あと",
+       "あと",
+       "after"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "公園",
+       "こうえん",
+       "park"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "歩きました",
+       "あるきました",
+       "walked"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "懐かしい友だちに会って、とても幸せでした。",
+     "reading": "なつかしいともだちにあって、とてもしあわせでした。",
+     "en": "I met a dear old friend and was very happy.",
+     "tokens": [
+      [
+       "懐かしい",
+       "なつかしい",
+       "nostalgic"
+      ],
+      [
+       "友だち",
+       "ともだち",
+       "friend"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "会って",
+       "あって",
+       "to meet"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "とても",
+       "とても",
+       "very"
+      ],
+      [
+       "幸せ",
+       "しあわせ",
+       "happiness; happy"
+      ],
+      [
+       "でした",
+       "でした",
+       "was"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "やっぱり、勉強は楽しいです。",
+     "reading": "やっぱり、べんきょうはたのしいです。",
+     "en": "As I thought, studying is fun.",
+     "tokens": [
+      [
+       "やっぱり",
+       "やっぱり",
+       "as expected; after all"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "勉強",
+       "べんきょう",
+       "study"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "楽しい",
+       "たのしい",
+       "fun"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the bookshop?",
+     "options": [
+      "Near the station",
+      "In the park",
+      "Next to a bank",
+      "In a school"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the speaker find difficult?",
+     "options": [
+      "Kanji",
+      "Numbers",
+      "Hiragana",
+      "Grammar words"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does the speaker walk after shopping?",
+     "options": [
+      "In the park",
+      "To school",
+      "To the station",
+      "Home"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ja4-c3",
+   "chapter": 2,
+   "title": "会社で",
+   "title_en": "At the company",
+   "sentences": [
+    {
+     "text": "私は会社員です。事務所で働いています。",
+     "reading": "わたしはかいしゃいんです。じむしょではたらいています。",
+     "en": "I am an office worker. I work in an office.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "会社員",
+       "かいしゃいん",
+       "office worker"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "事務所",
+       "じむしょ",
+       "office"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "働いています",
+       "はたらいています",
+       "to work"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "今日は社長が会場に来ます。",
+     "reading": "きょうはしゃちょうがかいじょうにきます。",
+     "en": "Today the company president is coming to the venue.",
+     "tokens": [
+      [
+       "今日",
+       "きょう",
+       "today"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "社長",
+       "しゃちょう",
+       "president"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "会場",
+       "かいじょう",
+       "venue"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "来ます",
+       "きます",
+       "to come"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "私はしっかり準備をしました。",
+     "reading": "わたしはしっかりじゅんびをしました。",
+     "en": "I prepared thoroughly.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "しっかり",
+       "しっかり",
+       "firmly; reliably"
+      ],
+      [
+       "準備",
+       "じゅんび",
+       "preparation"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "しました",
+       "しました",
+       "did"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "社長は「失礼します」と言って、お土産をくれました。",
+     "reading": "しゃちょうは「しつれいします」といって、おみやげをくれました。",
+     "en": "The president said “excuse me” and gave me a souvenir.",
+     "tokens": [
+      [
+       "社長",
+       "しゃちょう",
+       "president"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "失礼",
+       "しつれい",
+       "rudeness; excuse me"
+      ],
+      [
+       "します",
+       "します",
+       "will do"
+      ],
+      [
+       "」",
+       "",
+       ""
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "言って",
+       "いって",
+       "to say"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "お土産",
+       "おみやげ",
+       "souvenirs"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "くれました",
+       "くれました",
+       "(for us)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "私は「ありがとうございます」と丁寧にお礼を言いました。",
+     "reading": "わたしは「ありがとうございます」とていねいにおれいをいいました。",
+     "en": "I politely thanked him, saying “thank you very much”.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "ありがとう",
+       "ありがとう",
+       "thank you"
+      ],
+      [
+       "ございます",
+       "ございます",
+       "to be (polite)"
+      ],
+      [
+       "」",
+       "",
+       ""
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "丁寧",
+       "ていねい",
+       "polite; careful"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "お礼",
+       "おれい",
+       "thanks; gratitude"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "言いました",
+       "いいました",
+       "to say"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "仕事のあと、祭りの見物に行きます。",
+     "reading": "しごとのあと、まつりのけんぶつにいきます。",
+     "en": "After work I'm going to watch the festival.",
+     "tokens": [
+      [
+       "仕事",
+       "しごと",
+       "work"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "あと",
+       "あと",
+       "after"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "祭り",
+       "まつり",
+       "festival"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "見物",
+       "けんぶつ",
+       "sightseeing"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "行きます",
+       "いきます",
+       "to go"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "とにかく、今日は忙しい一日でした。",
+     "reading": "とにかく、きょうはいそがしいついたちでした。",
+     "en": "Anyway, today was a busy day.",
+     "tokens": [
+      [
+       "とにかく",
+       "とにかく",
+       "anyway; at any rate"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "今日",
+       "きょう",
+       "today"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "忙しい",
+       "いそがしい",
+       "busy"
+      ],
+      [
+       "一日",
+       "ついたち",
+       "1st (of the month)"
+      ],
+      [
+       "でした",
+       "でした",
+       "was"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who comes to the venue?",
+     "options": [
+      "A friend",
+      "The president",
+      "A teacher",
+      "A doctor"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the president give?",
+     "options": [
+      "Money",
+      "A book",
+      "A souvenir",
+      "A ticket"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What will the speaker do after work?",
+     "options": [
+      "Go to a festival",
+      "Go home to sleep",
+      "Study",
+      "Go shopping"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ja4-c4",
+   "chapter": 3,
+   "title": "病気の日",
+   "title_en": "A sick day",
+   "sentences": [
+    {
+     "text": "朝、頭が痛くて、気分が悪かったです。",
+     "reading": "あさ、あたまがいたくて、きぶんがわるかったです。",
+     "en": "In the morning my head hurt and I felt bad.",
+     "tokens": [
+      [
+       "朝",
+       "あさ",
+       "morning"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "頭",
+       "あたま",
+       "head"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "痛くて",
+       "いたくて",
+       "painful"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "気分",
+       "きぶん",
+       "feeling; mood"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "悪かった",
+       "わるかった",
+       "was bad"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "病院へ行って、医者に見てもらいました。",
+     "reading": "びょういんへいって、いしゃにみてもらいました。",
+     "en": "I went to the hospital and had a doctor look at me.",
+     "tokens": [
+      [
+       "病院",
+       "びょういん",
+       "hospital"
+      ],
+      [
+       "へ",
+       "へ",
+       "(to)"
+      ],
+      [
+       "行って",
+       "いって",
+       "going"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "医者",
+       "いしゃ",
+       "doctor"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "見て",
+       "みて",
+       "to see; to watch"
+      ],
+      [
+       "もらいました",
+       "もらいました",
+       "received"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "医者は「心配しないでください。薬を飲めば、すぐ治りますよ」と言いました。",
+     "reading": "いしゃは「しんぱいしないでください。くすりをのめば、すぐなおりますよ」といいました。",
+     "en": "The doctor said: “Don't worry. If you take medicine you'll get better soon.”",
+     "tokens": [
+      [
+       "医者",
+       "いしゃ",
+       "doctor"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "心配",
+       "しんぱい",
+       "worry"
+      ],
+      [
+       "しない",
+       "しない",
+       "do not"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "ください",
+       "ください",
+       "please give me"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "薬",
+       "くすり",
+       "medicine"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "飲めば",
+       "のめば",
+       "to drink"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "すぐ",
+       "すぐ",
+       "right away"
+      ],
+      [
+       "治ります",
+       "なおります",
+       ""
+      ],
+      [
+       "よ",
+       "よ",
+       "(you know)"
+      ],
+      [
+       "」",
+       "",
+       ""
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "言いました",
+       "いいました",
+       "to say"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "病院の辺りには、神社もあって、静かでした。",
+     "reading": "びょういんのあたりには、じんじゃもあって、しずかでした。",
+     "en": "Around the hospital there was a shrine too, and it was quiet.",
+     "tokens": [
+      [
+       "病院",
+       "びょういん",
+       "hospital"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "辺り",
+       "あたり",
+       "vicinity; around"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "神社",
+       "じんじゃ",
+       "shrine"
+      ],
+      [
+       "も",
+       "も",
+       "(also)"
+      ],
+      [
+       "あって",
+       "あって",
+       "there is (and)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "静か",
+       "しずか",
+       "quiet"
+      ],
+      [
+       "でした",
+       "でした",
+       "was"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "昼ご飯は野菜とお茶だけにしました。",
+     "reading": "ひるごはんはやさいとおちゃだけにしました。",
+     "en": "For lunch I had only vegetables and tea.",
+     "tokens": [
+      [
+       "昼ご飯",
+       "ひるごはん",
+       "lunch"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "野菜",
+       "やさい",
+       "vegetables"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "お茶",
+       "おちゃ",
+       "tea"
+      ],
+      [
+       "だけ",
+       "だけ",
+       "only; just"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "しました",
+       "しました",
+       "did"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "夕飯は、もし元気になったら、肉を食べたいです。",
+     "reading": "ゆうはんは、もしげんきになったら、にくをたべたいです。",
+     "en": "For dinner, if I get better, I want to eat meat.",
+     "tokens": [
+      [
+       "夕飯",
+       "ゆうはん",
+       "dinner"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "もし",
+       "もし",
+       "if"
+      ],
+      [
+       "元気",
+       "げんき",
+       "healthy"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "なったら",
+       "なったら",
+       "if (it) becomes"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "肉",
+       "にく",
+       "meat"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "食べたい",
+       "たべたい",
+       "to eat"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "体に注意して、早く寝ます。",
+     "reading": "からだにちゅういして、はやくねます。",
+     "en": "I will take care of my body and go to bed early.",
+     "tokens": [
+      [
+       "体",
+       "からだ",
+       "body"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "注意",
+       "ちゅうい",
+       "care; caution"
+      ],
+      [
+       "して",
+       "して",
+       "doing"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "早く",
+       "はやく",
+       "early; quickly"
+      ],
+      [
+       "寝ます",
+       "ねます",
+       "to sleep; to go to bed"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was wrong in the morning?",
+     "options": [
+      "A headache and feeling bad",
+      "A broken leg",
+      "A toothache",
+      "A cold hand"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the speaker have for lunch?",
+     "options": [
+      "Meat and rice",
+      "Vegetables and tea",
+      "Noodles",
+      "Only water"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What will the speaker do tonight?",
+     "options": [
+      "Go to bed early",
+      "Go to the shrine",
+      "Go shopping",
+      "Study"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ja4-c5",
+   "chapter": 4,
+   "title": "京都の旅",
+   "title_en": "A trip to Kyoto",
+   "sentences": [
+    {
+     "text": "夏休みに、京都へ旅行に行きました。",
+     "reading": "なつやすみに、きょうとへりょこうにいきました。",
+     "en": "In the summer holidays I went on a trip to Kyoto.",
+     "tokens": [
+      [
+       "夏休み",
+       "なつやすみ",
+       "summer vacation"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "京都",
+       "きょうと",
+       "Kyoto"
+      ],
+      [
+       "へ",
+       "へ",
+       "(to)"
+      ],
+      [
+       "旅行",
+       "りょこう",
+       "trip"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "行きました",
+       "いきました",
+       "to go"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "東京から新幹線で行きました。",
+     "reading": "とうきょうからしんかんせんでいきました。",
+     "en": "I went from Tokyo by bullet train.",
+     "tokens": [
+      [
+       "東京",
+       "とうきょう",
+       "Tokyo"
+      ],
+      [
+       "から",
+       "から",
+       "from"
+      ],
+      [
+       "新幹線",
+       "しんかんせん",
+       "bullet train"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "行きました",
+       "いきました",
+       "to go"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "旅館の人が「ようこそ」と言いました。",
+     "reading": "りょかんのひとが「ようこそ」といいました。",
+     "en": "The people at the inn said “welcome”.",
+     "tokens": [
+      [
+       "旅館",
+       "りょかん",
+       "Japanese inn"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "人",
+       "ひと",
+       "person"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "ようこそ",
+       "ようこそ",
+       "welcome"
+      ],
+      [
+       "」",
+       "",
+       ""
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "言いました",
+       "いいました",
+       "to say"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "畳の部屋で、布団に寝ました。",
+     "reading": "たたみのへやで、ふとんにねました。",
+     "en": "I slept on a futon in a tatami room.",
+     "tokens": [
+      [
+       "畳",
+       "たたみ",
+       "tatami mat"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "部屋",
+       "へや",
+       "room"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "布団",
+       "ふとん",
+       "futon"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "寝ました",
+       "ねました",
+       "to sleep; to go to bed"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "私は写真をたくさん撮りました。",
+     "reading": "わたしはしゃしんをたくさんとりました。",
+     "en": "I took a lot of photos.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "写真",
+       "しゃしん",
+       "photo"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "たくさん",
+       "たくさん",
+       "a lot"
+      ],
+      [
+       "撮りました",
+       "とりました",
+       "to take (a photo)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "帰りに、お土産に人形を買いました。",
+     "reading": "きりに、おみやげににんぎょうをかいました。",
+     "en": "On the way back I bought a doll as a souvenir.",
+     "tokens": [
+      [
+       "帰",
+       "き",
+       ""
+      ],
+      [
+       "り",
+       "り",
+       ""
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "お土産",
+       "おみやげ",
+       "souvenirs"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "人形",
+       "にんぎょう",
+       "doll"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "買いました",
+       "かいました",
+       "to buy"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "世界の人が京都に来ますね。",
+     "reading": "せかいのひとがきょうとにきますね。",
+     "en": "People from all over the world come to Kyoto, don't they.",
+     "tokens": [
+      [
+       "世界",
+       "せかい",
+       "world"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "人",
+       "ひと",
+       "person"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "京都",
+       "きょうと",
+       "Kyoto"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "来ます",
+       "きます",
+       "to come"
+      ],
+      [
+       "ね",
+       "ね",
+       "(isn't it?)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where did the speaker go?",
+     "options": [
+      "Tokyo",
+      "Kyoto",
+      "Osaka",
+      "Hokkaido"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did the speaker travel from Tokyo?",
+     "options": [
+      "By bullet train",
+      "By plane",
+      "By bicycle",
+      "By bus"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the speaker buy as a souvenir?",
+     "options": [
+      "A doll",
+      "A book",
+      "Tea",
+      "A kimono"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ja4-c6",
+   "chapter": 5,
+   "title": "雨の日",
+   "title_en": "A rainy day",
+   "sentences": [
+    {
+     "text": "朝からざあざあ雨が降っています。",
+     "reading": "あさからざあざああめがふっています。",
+     "en": "It has been pouring with rain since morning.",
+     "tokens": [
+      [
+       "朝",
+       "あさ",
+       "morning"
+      ],
+      [
+       "から",
+       "から",
+       "from"
+      ],
+      [
+       "ざあざあ",
+       "ざあざあ",
+       "pouring (rain)"
+      ],
+      [
+       "雨",
+       "あめ",
+       "rain"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "降っています",
+       "ふっています",
+       "to fall (rain; snow)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "私は家でのんびりしています。",
+     "reading": "わたしはいえでのんびりしています。",
+     "en": "I am relaxing at home.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "家",
+       "いえ",
+       "house; home"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "のんびり",
+       "のんびり",
+       "relaxed; carefree"
+      ],
+      [
+       "しています",
+       "しています",
+       "is doing"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "急にコップが割れて、びっくりしました。",
+     "reading": "きゅうにこっぷがわれて、びっくりしました。",
+     "en": "Suddenly a cup broke, and I was surprised.",
+     "tokens": [
+      [
+       "急に",
+       "きゅうに",
+       "suddenly"
+      ],
+      [
+       "コップ",
+       "こっぷ",
+       "cup; glass"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "割れて",
+       "われて",
+       "to break; to crack"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "びっくり",
+       "びっくり",
+       "surprised"
+      ],
+      [
+       "しました",
+       "しました",
+       "did"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "弟は「大丈夫？」と言って、一緒に片づけてくれました。",
+     "reading": "おとうとは「だいじょうぶ？」といって、いっしょにかたづけてくれました。",
+     "en": "My younger brother said “Are you all right?” and helped me clear it up.",
+     "tokens": [
+      [
+       "弟",
+       "おとうと",
+       "younger brother"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "「",
+       "",
+       ""
+      ],
+      [
+       "大丈夫",
+       "だいじょうぶ",
+       "all right; OK"
+      ],
+      [
+       "？",
+       "",
+       ""
+      ],
+      [
+       "」",
+       "",
+       ""
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "言って",
+       "いって",
+       "to say"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "一緒に",
+       "いっしょに",
+       "together"
+      ],
+      [
+       "片づけて",
+       "かたづけて",
+       "tidy up (and)"
+      ],
+      [
+       "くれました",
+       "くれました",
+       "(for us)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "雨が止むまで、ぐっすり寝ました。",
+     "reading": "あめがやむまで、ぐっすりねました。",
+     "en": "I slept soundly until the rain stopped.",
+     "tokens": [
+      [
+       "雨",
+       "あめ",
+       "rain"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "止む",
+       "やむ",
+       "to stop (rain etc.)"
+      ],
+      [
+       "まで",
+       "まで",
+       "until; to"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "ぐっすり",
+       "ぐっすり",
+       "soundly (sleep)"
+      ],
+      [
+       "寝ました",
+       "ねました",
+       "to sleep; to go to bed"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "起きたら、すっきりしていました。",
+     "reading": "おきたら、すっきりしていました。",
+     "en": "When I woke up I felt refreshed.",
+     "tokens": [
+      [
+       "起きたら",
+       "おきたら",
+       "to get up; to wake up"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "すっきり",
+       "すっきり",
+       "refreshed; neat"
+      ],
+      [
+       "して",
+       "して",
+       "doing"
+      ],
+      [
+       "いました",
+       "いました",
+       "was"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "夕食に、味噌汁と豆腐を食べました。",
+     "reading": "ゆうしょくに、みそしるととうふをたべました。",
+     "en": "For dinner I ate miso soup and tofu.",
+     "tokens": [
+      [
+       "夕食",
+       "ゆうしょく",
+       "dinner"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "味噌汁",
+       "みそしる",
+       "miso soup"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "豆腐",
+       "とうふ",
+       "tofu"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "食べました",
+       "たべました",
+       "to eat"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was the weather in the morning?",
+     "options": [
+      "Snowy",
+      "Pouring rain",
+      "Windy",
+      "Hot"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What broke?",
+     "options": [
+      "A cup",
+      "A window",
+      "A plate",
+      "A clock"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the speaker eat for dinner?",
+     "options": [
+      "Miso soup and tofu",
+      "Curry",
+      "Salad",
+      "Cake"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ja4-c7",
+   "chapter": 6,
+   "title": "買い物",
+   "title_en": "Shopping",
+   "sentences": [
+    {
+     "text": "日曜日、駅の近くのデパートへ買い物に行きました。",
+     "reading": "にちようび、えきのちかくのでぱーとへかいものにいきました。",
+     "en": "On Sunday I went shopping at the department store near the station.",
+     "tokens": [
+      [
+       "日曜日",
+       "にちようび",
+       "Sunday"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "駅",
+       "えき",
+       "station"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "近く",
+       "ちかく",
+       "near"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "デパート",
+       "でぱーと",
+       "department store"
+      ],
+      [
+       "へ",
+       "へ",
+       "(to)"
+      ],
+      [
+       "買い物",
+       "かいもの",
+       "shopping"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "行きました",
+       "いきました",
+       "to go"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "新しいベルトとマフラーを見ました。",
+     "reading": "あたらしいべるととまふらーをみました。",
+     "en": "I looked at a new belt and a muffler.",
+     "tokens": [
+      [
+       "新しい",
+       "あたらしい",
+       "new"
+      ],
+      [
+       "ベルト",
+       "べると",
+       "belt"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "マフラー",
+       "まふらー",
+       "muffler; scarf"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "見ました",
+       "みました",
+       "to see; to watch"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "サイズが合いますか。店員さんは親切に教えてくれました。",
+     "reading": "さいずがあいますか。てんいんさんはしんせつにおしえてくれました。",
+     "en": "Does the size fit? The shop assistant kindly told me.",
+     "tokens": [
+      [
+       "サイズ",
+       "さいず",
+       "size"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "合います",
+       "あいます",
+       "to fit; to match"
+      ],
+      [
+       "か",
+       "か",
+       "(question)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ],
+      [
+       "店員",
+       "てんいん",
+       "shop assistant"
+      ],
+      [
+       "さん",
+       "さん",
+       "Ms."
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "親切",
+       "しんせつ",
+       "kind"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "教えて",
+       "おしえて",
+       "tell"
+      ],
+      [
+       "くれました",
+       "くれました",
+       "(for us)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "セールで安かったから、サンダルも買いました。",
+     "reading": "せーるでやすかったから、さんだるもかいました。",
+     "en": "It was cheap in the sale, so I bought sandals too.",
+     "tokens": [
+      [
+       "セール",
+       "せーる",
+       "sale"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "安かった",
+       "やすかった",
+       "cheap"
+      ],
+      [
+       "から",
+       "から",
+       "from"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "サンダル",
+       "さんだる",
+       "sandals"
+      ],
+      [
+       "も",
+       "も",
+       "(also)"
+      ],
+      [
+       "買いました",
+       "かいました",
+       "to buy"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "レジでレシートをもらいました。",
+     "reading": "れじでれしーとをもらいました。",
+     "en": "I got a receipt at the register.",
+     "tokens": [
+      [
+       "レジ",
+       "れじ",
+       "cash register"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "レシート",
+       "れしーと",
+       "receipt"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "もらいました",
+       "もらいました",
+       "received"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "このブランドは有名で、便利なバッグがあります。",
+     "reading": "このぶらんどはゆうめいで、べんりなばっぐがあります。",
+     "en": "This brand is famous and has convenient bags.",
+     "tokens": [
+      [
+       "この",
+       "この",
+       "this"
+      ],
+      [
+       "ブランド",
+       "ぶらんど",
+       "brand"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "有名",
+       "ゆうめい",
+       "famous"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "便利",
+       "べんり",
+       "convenient"
+      ],
+      [
+       "な",
+       "な",
+       "(adjective ending)"
+      ],
+      [
+       "バッグ",
+       "ばっぐ",
+       "bag"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "あります",
+       "あります",
+       "there are"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "家に着いて、思ったより楽しい一日でした。",
+     "reading": "いえについて、おもったよりたのしいついたちでした。",
+     "en": "When I got home I felt it had been a more fun day than I thought.",
+     "tokens": [
+      [
+       "家",
+       "いえ",
+       "house; home"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "着いて",
+       "ついて",
+       "to arrive"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "思った",
+       "おもった",
+       "to think"
+      ],
+      [
+       "より",
+       "より",
+       "than"
+      ],
+      [
+       "楽しい",
+       "たのしい",
+       "fun"
+      ],
+      [
+       "一日",
+       "ついたち",
+       "1st (of the month)"
+      ],
+      [
+       "でした",
+       "でした",
+       "was"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where did the speaker go?",
+     "options": [
+      "A department store",
+      "A bookshop",
+      "A bank",
+      "A school"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did the speaker buy sandals?",
+     "options": [
+      "They were cheap in the sale",
+      "They were a gift",
+      "They were red",
+      "They were free"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the speaker get at the register?",
+     "options": [
+      "A receipt",
+      "A bag",
+      "A map",
+      "A ticket"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ja4-c8",
+   "chapter": 7,
+   "title": "大学の一週間",
+   "title_en": "A week at university",
+   "sentences": [
+    {
+     "text": "今週、大学院の講義があります。",
+     "reading": "こんしゅう、だいがくいんのこうぎがあります。",
+     "en": "This week there are graduate-school lectures.",
+     "tokens": [
+      [
+       "今週",
+       "こんしゅう",
+       "this week"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "大学院",
+       "だいがくいん",
+       "graduate school"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "講義",
+       "こうぎ",
+       "lecture"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "あります",
+       "あります",
+       "there are"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "毎週、月曜日は歴史、火曜日は数学を勉強します。",
+     "reading": "まいしゅう、げつようびはれきし、かようびはすうがくをべんきょうします。",
+     "en": "Every week I study history on Mondays and mathematics on Tuesdays.",
+     "tokens": [
+      [
+       "毎週",
+       "まいしゅう",
+       "every week"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "月曜日",
+       "げつようび",
+       "Monday"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "歴史",
+       "れきし",
+       "history"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "火曜日",
+       "かようび",
+       "Tuesday"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "数学",
+       "すうがく",
+       "mathematics"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "勉強します",
+       "べんきょうします",
+       "to study"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "昼休みに、サンドイッチとデザートを食べます。",
+     "reading": "ひるやすみに、さんどいっちとでざーとをたべます。",
+     "en": "At lunch break I eat a sandwich and dessert.",
+     "tokens": [
+      [
+       "昼休み",
+       "ひるやすみ",
+       "lunch break"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "サンドイッチ",
+       "さんどいっち",
+       "sandwich"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "デザート",
+       "でざーと",
+       "dessert"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "食べます",
+       "たべます",
+       "to eat"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "先生に伝言を送りました。",
+     "reading": "せんせいにでんごんをおくりました。",
+     "en": "I sent a message to the teacher.",
+     "tokens": [
+      [
+       "先生",
+       "せんせい",
+       "teacher"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "伝言",
+       "でんごん",
+       "message"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "送りました",
+       "おくりました",
+       "to send"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "インターネットで、レポートのデータを調べます。",
+     "reading": "いんたーねっとで、れぽーとのでーたをしらべます。",
+     "en": "I look up the data for the report on the internet.",
+     "tokens": [
+      [
+       "インターネット",
+       "いんたーねっと",
+       "internet"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "レポート",
+       "れぽーと",
+       "report"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "データ",
+       "でーた",
+       "data"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "調べます",
+       "しらべます",
+       "to look up"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "今度、ホームページを見て、アプリを使います。",
+     "reading": "こんど、ほーむぺーじをみて、あぷりをつかいます。",
+     "en": "Next time I will look at the website and use the app.",
+     "tokens": [
+      [
+       "今度",
+       "こんど",
+       "next time; this time"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "ホームページ",
+       "ほーむぺーじ",
+       "website"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "見て",
+       "みて",
+       "to see; to watch"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "アプリ",
+       "あぷり",
+       "app"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "使います",
+       "つかいます",
+       "to use"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "来週、先生にレポートを出します。",
+     "reading": "らいしゅう、せんせいにれぽーとをだします。",
+     "en": "Next week I will hand in the report to the teacher.",
+     "tokens": [
+      [
+       "来週",
+       "らいしゅう",
+       "next week"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "先生",
+       "せんせい",
+       "teacher"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "レポート",
+       "れぽーと",
+       "report"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "出します",
+       "だします",
+       "to take out; to send"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the speaker study on Tuesdays?",
+     "options": [
+      "History",
+      "Mathematics",
+      "Physics",
+      "Geography"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the speaker eat at lunch break?",
+     "options": [
+      "Pasta",
+      "A sandwich and dessert",
+      "Steak",
+      "Curry"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What will the speaker hand in next week?",
+     "options": [
+      "A report",
+      "A message",
+      "A parcel",
+      "A poster"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ja4-c9",
+   "chapter": 8,
+   "title": "田舎の旅",
+   "title_en": "A trip to the countryside",
+   "sentences": [
+    {
+     "text": "私の地元は田舎です。",
+     "reading": "わたしのじもとはいなかです。",
+     "en": "My hometown is in the countryside.",
+     "tokens": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "の",
+       "の",
+       "('s; of)"
+      ],
+      [
+       "地元",
+       "じもと",
+       "hometown; local area"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "田舎",
+       "いなか",
+       "countryside"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "湖と林があって、春には花が咲きます。",
+     "reading": "みずうみとはやしがあって、はるにははながさきます。",
+     "en": "There is a lake and woods, and in spring flowers bloom.",
+     "tokens": [
+      [
+       "湖",
+       "みずうみ",
+       "lake"
+      ],
+      [
+       "と",
+       "と",
+       "(and; with)"
+      ],
+      [
+       "林",
+       "はやし",
+       "woods"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "あって",
+       "あって",
+       "there is (and)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "春",
+       "はる",
+       "spring"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "花",
+       "はな",
+       "flower"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "咲きます",
+       "さきます",
+       "to bloom"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "ピクニックに行くので、お弁当を用意しました。",
+     "reading": "ぴくにっくにいくので、おべんとうをよういしました。",
+     "en": "We are going on a picnic, so I prepared a boxed lunch.",
+     "tokens": [
+      [
+       "ピクニック",
+       "ぴくにっく",
+       "picnic"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "行く",
+       "いく",
+       "to go"
+      ],
+      [
+       "ので",
+       "ので",
+       "because"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "お弁当",
+       "おべんとう",
+       "boxed lunch"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "用意",
+       "ようい",
+       "prepare"
+      ],
+      [
+       "しました",
+       "しました",
+       "did"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "ヘルメットをかぶって、オートバイで出かけます。",
+     "reading": "へるめっとをかぶって、おーとばいででかけます。",
+     "en": "I put on a helmet and set out on a motorcycle.",
+     "tokens": [
+      [
+       "ヘルメット",
+       "へるめっと",
+       "helmet"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "かぶって",
+       "かぶって",
+       "put on (a hat)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "オートバイ",
+       "おーとばい",
+       "motorcycle"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "出かけます",
+       "でかけます",
+       "to go out"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "ガソリンスタンドで、ガソリンを入れました。",
+     "reading": "がそりんすたんどで、がそりんをいれました。",
+     "en": "I put petrol in at the petrol station.",
+     "tokens": [
+      [
+       "ガソリンスタンド",
+       "がそりんすたんど",
+       "gas station"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "ガソリン",
+       "がそりん",
+       "gasoline"
+      ],
+      [
+       "を",
+       "を",
+       "(object)"
+      ],
+      [
+       "入れました",
+       "いれました",
+       "to put in"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "料金は無料で、思い出に残る一日でした。",
+     "reading": "りょうきんはむりょうで、おもいでにのこるついたちでした。",
+     "en": "It was free of charge, and a day I will remember.",
+     "tokens": [
+      [
+       "料金",
+       "りょうきん",
+       "fee; charge"
+      ],
+      [
+       "は",
+       "は",
+       "(topic)"
+      ],
+      [
+       "無料",
+       "むりょう",
+       "free of charge"
+      ],
+      [
+       "で",
+       "で",
+       "(at; by)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "思い出",
+       "おもいで",
+       "memories"
+      ],
+      [
+       "に",
+       "に",
+       "(at; to)"
+      ],
+      [
+       "残る",
+       "のこる",
+       "to remain"
+      ],
+      [
+       "一日",
+       "ついたち",
+       "1st (of the month)"
+      ],
+      [
+       "でした",
+       "でした",
+       "was"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "少し疲れましたが、本当に楽しかったです。",
+     "reading": "すこしつかれましたが、ほんとうにたのしかったです。",
+     "en": "I was a little tired, but it was really fun.",
+     "tokens": [
+      [
+       "少し",
+       "すこし",
+       "a little"
+      ],
+      [
+       "疲れました",
+       "つかれました",
+       "got tired"
+      ],
+      [
+       "が",
+       "が",
+       "(subject)"
+      ],
+      [
+       "、",
+       "",
+       ""
+      ],
+      [
+       "本当に",
+       "ほんとうに",
+       "really"
+      ],
+      [
+       "楽しかった",
+       "たのしかった",
+       "fun; enjoyable"
+      ],
+      [
+       "です",
+       "です",
+       "is"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the speaker's hometown?",
+     "options": [
+      "In the countryside",
+      "In Tokyo",
+      "By the sea",
+      "In the mountains"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does the speaker go out?",
+     "options": [
+      "By motorcycle",
+      "By bus",
+      "By bicycle",
+      "By train"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How was the day?",
+     "options": [
+      "Boring",
+      "Really fun",
+      "Scary",
+      "Very expensive"
+     ],
+     "answer": 1
+    }
+   ]
   }
  ]
 }

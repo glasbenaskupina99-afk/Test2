@@ -724,6 +724,18 @@ test("stories: who speaks is shown next to the line", async () => {
   assert.equal(await page.locator(".story-reader .st-who").first().innerText(), spoken[0].who);
 });
 
+test("settings: the language you learn can be switched there too", async () => {
+  const { page } = await fresh();
+  await start(page);
+  await page.click(".tut-top .link-btn");
+  await go(page, "#/settings", ".card");
+  const row = page.locator(".field", { hasText: "Language I'm learning" });
+  assert.equal(await row.count(), 1);
+  await row.locator("button", { hasText: "Switch" }).click();
+  await page.waitForSelector(".sheet-bg .sheet");
+  assert.match(await page.locator(".sheet-bg .sheet").innerText(), /Choose a language|choose your level/);
+});
+
 test("stories: tap a word for its meaning, then a short quiz", async () => {
   const { page, errors, api } = await fresh();
   await start(page);

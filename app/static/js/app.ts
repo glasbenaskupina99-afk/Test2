@@ -1551,6 +1551,12 @@ async function settingsScreen() {
     [isHeritage() ? ["heritage", "Heritage · linen"] : ["forest", "East · forest"], ["auto", "Classic · match system"], ["light", "Classic light"], ["dark", "Classic dark"]].map(([v, l]) => h("option", { value: v, selected: v === theme }, l))
   );
 
+  // The language being learned (and its level): the same picker as the flag on the home screen.
+  const learnBtn = h("button", { class: "btn ghost small auto", onclick: async () => courseSheet(await api("/api/home")) }, "Switch");
+  const learnNow = (() => {
+    const info = COURSES[s.course];
+    return info ? `${info.flag} ${info.name}${s[`section_${s.course}`] ? ` · ${s[`section_${s.course}`]}` : ""}` : "";
+  })();
   const langSel = h(
     "select",
     {
@@ -1659,7 +1665,8 @@ async function settingsScreen() {
         field("New words per lesson", select("new_per_lesson", [["3", "3"], ["5", "5"], ["8", "8"], ["10", "10"]])),
         field("Reviews per practice", select("review_size", [["10", "10"], ["15", "15"], ["25", "25"], ["40", "40"]])),
         field("Sentences per session", select("sentence_count", [["4", "4"], ["6", "6"], ["9", "9"], ["12", "12"]])),
-        field("Language", langSel),
+        field("Language I'm learning", h("div", { class: "row", style: { alignItems: "center", gap: "10px" } }, h("b", { translate: "no" }, learnNow), h("span", { class: "spacer" }), learnBtn)),
+        field("App language", langSel),
         field("Theme", themeSel),
         h("div", { class: "switch-row" }, h("div", {}, "Sounds", h("div", { class: "small muted" }, "Nature sounds for answers and your plant")), soundToggle),
         field("Your name", input("display_name", { placeholder: "Shown on “My journey”" }))

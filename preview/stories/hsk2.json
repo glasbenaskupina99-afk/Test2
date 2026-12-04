@@ -5195,6 +5195,1834 @@
      "answer": 3
     }
    ]
+  },
+  {
+   "id": "zh2-c3",
+   "chapter": 2,
+   "title": "周末去海边",
+   "title_en": "A weekend at the seaside",
+   "sentences": [
+    {
+     "text": "这个周末，我们一家人去海边。",
+     "en": "This weekend our whole family goes to the seaside.",
+     "tokens": [
+      [
+       "这个",
+       "zhè ge",
+       "this"
+      ],
+      [
+       "周末",
+       "zhōu mò",
+       "weekend"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "一家",
+       "yì jiā",
+       "whole family"
+      ],
+      [
+       "人",
+       "rén",
+       "person; people"
+      ],
+      [
+       "去",
+       "qù",
+       "to go"
+      ],
+      [
+       "海边",
+       "hǎi biān",
+       "seaside"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "海边有一个大饭馆，我们在那里吃午餐。",
+     "en": "There is a big restaurant by the sea, and we have lunch there.",
+     "tokens": [
+      [
+       "海边",
+       "hǎi biān",
+       "seaside"
+      ],
+      [
+       "有",
+       "yǒu",
+       "to have; there is"
+      ],
+      [
+       "一个",
+       "yí gè",
+       "a"
+      ],
+      [
+       "大",
+       "dà",
+       "big; large"
+      ],
+      [
+       "饭馆",
+       "fàn guǎn",
+       "restaurant"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "在",
+       "zài",
+       "at; in; to be (located)"
+      ],
+      [
+       "那里",
+       "nà li",
+       "there"
+      ],
+      [
+       "吃",
+       "chī",
+       "to eat"
+      ],
+      [
+       "午餐",
+       "wǔ cān",
+       "lunch"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "爸爸看菜单，要了鱼和饺子。",
+     "en": "Dad looks at the menu and orders fish and dumplings.",
+     "tokens": [
+      [
+       "爸爸",
+       "bà ba",
+       "dad; father"
+      ],
+      [
+       "看",
+       "kàn",
+       "to look; to watch; to read"
+      ],
+      [
+       "菜单",
+       "cài dān",
+       "menu"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "要",
+       "yào",
+       "to want; will"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "鱼",
+       "yú",
+       "fish"
+      ],
+      [
+       "和",
+       "hé",
+       "and; with"
+      ],
+      [
+       "饺子",
+       "jiǎo zi",
+       "dumplings"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "饺子的味道很好，我吃得很饱。",
+     "en": "The dumplings taste good, and I eat until I'm full.",
+     "tokens": [
+      [
+       "饺子",
+       "jiǎo zi",
+       "dumplings"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "味道",
+       "wèi dào",
+       "taste; flavour"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "好",
+       "hǎo",
+       "good; well"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "吃",
+       "chī",
+       "to eat"
+      ],
+      [
+       "得",
+       "dé",
+       "to get; to obtain"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "饱",
+       "bǎo",
+       "full (after eating)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "爸爸说：“今天我请客！干杯！”",
+     "en": "Dad says: “Today it's my treat! Cheers!”",
+     "tokens": [
+      [
+       "爸爸",
+       "bà ba",
+       "dad; father"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "：",
+       "",
+       ""
+      ],
+      [
+       "“",
+       "",
+       ""
+      ],
+      [
+       "今天",
+       "jīn tiān",
+       "today"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "请客",
+       "qǐng kè",
+       "to treat; to invite"
+      ],
+      [
+       "！",
+       "",
+       ""
+      ],
+      [
+       "干杯",
+       "gān bēi",
+       "cheers; to drink a toast"
+      ],
+      [
+       "！",
+       "",
+       ""
+      ],
+      [
+       "”",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "下午我们在海边的草地上玩，看见很多鸟。",
+     "en": "In the afternoon we play on the lawn by the sea and see many birds.",
+     "tokens": [
+      [
+       "下午",
+       "xià wǔ",
+       "afternoon"
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "在",
+       "zài",
+       "at; in; to be (located)"
+      ],
+      [
+       "海边",
+       "hǎi biān",
+       "seaside"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "草地",
+       "cǎo dì",
+       "lawn; meadow"
+      ],
+      [
+       "上",
+       "shàng",
+       "up; on; above"
+      ],
+      [
+       "玩",
+       "wán",
+       "to play; to have fun"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "看见",
+       "kàn jiàn",
+       "to see"
+      ],
+      [
+       "很多",
+       "hěn duō",
+       "many"
+      ],
+      [
+       "鸟",
+       "niǎo",
+       "bird"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "夜里我们回家，大家说：“晚安！”",
+     "en": "At night we go home, and everyone says: “Good night!”",
+     "tokens": [
+      [
+       "夜里",
+       "yè lǐ",
+       "at night"
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "回家",
+       "huí jiā",
+       "to go home"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "大家",
+       "dà jiā",
+       "everyone"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "：",
+       "",
+       ""
+      ],
+      [
+       "“",
+       "",
+       ""
+      ],
+      [
+       "晚安",
+       "wǎn ān",
+       "good night"
+      ],
+      [
+       "！",
+       "",
+       ""
+      ],
+      [
+       "”",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where does the family go this weekend?",
+     "options": [
+      "To the zoo",
+      "To the seaside",
+      "To a lake",
+      "To a hotel"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Dad order?",
+     "options": [
+      "Noodles and rice",
+      "Chicken and soup",
+      "Fish and dumplings",
+      "Bread and eggs"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who pays for the meal?",
+     "options": [
+      "Mom",
+      "Dad",
+      "The speaker",
+      "A friend"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "zh2-c10",
+   "chapter": 9,
+   "title": "新房子",
+   "title_en": "The new flat",
+   "sentences": [
+    {
+     "text": "我们想买新房子，主要原因是现在的房子太小了。",
+     "en": "We want to buy a new house, mainly because our present house is too small.",
+     "tokens": [
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "想",
+       "xiǎng",
+       "to want; to think; to miss"
+      ],
+      [
+       "买",
+       "mǎi",
+       "to buy"
+      ],
+      [
+       "新",
+       "xīn",
+       "new"
+      ],
+      [
+       "房子",
+       "fáng zi",
+       "house"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "主要",
+       "zhǔ yào",
+       "main; mainly"
+      ],
+      [
+       "原因",
+       "yuán yīn",
+       "reason; cause"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "现在",
+       "xiàn zài",
+       "now"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "房子",
+       "fáng zi",
+       "house"
+      ],
+      [
+       "太",
+       "tài",
+       "too (much); extremely"
+      ],
+      [
+       "小",
+       "xiǎo",
+       "small; little"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "新房子比现在的更大，也更安静。",
+     "en": "The new house is bigger than the present one, and also quieter.",
+     "tokens": [
+      [
+       "新",
+       "xīn",
+       "new"
+      ],
+      [
+       "房子",
+       "fáng zi",
+       "house"
+      ],
+      [
+       "比",
+       "bǐ",
+       "than; compared to"
+      ],
+      [
+       "现在",
+       "xiàn zài",
+       "now"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "更",
+       "gèng",
+       "more; even more"
+      ],
+      [
+       "大",
+       "dà",
+       "big; large"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "更",
+       "gèng",
+       "more; even more"
+      ],
+      [
+       "安静",
+       "ān jìng",
+       "quiet"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "它的好处是离学校很近，很方便。",
+     "en": "Its advantage is that it is close to school, which is very convenient.",
+     "tokens": [
+      [
+       "它",
+       "tā",
+       "it"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "好处",
+       "hǎo chù",
+       "advantage; benefit"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "离",
+       "lí",
+       "from; away from"
+      ],
+      [
+       "学校",
+       "xué xiào",
+       "school"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "近",
+       "jìn",
+       "near"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "方便",
+       "fāng biàn",
+       "convenient"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "坏处是它不如现在的房子便宜。",
+     "en": "The disadvantage is that it is not as cheap as the present house.",
+     "tokens": [
+      [
+       "坏处",
+       "huài chù",
+       "disadvantage; harm"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "它",
+       "tā",
+       "it"
+      ],
+      [
+       "不如",
+       "bù rú",
+       "not as good as"
+      ],
+      [
+       "现在",
+       "xiàn zài",
+       "now"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "房子",
+       "fáng zi",
+       "house"
+      ],
+      [
+       "便宜",
+       "pián yi",
+       "cheap"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "妈妈说，房间的大小正好合适。",
+     "en": "Mom says the size of the rooms is just right.",
+     "tokens": [
+      [
+       "妈妈",
+       "mā ma",
+       "mom; mother"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "房间",
+       "fáng jiān",
+       "room"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "大小",
+       "dà xiǎo",
+       "size"
+      ],
+      [
+       "正好",
+       "zhèng hǎo",
+       "just right; happen to"
+      ],
+      [
+       "合适",
+       "hé shì",
+       "suitable"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我们越来越喜欢这个地方，结果我们买了新房子。",
+     "en": "We liked the place more and more, and as a result we bought the new house.",
+     "tokens": [
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "越来越",
+       "yuè lái yuè",
+       "more and more"
+      ],
+      [
+       "喜欢",
+       "xǐ huan",
+       "to like"
+      ],
+      [
+       "这个",
+       "zhè ge",
+       "this"
+      ],
+      [
+       "地方",
+       "dì fang",
+       "place"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "结果",
+       "jié guǒ",
+       "result; as a result"
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "买",
+       "mǎi",
+       "to buy"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "新",
+       "xīn",
+       "new"
+      ],
+      [
+       "房子",
+       "fáng zi",
+       "house"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "其他人也觉得这个机会不错。",
+     "en": "Other people also thought this chance was not bad.",
+     "tokens": [
+      [
+       "其他",
+       "qí tā",
+       "other"
+      ],
+      [
+       "人",
+       "rén",
+       "person; people"
+      ],
+      [
+       "也",
+       "yě",
+       "also; too"
+      ],
+      [
+       "觉得",
+       "jué de",
+       "to think; to feel"
+      ],
+      [
+       "这个",
+       "zhè ge",
+       "this"
+      ],
+      [
+       "机会",
+       "jī huì",
+       "chance; opportunity"
+      ],
+      [
+       "不错",
+       "bú cuò",
+       "not bad; pretty good"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why do they want a new house?",
+     "options": [
+      "The old one is dirty",
+      "The old one is too small",
+      "The old one is far",
+      "The old one is too new"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the disadvantage of the new house?",
+     "options": [
+      "It is far from school",
+      "It is noisy",
+      "It is not as cheap",
+      "It is too small"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was the result in the end?",
+     "options": [
+      "They bought the new house",
+      "They stayed",
+      "They moved to Beijing",
+      "They sold the car"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "zh2-c11",
+   "chapter": 10,
+   "title": "音乐会",
+   "title_en": "The concert",
+   "sentences": [
+    {
+     "text": "学校要举行一个节日晚会。",
+     "en": "The school is going to hold a festival party.",
+     "tokens": [
+      [
+       "学校",
+       "xué xiào",
+       "school"
+      ],
+      [
+       "要",
+       "yào",
+       "to want; will"
+      ],
+      [
+       "举行",
+       "jǔ xíng",
+       "to hold (an event)"
+      ],
+      [
+       "一个",
+       "yí gè",
+       "a"
+      ],
+      [
+       "节日",
+       "jié rì",
+       "festival; holiday"
+      ],
+      [
+       "晚会",
+       "wǎn huì",
+       "evening party"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我报名参加了音乐会。",
+     "en": "I signed up to take part in the concert.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "报名",
+       "bào míng",
+       "to sign up"
+      ],
+      [
+       "参加",
+       "cān jiā",
+       "to take part in"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "音乐会",
+       "yīn yuè huì",
+       "concert"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "这个活动很流行，大家都很高兴。",
+     "en": "This activity is popular, and everyone is very happy.",
+     "tokens": [
+      [
+       "这个",
+       "zhè ge",
+       "this"
+      ],
+      [
+       "活动",
+       "huó dòng",
+       "activity; event"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "流行",
+       "liú xíng",
+       "popular; fashionable"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "大家",
+       "dà jiā",
+       "everyone"
+      ],
+      [
+       "都",
+       "dōu",
+       "all; both"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "高兴",
+       "gāo xìng",
+       "happy; glad"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我选了一个好听的音乐，你有空儿就来听吧。",
+     "en": "I chose a nice piece of music, so come and listen if you are free.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "选",
+       "xuǎn",
+       "to choose"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "一个",
+       "yí gè",
+       "a"
+      ],
+      [
+       "好听",
+       "hǎo tīng",
+       "pleasant to hear"
+      ],
+      [
+       "的",
+       "de",
+       "possessive / descriptive particle ('s)"
+      ],
+      [
+       "音乐",
+       "yīn yuè",
+       "music"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "你",
+       "nǐ",
+       "you"
+      ],
+      [
+       "有空儿",
+       "yǒu kòngr",
+       "to be free"
+      ],
+      [
+       "就",
+       "jiù",
+       "just; then"
+      ],
+      [
+       "来",
+       "lái",
+       "to come"
+      ],
+      [
+       "听",
+       "tīng",
+       "to listen; to hear"
+      ],
+      [
+       "吧",
+       "ba",
+       "(suggestion particle)"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "晚会那天，朋友送给我花。",
+     "en": "On the day of the party, a friend gave me flowers.",
+     "tokens": [
+      [
+       "晚会",
+       "wǎn huì",
+       "evening party"
+      ],
+      [
+       "那天",
+       "nà tiān",
+       "that day"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "朋友",
+       "péng you",
+       "friend"
+      ],
+      [
+       "送给",
+       "sòng gěi",
+       "to give (as a gift)"
+      ],
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "花",
+       "huā",
+       "flower; to spend"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "忽然，天气变了，下雨了。",
+     "en": "Suddenly the weather changed and it began to rain.",
+     "tokens": [
+      [
+       "忽然",
+       "hū rán",
+       "suddenly"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "天气",
+       "tiān qì",
+       "weather"
+      ],
+      [
+       "变",
+       "biàn",
+       "to change; to become"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "下雨",
+       "xià yǔ",
+       "to rain"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我们完成了音乐会，大家都很高兴。",
+     "en": "We finished the concert, and everyone was very happy.",
+     "tokens": [
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "完成",
+       "wán chéng",
+       "to complete"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "音乐会",
+       "yīn yuè huì",
+       "concert"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "大家",
+       "dà jiā",
+       "everyone"
+      ],
+      [
+       "都",
+       "dōu",
+       "all; both"
+      ],
+      [
+       "很",
+       "hěn",
+       "very"
+      ],
+      [
+       "高兴",
+       "gāo xìng",
+       "happy; glad"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the school hold?",
+     "options": [
+      "A sports day",
+      "A festival party",
+      "An exam",
+      "A trip"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the friend give the speaker?",
+     "options": [
+      "A book",
+      "A phone",
+      "Music",
+      "Flowers"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What happens suddenly?",
+     "options": [
+      "The lights go out",
+      "It rains",
+      "The music stops",
+      "A friend leaves"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "zh2-c12",
+   "chapter": 11,
+   "title": "在宾馆门口",
+   "title_en": "At the hotel door",
+   "sentences": [
+    {
+     "text": "我和妻子走进宾馆，门口有很多人在排队。",
+     "en": "My wife and I walk into the hotel, and many people are queuing at the door.",
+     "tokens": [
+      [
+       "我",
+       "wǒ",
+       "I; me"
+      ],
+      [
+       "和",
+       "hé",
+       "and; with"
+      ],
+      [
+       "妻子",
+       "qī zi",
+       "wife"
+      ],
+      [
+       "走进",
+       "zǒu jìn",
+       "to walk into"
+      ],
+      [
+       "宾馆",
+       "bīn guǎn",
+       "hotel"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "门口",
+       "mén kǒu",
+       "doorway; entrance"
+      ],
+      [
+       "有",
+       "yǒu",
+       "to have; there is"
+      ],
+      [
+       "很多",
+       "hěn duō",
+       "many"
+      ],
+      [
+       "人",
+       "rén",
+       "person; people"
+      ],
+      [
+       "在",
+       "zài",
+       "at; in; to be (located)"
+      ],
+      [
+       "排队",
+       "pái duì",
+       "to queue"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我们排在第一个。",
+     "en": "We are first in the queue.",
+     "tokens": [
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "排",
+       "pái",
+       "row; to line up"
+      ],
+      [
+       "在",
+       "zài",
+       "at; in; to be (located)"
+      ],
+      [
+       "第一",
+       "dì yī",
+       "first"
+      ],
+      [
+       "个",
+       "gè",
+       "general measure word"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "一个人走过来，问我们：“你们是哪国人？”",
+     "en": "A man comes over and asks us: “What country are you from?”",
+     "tokens": [
+      [
+       "一个人",
+       "yí ge rén",
+       "a person; someone"
+      ],
+      [
+       "走过",
+       "zǒu guò",
+       "to walk past"
+      ],
+      [
+       "来",
+       "lái",
+       "to come"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "问",
+       "wèn",
+       "to ask"
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "：",
+       "",
+       ""
+      ],
+      [
+       "“",
+       "",
+       ""
+      ],
+      [
+       "你们",
+       "nǐ men",
+       "you (plural)"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "哪",
+       "nǎ",
+       "which"
+      ],
+      [
+       "国",
+       "guó",
+       "country"
+      ],
+      [
+       "人",
+       "rén",
+       "person; people"
+      ],
+      [
+       "？",
+       "",
+       ""
+      ],
+      [
+       "”",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我们说是中国人，他请我们进去。",
+     "en": "We say we are Chinese, and he asks us to go in.",
+     "tokens": [
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "是",
+       "shì",
+       "to be (am / is / are)"
+      ],
+      [
+       "中国",
+       "zhōng guó",
+       "China"
+      ],
+      [
+       "人",
+       "rén",
+       "person; people"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "他",
+       "tā",
+       "he; him"
+      ],
+      [
+       "请",
+       "qǐng",
+       "please; to invite"
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "进去",
+       "jìn qu",
+       "to go in"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "我们经过路口，碰见了一个老朋友。",
+     "en": "We pass the intersection and run into an old friend.",
+     "tokens": [
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "经过",
+       "jīng guò",
+       "to pass; through"
+      ],
+      [
+       "路口",
+       "lù kǒu",
+       "intersection"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "碰见",
+       "pèng jiàn",
+       "to run into"
+      ],
+      [
+       "了",
+       "le",
+       "particle for completed action / change"
+      ],
+      [
+       "一个",
+       "yí gè",
+       "a"
+      ],
+      [
+       "老朋友",
+       "lǎo péng you",
+       "old friend"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "他靠在门边，说：“请等一下！”",
+     "en": "He leans against the door and says: “Please wait a moment!”",
+     "tokens": [
+      [
+       "他",
+       "tā",
+       "he; him"
+      ],
+      [
+       "靠",
+       "kào",
+       "to lean on; to depend on"
+      ],
+      [
+       "在",
+       "zài",
+       "at; in; to be (located)"
+      ],
+      [
+       "门",
+       "mén",
+       "door; gate"
+      ],
+      [
+       "边",
+       "biān",
+       "side; edge"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "说",
+       "shuō",
+       "to speak; to say"
+      ],
+      [
+       "：",
+       "",
+       ""
+      ],
+      [
+       "“",
+       "",
+       ""
+      ],
+      [
+       "请",
+       "qǐng",
+       "please; to invite"
+      ],
+      [
+       "等",
+       "děng",
+       "to wait"
+      ],
+      [
+       "一下",
+       "yí xià",
+       "a bit; once"
+      ],
+      [
+       "！",
+       "",
+       ""
+      ],
+      [
+       "”",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "text": "最后，我们离开宾馆，没有留下东西。",
+     "en": "In the end we leave the hotel without leaving anything behind.",
+     "tokens": [
+      [
+       "最后",
+       "zuì hòu",
+       "finally; last"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "我们",
+       "wǒ men",
+       "we; us"
+      ],
+      [
+       "离开",
+       "lí kāi",
+       "to leave"
+      ],
+      [
+       "宾馆",
+       "bīn guǎn",
+       "hotel"
+      ],
+      [
+       "，",
+       "",
+       ""
+      ],
+      [
+       "没有",
+       "méi yǒu",
+       "not have; there is not; did not"
+      ],
+      [
+       "留下",
+       "liú xià",
+       "to stay; to leave behind"
+      ],
+      [
+       "东西",
+       "dōng xi",
+       "thing; stuff"
+      ],
+      [
+       "。",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who goes into the hotel with the speaker?",
+     "options": [
+      "His wife",
+      "His mother",
+      "His son",
+      "A teacher"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Whom does the speaker run into?",
+     "options": [
+      "A doctor",
+      "An old friend",
+      "A student",
+      "A cat"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do they do in the end?",
+     "options": [
+      "They stay the night",
+      "They eat dumplings",
+      "They leave the hotel",
+      "They go to the sea"
+     ],
+     "answer": 2
+    }
+   ]
   }
  ]
 }

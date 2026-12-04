@@ -1857,3 +1857,11 @@ h1, h2, .section-title { font-family: var(--heading); font-weight: 700; letter-s
   .tut-text { font-size: 14.5px; line-height: 1.4; }
   .tut-dots { margin: 10px auto; }
 }
+
+/* Grammar book: status of each rule, and the rule shown after an answer. */
+.g-title-row { display: flex; align-items: center; gap: 8px; justify-content: space-between; }
+.g-chip { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: rgba(111, 143, 108, .18); color: var(--text-strong); white-space: nowrap; }
+.g-chip.weak { background: rgba(214, 90, 70, .18); }
+.g-chip.due { background: rgba(230, 170, 60, .22); }
+.g-rule { margin-top: 8px; text-align: left; }
+.g-rule summary { cursor: pointer; font-weight: 600; font-size: 14px; }

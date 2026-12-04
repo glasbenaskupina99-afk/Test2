@@ -920,7 +920,19 @@ const exampleAudio = (x) => x.audio || plainText(x.text);
 /** 1-line "Why?" explanation shown in feedback after answering a grammar exercise. */
 function whyBox(p, x) {
   const txt = x?.why || (p?.short ? `${p.title} — ${p.short}` : "");
-  return txt ? h("div", { class: "g-why small" }, "💡 ", txt) : null;
+  // The rule itself, one tap away: pattern, table and the first paragraph of the explanation.
+  const rule = p?.pattern
+    ? h(
+        "details",
+        { class: "g-rule" },
+        h("summary", {}, "📖 Show the rule"),
+        h("div", { class: "g-pattern hz" }, withEndings(p.pattern)),
+        grammarTable(p.table),
+        richText(String(p.explain ?? "").split(/\n\s*\n/)[0] || "")
+      )
+    : null;
+  if (!txt && !rule) return null;
+  return h("div", {}, txt ? h("div", { class: "g-why small" }, "💡 ", txt) : null, rule);
 }
 
 /** Compact grammar table (headers + rows, with [endings] highlighted). */

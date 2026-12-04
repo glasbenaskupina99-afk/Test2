@@ -682,6 +682,28 @@ test("grammar quizzes: practical usage only (gaps, forms, right sentence, gender
   assert.deepEqual(errors, []);
 });
 
+test("grammar: a rule missed twice comes back soon, shows as weak in the book, and returns in the next lesson's mixed round", async () => {
+  const { page, api } = await fresh();
+  await start(page);
+  await page.click(".tut-top .link-btn");
+  const words = await api("/api/words");
+  await api("/api/learn/complete", { method: "POST", body: { word_ids: words.slice(0, 600).map((w: any) => w.id), xp: 0 } });
+  const lesson = await api("/api/grammar/lesson");
+  assert.deepEqual(lesson.earlier, [], "nothing learned before the first lesson");
+  const [a, b, c] = lesson.points.map((p: any) => p.id);
+  await api("/api/grammar/complete", { method: "POST", body: { ids: [a, b, c], xp: 0, missed: { [a]: 2, [b]: 1 } } });
+  const book = await api("/api/grammar/book");
+  const by = (id: string) => book.points.find((p: any) => p.id === id);
+  assert.equal(by(a).status, "weak", "missed twice");
+  assert.equal(by(a).due, false, "…but not due yet (30 minutes)");
+  assert.equal(by(b).status, "ok", "missed once is fine");
+  assert.equal(by(c).status, "ok");
+  // The next lesson (once unlocked) brings the weakest earlier rule back.
+  await api("/api/learn/complete", { method: "POST", body: { word_ids: words.slice(600, 1200).map((w: any) => w.id), xp: 0 } });
+  const next = await api("/api/grammar/lesson").catch(() => null);
+  if (next) assert.equal(next.earlier[0].id, a, "the weak rule is the first to come back");
+});
+
 test("stories: tap a word for its meaning, then a short quiz", async () => {
   const { page, errors, api } = await fresh();
   await start(page);

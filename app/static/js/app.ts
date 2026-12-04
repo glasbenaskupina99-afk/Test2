@@ -825,17 +825,24 @@ async function storyReader(id) {
 /** The level's grammar: learned points with pattern, explanation and examples; the rest locked. */
 async function grammarBook() {
   const b = await api("/api/grammar/book");
+  const practise = (ids, title) => {
+    bg.remove();
+    startFlow(() => flows.review({ grammarIds: ids, title }));
+  };
+  const statusChip = (p) => (p.status === "weak" ? h("span", { class: "g-chip weak" }, "Weak") : p.status === "due" ? h("span", { class: "g-chip due" }, "Due") : h("span", { class: "g-chip ok" }, "Learned"));
+  const needs = b.points.filter((p) => p.learned && (p.status === "weak" || p.status === "due"));
   const bg = h("div", { class: "sheet-bg", onclick: (e) => e.target === bg && bg.remove() });
   const item = (p) =>
     p.learned
       ? h(
           "details",
           { class: "g-book-item" },
-          h("summary", {}, h("b", {}, p.title), h("small", {}, p.short)),
+          h("summary", {}, h("span", { class: "g-title-row" }, h("b", {}, p.title), statusChip(p)), h("small", {}, p.short)),
           h("div", { class: "g-pattern hz" }, withEndings(p.pattern)),
           grammarTable(p.table),
           richText(p.explain),
-          p.examples.slice(0, 3).map((x) => h("div", { class: "g-example" }, h("div", { class: "g-text hz" }, withEndings(x.text)), x.reading && x.reading !== x.text ? h("div", { class: "small muted" }, x.reading) : null, h("div", { class: "small" }, x.en)))
+          p.examples.slice(0, 3).map((x) => h("div", { class: "g-example" }, h("div", { class: "g-text hz" }, withEndings(x.text)), x.reading && x.reading !== x.text ? h("div", { class: "small muted" }, x.reading) : null, h("div", { class: "small" }, x.en))),
+          h("button", { class: "btn ghost small auto", style: { marginTop: "10px" }, onclick: () => practise([p.id], "Rule practised!") }, "Practise this rule")
         )
       : h("div", { class: "g-book-item locked" }, h("span", { html: SVG.lock }), p.title);
   const casesSheet = isSl()
@@ -852,6 +859,9 @@ async function grammarBook() {
       { class: "sheet" },
       h("h2", { style: { margin: "0 0 4px" } }, `${b.section} grammar`),
       h("p", { class: "muted small", style: { margin: "0 0 14px" } }, b.finished ? `All ${b.total} points learned.` : `${b.learned} of ${b.total} learned · next lesson unlocks after ${b.words_to_next} more word${b.words_to_next === 1 ? "" : "s"}.`),
+      needs.length
+        ? h("button", { class: "btn", style: { marginBottom: "12px" }, onclick: () => practise(needs.map((p) => p.id), "Rules practised!") }, `Practise ${needs.length} rule${needs.length === 1 ? "" : "s"} that need${needs.length === 1 ? "s" : ""} it`)
+        : null,
       h("div", { class: "g-book" }, casesSheet, b.points.map(item)),
       h("button", { class: "btn", style: { marginTop: "14px" }, onclick: () => bg.remove() }, "Close")
     )

@@ -275,12 +275,13 @@ function practicePool(p) {
 }
 
 /** One graded grammar question about point p (context dialogue/transform, form/gap, right sentence, or word order). */
-function grammarQuestion(p, lesson, others, n = 1) {
+function grammarQuestion(p, lesson, others, n = 1, preferFresh = false) {
   const all = practicePool(p);
   const genders = all.filter((e) => e.gender);
   if (genders.length) return (ctx) => ex.grammarGender(ctx, p, genders[n % genders.length]);
   const drills = all.filter((e) => e.drill);
-  const pool = drills.length ? drills : all;
+  const fresh = drills.filter((e) => e.fresh);
+  const pool = preferFresh && fresh.length ? fresh : drills.length ? drills : all;
   const x = pool[n % pool.length];
   const prefs: ("context" | "form" | "sentence" | "order")[] = isSl()
     ? ["context", "sentence", "order", "form"]
@@ -319,6 +320,12 @@ export async function grammarLesson() {
   const { points, others } = data;
   const steps = [];
   const finalMix = [];
+  // Questions answered wrongly, per point: a rule missed twice comes back for practice soon.
+  const missed: Record<string, number> = {};
+  const track = (make, id) => async (res) => {
+    if (!res.ok) missed[id] = (missed[id] || 0) + 1;
+    return learnAfter(make, id)(res);
+  };
   for (let i = 0; i < points.length; i++) {
     const p = points[i];
     steps.push(step((ctx) => ex.grammarIntro(ctx, p, i, points.length)));
@@ -332,14 +339,14 @@ export async function grammarLesson() {
       const q1 = (ctx) => ex.grammarGender(ctx, p, genders[0]);
       const q2 = (ctx) => ex.grammarGender(ctx, p, genders[1]);
       const q3 = (ctx) => ex.grammarGender(ctx, p, genders[2] || genders[0]);
-      steps.push(step(q1, learnAfter(q1, p.id), p.id), step(q2, learnAfter(q2, p.id), p.id));
-      finalMix.push(step(q3, learnAfter(q3, p.id), p.id));
+      steps.push(step(q1, track(q1, p.id), p.id), step(q2, track(q2, p.id), p.id));
+      finalMix.push(step(q3, track(q3, p.id), p.id));
     } else if (wrongs.length) {
       const q1 = grammarExercise(p, wrongs[1] || wrongs[0], points, others, "sentence");
       const q2 = grammarExercise(p, wrongs[2] || wrongs[0], points, others, "order");
       const q3 = grammarExercise(p, wrongs[3] || wrongs[0], points, others, "sentence");
-      steps.push(step(q1, learnAfter(q1, p.id), p.id), step(q2, learnAfter(q2, p.id), p.id));
-      finalMix.push(step(q3, learnAfter(q3, p.id), p.id));
+      steps.push(step(q1, track(q1, p.id), p.id), step(q2, track(q2, p.id), p.id));
+      finalMix.push(step(q3, track(q3, p.id), p.id));
     } else if (drills.length) {
       // Pick up to 3 distinct examples: prefer dialogue/transform + fresh learned-word drill first.
       const used = new Set();
@@ -354,22 +361,37 @@ export async function grammarLesson() {
       const q1 = grammarExercise(p, e1, points, others, "context");
       const q2 = grammarExercise(p, e2, points, others, e2.transform || e2.dialogue ? "context" : "form");
       const q3 = grammarExercise(p, e3, points, others, canWordOrder(e3) && i % 2 === 1 ? "order" : "sentence");
-      steps.push(step(q1, learnAfter(q1, p.id), p.id), step(q2, learnAfter(q2, p.id), p.id));
-      finalMix.push(step(q3, learnAfter(q3, p.id), p.id));
+      steps.push(step(q1, track(q1, p.id), p.id), step(q2, track(q2, p.id), p.id));
+      finalMix.push(step(q3, track(q3, p.id), p.id));
     } else {
       const x1 = stat[1] || stat[0];
       const x2 = stat[2] || stat[0];
       const q1 = grammarExercise(p, x1, points, others, "form");
       const q2 = grammarExercise(p, x2, points, others, "sentence");
-      steps.push(step(q1, learnAfter(q1, p.id), p.id));
-      finalMix.push(step(q2, learnAfter(q2, p.id), p.id));
+      steps.push(step(q1, track(q1, p.id), p.id));
+      finalMix.push(step(q2, track(q2, p.id), p.id));
     }
+  }
+  // Mixed round: one more question per new rule (on words you've learned) and one per earlier rule, all shuffled.
+  // Told apart like this, the rules don't blur into "the rule of the day".
+  for (const p of points) {
+    const make = grammarQuestion(p, points, others, 1 + Math.floor(Math.random() * 3), true);
+    finalMix.push(step(make, track(make, p.id), p.id));
+  }
+  for (const e of data.earlier || []) {
+    const make = grammarQuestion(e, [], others, 1 + Math.floor(Math.random() * 3), true);
+    finalMix.push(
+      step(make, async (res) => {
+        const r = await api("/api/grammar/answer", { method: "POST", body: { id: e.id, grade: res.grade } });
+        return { xp: r.xp, requeue: res.grade === 0 ? step(make, async () => ({ xp: 0 }), e.id) : null };
+      }, e.id)
+    );
   }
   steps.push(...spreadOut(shuffle(finalMix)));
   return runLesson({
     steps,
     endTitle: "Grammar learned!",
-    onDone: (s) => api("/api/grammar/complete", { method: "POST", body: { ids: points.map((p) => p.id), xp: s.xp } }),
+    onDone: (s) => api("/api/grammar/complete", { method: "POST", body: { ids: points.map((p) => p.id), xp: s.xp, missed } }),
   });
 }
 

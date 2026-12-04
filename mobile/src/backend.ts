@@ -916,6 +916,13 @@ const exMark = (x) => (x?.mark?.length ? x.mark : [...String(x?.text ?? "").matc
 /** Whether that highlight is a word ending (hiš[a]) rather than a whole word ([Kje]). */
 const exEnding = (x) => /\p{L}\[/u.test(String(x?.text ?? ""));
 
+/** How a learned grammar point is doing: "weak" after repeated slips, "due" when it's waiting for practice. */
+function grammarState(c) {
+  const lapses = c.lapses || 0;
+  const due = c.due <= fmt(now());
+  return { lapses, reps: c.reps || 0, due, status: lapses >= 2 || (lapses >= 1 && !c.reps) ? "weak" : due ? "due" : "ok" };
+}
+
 /** Where grammar stands at the current level: lessons unlock as you learn the level's words. */
 async function grammarStatus() {
   const sec = sections().current;
@@ -946,7 +953,7 @@ function grammarPoint(p, known) {
   const examples = p.examples
     .map((x) => ({ ...x, reading: course() === "zh" ? toPinyin(x.text) : x.reading || "" }))
     .sort((a, b) => score(b.text) - score(a.text));
-  const dynamic = course() === "sl" ? dynamicSlExamples(p.id, W().filter((w) => learnedIds().has(w.id)), 3) : [];
+  const dynamic = course() === "sl" ? dynamicSlExamples(p.id, W().filter((w) => learnedIds().has(w.id)), 6) : [];
   return { ...p, examples, dynamic };
 }
 
@@ -1891,7 +1898,13 @@ const routes = {
     const next = points.filter((p) => !db.grammar.learned[p.id]).slice(0, PER_LESSON).map((p) => grammarPoint(p, known));
     // Other points of the level (learned first) as wrong answers in the quiz.
     const others = points.filter((p) => !next.some((n) => n.id === p.id)).map((p) => ({ id: p.id, short: p.short, mark: exMark(p.examples[0]), ending: exEnding(p.examples[0]) }));
-    return { lesson: st.lesson, points: next, others };
+    // Points learned before (the weakest first): they come back in the lesson's mixed round, so the rules are told apart.
+    const earlier = points
+      .filter((p) => db.grammar.learned[p.id])
+      .sort((a, b) => (db.grammar.learned[b.id].lapses || 0) - (db.grammar.learned[a.id].lapses || 0) || (db.grammar.learned[a.id].due < db.grammar.learned[b.id].due ? -1 : 1))
+      .slice(0, 2)
+      .map((p) => grammarPoint(p, known));
+    return { lesson: st.lesson, points: next, others, earlier };
   },
 
   // Every grammar point of the level, with the learned ones fully shown (the "grammar book").
@@ -1899,12 +1912,18 @@ const routes = {
     const st = await grammarStatus();
     if (!st.available) return { ...st, points: [] };
     const known = knownChars();
-    return { ...st, points: GRAMMAR[st.section].map((p) => (db.grammar.learned[p.id] ? { ...grammarPoint(p, known), learned: true } : { id: p.id, title: p.title, learned: false })) };
+    return { ...st, points: GRAMMAR[st.section].map((p) => (db.grammar.learned[p.id] ? { ...grammarPoint(p, known), learned: true, ...grammarState(db.grammar.learned[p.id]) } : { id: p.id, title: p.title, learned: false })) };
   },
 
   "POST /api/grammar/complete": async (_, body) => {
     const tomorrow = fmt(addMs(20 * 3600000));
-    for (const id of body.ids || []) db.grammar.learned[id] ||= { due: tomorrow, reps: 0, lapses: 0, last_review: null };
+    const missed = body.missed || {};
+    for (const id of body.ids || []) {
+      if (db.grammar.learned[id]) continue;
+      // A rule missed twice or more in its own lesson comes back for practice within the hour, not tomorrow.
+      const weak = Number(missed[id]) >= 2;
+      db.grammar.learned[id] = { due: weak ? fmt(addMs(30 * 60000)) : tomorrow, reps: 0, lapses: weak ? 1 : 0, last_review: null };
+    }
     addActivity({ xp: body.xp || 0 });
     persist();
     await journey();

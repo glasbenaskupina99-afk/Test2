@@ -21,7 +21,7 @@ function label(s) {
   if (s.kind === "words") return { title: "New words", sub: s.words.slice(0, 3).join(", ") + (s.words.length > 3 ? " …" : "") };
   if (s.kind === "grammar") return { title: "Grammar", sub: s.title };
   if (s.kind === "story") return { title: "Story", sub: s.title_en && s.title_en !== s.title ? `${s.title} · ${s.title_en}` : s.title };
-  if (s.kind === "gate") return { title: "Chapter gate", sub: "Build 3 sentences with this chapter's words" };
+  if (s.kind === "gate") return { title: "Chapter gate", sub: s.id.startsWith("xKana:") ? "Build 8 words from kana tiles" : "Build 3 sentences with this chapter's words" };
   return { title: "Water your garden", sub: `${s.due} words are thirsty` };
 }
 

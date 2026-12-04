@@ -5,6 +5,7 @@ import seedJa from "../../app/data/japanese_n5.json";
 import seedJaN3 from "../../app/data/japanese_n3.json";
 import seedJaN4 from "../../app/data/japanese_n4.json";
 import seedKana from "../../app/data/japanese_kana.json";
+import KANA_GATE from "../../app/data/kana_gate.json";
 import seedZh2 from "../../app/data/hsk2.json";
 import seedZh3 from "../../app/data/hsk3.json";
 import FALLBACK_ZH from "../../app/data/sentences.json";
@@ -1151,6 +1152,21 @@ function slNames(ready) {
   return SL_NAMES;
 }
 
+/** Kana gate: eight short words (English shown, read aloud), built from single-kana tiles. From the dakuten chapters on, one tile is the same kana without its marks. */
+function kanaGateItems(n: number) {
+  const pool: string[][] = (KANA_GATE as any)[String(n)] || [];
+  const items = shuffled(pool)
+    .slice(0, 8)
+    .map(([text, en], i) => {
+      const answer = [...text];
+      const marked = answer.map((c) => c.normalize("NFD")).find((d) => d.length > 1 && /[\u3099\u309a]/.test(d.slice(1)));
+      const extra = n % 2 === 1 && marked ? marked[0].normalize("NFC") : null;
+      return { text, en, answer, end: "", lang: "ja", extra: extra && !answer.includes(extra) ? extra : null, tiles: [] as string[], i };
+    });
+  for (const it of items) it.tiles = it.extra ? [...it.answer, it.extra] : it.answer;
+  return { chapter: n, lang: "ja", items };
+}
+
 /** Three sentences with the chapter's words, cut into tiles; from the third chapter on, one tile is extra. */
 async function gateItems(n: number) {
   const sec = sections().current;
@@ -1158,6 +1174,7 @@ async function gateItems(n: number) {
   const c = plan?.chapters[n];
   if (!c) throw new HttpError(404, "No such chapter");
   const lang = course();
+  if (sec === "Kana") return kanaGateItems(n);
   await loadReady(lang);
   const ready = READY[lang] || {};
   const byId = new Map(W().map((w) => [w.id, w]));

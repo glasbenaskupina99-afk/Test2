@@ -62,6 +62,7 @@ function texts(lang: string): string[] {
   }
   if (lang === "ja") {
     for (const f of ["japanese_kana.json", "japanese_n5.json"]) for (const u of read(f).units) for (const w of u.words) add(w[0]);
+    for (const ws of Object.values<any>(read("kana_gate.json"))) for (const w of ws) add(w[0]); // kana gate words
   }
   // Everything the current pack already covers stays covered.
   const old = join(DATA, "audio", `${lang}.json`);

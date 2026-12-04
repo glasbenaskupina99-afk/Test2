@@ -61,8 +61,8 @@ for (const level of LEVELS) {
       if (s.kind === "words") met += s.ids.length;
       if (s.kind === "grammar") assert.ok(met >= Math.min(unlocks[s.lesson], words.length), `grammar lesson ${s.lesson + 1} after ${met} words`);
     }
-    // Every chapter but kana ends with its gate.
-    for (const c of p.chapters) assert.equal(c.stones[c.stones.length - 1].kind === "gate", level[0] !== "Kana", `chapter ${c.n + 1} ends with a gate`);
+    // Every chapter ends with its gate.
+    for (const c of p.chapters) assert.equal(c.stones[c.stones.length - 1].kind, "gate", `chapter ${c.n + 1} ends with a gate`);
     // Every chapter of a course with stories has one to read.
     if (stories.length) for (const c of p.chapters) assert.ok(c.stones.some((s) => s.kind === "story"), `${level[0]} chapter ${c.n + 1} has a story`);
     // Stories: each one on the path once.
@@ -99,5 +99,21 @@ test("the Slovenian path: 8 chapters, each with a story its readers can already 
       }
     }
     assert.equal(c.stones.at(-1).kind, "gate", "the story comes before the gate");
+  }
+});
+
+test("kana gate: every word uses only kana taught by the end of its chapter", () => {
+  const gate = JSON.parse(readFileSync(new URL("../../app/data/kana_gate.json", import.meta.url), "utf8"));
+  const kana = JSON.parse(readFileSync(new URL("../../app/data/japanese_kana.json", import.meta.url), "utf8"));
+  const chapterOf = (i: number) => (i < 5 ? 0 : i < 7 ? 1 : i < 12 ? 2 : 3);
+  const known: Set<string>[] = [0, 1, 2, 3].map(() => new Set<string>());
+  kana.units.forEach((u: any, i: number) => u.words.forEach((w: any) => known[chapterOf(i)].add(w[0])));
+  const upTo = [known[0], new Set([...known[0], ...known[1]]), known[2], new Set([...known[2], ...known[3]])];
+  for (let c = 0; c < 4; c++) {
+    assert.ok(gate[c].length >= 25, `chapter ${c + 1} has enough words to vary the gate`);
+    for (const [k, en] of gate[c]) {
+      assert.ok(en.length > 0);
+      for (const ch of k) assert.ok(upTo[c].has(ch), `${k}: ${ch} not taught by chapter ${c + 1}`);
+    }
   }
 });

@@ -133,8 +133,8 @@ export function buildPlan({ section, words, points = [], stories = [], perLesson
       out.push(s);
       for (const x of extra) if (x.after === s) out.push({ ...x.stone, chapter: c.n });
     }
-    // The chapter gate: build sentences with the chapter's words. (Kana gets its own gate later.)
-    if (section !== "Kana") out.push({ id: `x${section}:${c.n}`, kind: "gate", chapter: c.n });
+    // The chapter gate: build sentences with the chapter's words (kana: short words from kana tiles).
+    out.push({ id: `x${section}:${c.n}`, kind: "gate", chapter: c.n });
     c.stones = out;
   }
   return { section, chapters };

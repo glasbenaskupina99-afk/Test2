@@ -1865,3 +1865,11 @@ h1, h2, .section-title { font-family: var(--heading); font-weight: 700; letter-s
 .g-chip.due { background: rgba(230, 170, 60, .22); }
 .g-rule { margin-top: 8px; text-align: left; }
 .g-rule summary { cursor: pointer; font-weight: 600; font-size: 14px; }
+
+/* Stories: who is speaking */
+.st-speaker { border-left: 4px solid var(--sp, var(--border)); padding-left: 10px; }
+.st-who { font-size: 12px; font-weight: 800; letter-spacing: .02em; color: var(--sp, var(--muted)); margin-bottom: 2px; }
+.st-c0 { --sp: #3f7fbf; }
+.st-c1 { --sp: #c0683f; }
+.st-c2 { --sp: #6a9a4f; }
+.st-c3 { --sp: #9a5fb0; }

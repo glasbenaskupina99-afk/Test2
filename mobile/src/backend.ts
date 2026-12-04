@@ -2427,6 +2427,37 @@ const routes = {
     return { signed_in: true, email, changed };
   },
 
+  // Forgot password: a code is emailed; with it a new password is chosen (see account.ts).
+  "POST /api/account/forgot": async (_, body) => {
+    try {
+      await account.forgot(account.cleanEmail(body.email));
+    } catch (e) {
+      throw new HttpError(/valid|look like/.test(e.message) ? 400 : 503, e.message);
+    }
+    return { ok: true };
+  },
+
+  "POST /api/account/reset": async (_, body) => {
+    const email = account.cleanEmail(body.email);
+    const password = String(body.password || "");
+    if (!account.validEmail(email)) throw new HttpError(400, "That doesn't look like an email address");
+    if (password.length < account.MIN_PASSWORD) throw new HttpError(400, `Use a password of at least ${account.MIN_PASSWORD} characters`);
+    // The new vault holds this device's sync code (a new one if the device has none), so its progress is what the account keeps.
+    const before = db.sync;
+    if (!db.sync?.code) db.sync = { code: sync.newCode(), version: 0, hash: "", last: null, changed_at: new Date().toISOString(), deleted: [] };
+    try {
+      await runSync();
+      await account.reset(email, String(body.code || ""), password, { sync: db.sync.code });
+    } catch (e) {
+      if (!before) db.sync = null;
+      flush();
+      throw new HttpError(/code/.test(e.message) ? 400 : 503, e.message);
+    }
+    db.account = { email, since: new Date().toISOString() };
+    flush();
+    return { signed_in: true, email, had_progress: !!before?.code };
+  },
+
   // Signing out stops syncing; what you learned stays on this device.
   "POST /api/account/logout": () => {
     db.account = null;

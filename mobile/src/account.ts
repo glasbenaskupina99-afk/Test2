@@ -5,7 +5,8 @@
 // The password never leaves the device. Two keys are made from it:
 //   - a login key, sent to bloomko.eu to prove it's you (the server stores only a hash of it);
 //   - a vault key, which encrypts the vault on the device (the server can't open it).
-// So a forgotten password can't be reset by us; a saved backup key still restores your data.
+// A forgotten password is reset with a one-time code sent to the email: the account then gets a new
+// password and a new vault (made on the device from its sync code). The server never sees either.
 import { enc, hex, open, seal } from "./sync.js";
 
 export const ACCOUNT_URL = () => window.__accountUrl || "https://bloomko.eu/api/account";
@@ -54,6 +55,18 @@ export async function login(email: string, password: string): Promise<Vault> {
   } catch {
     throw new Error("Couldn't open your account — wrong password?");
   }
+}
+
+/** Forgot password, step 1: a code is emailed (the answer is the same whether there is an account or not). */
+export async function forgot(email: string): Promise<void> {
+  if (!validEmail(email)) throw new Error("That doesn't look like an email address");
+  await call("forgot", { email: cleanEmail(email) });
+}
+
+/** Forgot password, step 2: the code from the email and a new password; the vault is made again from this device's sync code. */
+export async function reset(email: string, code: string, password: string, vault: Vault): Promise<void> {
+  if (password.length < MIN_PASSWORD) throw new Error(`Use a password of at least ${MIN_PASSWORD} characters`);
+  await call("reset", { email: cleanEmail(email), code, new_auth: await loginKey(email, password), vault: await seal(password, vault, vaultSalt(email)) });
 }
 
 export async function changePassword(email: string, oldPassword: string, newPassword: string): Promise<void> {

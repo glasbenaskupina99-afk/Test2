@@ -218,3 +218,50 @@ test("speech recognition for Safari: the recording goes to Azure with the key, t
   assert.equal((await handleSpeech(new Request("https://bloomko.eu/api/speech?lang=sl-SI"), env, ok)).status, 405);
   assert.equal((await handleSpeech(new Request("https://bloomko.eu/api/speech", { method: "OPTIONS" }), env, ok)).status, 204);
 });
+
+test("accounts: forgot password — a code by email sets a new password; wrong codes and old codes don't work", async () => {
+  const e: any = env();
+  const auth = "1".repeat(64);
+  const fresh = "3".repeat(64);
+  const post = (action: string, body: unknown, ip = "9.9.9.9") =>
+    handleAccount(new Request(`https://bloomko.eu/api/account/${action}`, { method: "POST", body: JSON.stringify(body), headers: { "Content-Type": "application/json", "CF-Connecting-IP": ip } }), e, action).then(call);
+  await post("register", { email: "eva@example.com", auth, vault: btoa("old") });
+  // Not set up (no email service): an honest error, nothing sent.
+  assert.equal((await post("forgot", { email: "eva@example.com" })).status, 503);
+  e.RESEND_API_KEY = "test-key";
+  const sent: any[] = [];
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = (async (url: any, init: any) => {
+    sent.push({ url: String(url), body: JSON.parse(init.body), auth: init.headers.Authorization });
+    return new Response("{}", { status: 200 });
+  }) as any;
+  try {
+    // The same answer for an account and for a stranger; only the account gets an email.
+    assert.deepEqual((await post("forgot", { email: "eva@example.com" })).body, { ok: true });
+    assert.deepEqual((await post("forgot", { email: "nobody@example.com" })).body, { ok: true });
+    assert.equal(sent.length, 1, "no email to an address without an account");
+    assert.deepEqual(sent[0].body.to, ["eva@example.com"]);
+    const code = sent[0].body.text.match(/: ([2-9A-HJ-NP-Z]{4})-([2-9A-HJ-NP-Z]{4})/).slice(1).join("");
+    // A wrong code does nothing; the right one sets the new password and a new vault.
+    const wrong = code[0] === "2" ? "3" + code.slice(1) : "2" + code.slice(1);
+    assert.equal((await post("reset", { email: "eva@example.com", code: wrong, new_auth: fresh, vault: btoa("new") })).status, 400);
+    assert.equal((await post("login", { email: "eva@example.com", auth: fresh })).status, 401, "still the old password");
+    assert.equal((await post("reset", { email: "eva@example.com", code, new_auth: fresh, vault: btoa("new") })).status, 200);
+    assert.equal(atob((await post("login", { email: "eva@example.com", auth: fresh })).body.vault), "new");
+    assert.equal((await post("login", { email: "eva@example.com", auth })).status, 401, "the old password is gone");
+    assert.equal((await post("reset", { email: "eva@example.com", code, new_auth: auth, vault: btoa("x") })).status, 400, "a code works once");
+    // Five wrong tries burn the code; and only three codes an hour per account.
+    await post("forgot", { email: "eva@example.com" }, "8.8.8.1");
+    for (let i = 0; i < 5; i++) await post("reset", { email: "eva@example.com", code: wrong, new_auth: auth, vault: btoa("x") }, "8.8.8.2");
+    const code2 = sent[1].body.text.match(/: ([2-9A-HJ-NP-Z]{4})-([2-9A-HJ-NP-Z]{4})/).slice(1).join("");
+    assert.equal((await post("reset", { email: "eva@example.com", code: code2, new_auth: auth, vault: btoa("x") }, "8.8.8.3")).status, 400, "the code is used up after 5 wrong tries");
+    await post("forgot", { email: "eva@example.com" }, "8.8.8.4");
+    await post("forgot", { email: "eva@example.com" }, "8.8.8.5");
+    assert.equal(sent.length, 3, "a fourth code within the hour is not sent");
+    // The code itself isn't stored, only a hash.
+    const stored = JSON.stringify([...e.objects.values()].map((o: any) => o.ctx.storage));
+    assert.ok(!stored.includes(code));
+  } finally {
+    globalThis.fetch = realFetch;
+  }
+});

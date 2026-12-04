@@ -736,6 +736,20 @@ test("settings: the language you learn can be switched there too", async () => {
   assert.match(await page.locator(".sheet-bg .sheet").innerText(), /Choose a language|choose your level/);
 });
 
+test("sign-in: \"Forgot password?\" leads to asking for an emailed code", async () => {
+  const { page } = await fresh();
+  await start(page);
+  await page.click(".tut-top .link-btn");
+  await go(page, "#/settings", ".card");
+  await page.locator(".account-card button", { hasText: "Sign in" }).click();
+  await page.locator(".account-sheet .link-btn", { hasText: "Forgot password?" }).click();
+  const sheet = page.locator(".account-sheet");
+  assert.match(await sheet.innerText(), /Forgot your password\?/);
+  assert.equal(await sheet.locator("button", { hasText: "Send me a code" }).count(), 1);
+  await sheet.locator(".link-btn", { hasText: "Back to sign in" }).click();
+  assert.match(await sheet.innerText(), /Sign in/);
+});
+
 test("stories: tap a word for its meaning, then a short quiz", async () => {
   const { page, errors, api } = await fresh();
   await start(page);

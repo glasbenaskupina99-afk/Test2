@@ -20,5 +20,8 @@
   "durable_objects": { "bindings": [{ "name": "SYNC", "class_name": "SyncStore" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["SyncStore"] }],
   // Email Routing: each new sign-up is emailed to this (verified) address.
-  "send_email": [{ "name": "MAIL", "destination_address": "thebloomko@gmail.com" }]
+  "send_email": [{ "name": "MAIL", "destination_address": "thebloomko@gmail.com" }],
+  // "Forgot password" sends a one-time code to the user with Resend (resend.com): verify bloomko.eu there, then
+  //   npx wrangler secret put RESEND_API_KEY      (optional: MAIL_FROM = "Bloomko <noreply@bloomko.eu>")
+  // Without the key, the app says that resetting by email isn't set up yet.
 }

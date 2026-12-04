@@ -8,6 +8,7 @@ const BACKUPS_PER_DAY = 24; // more than this in a day is not a person backing u
 const CHUNK = 1000 * 1000; // stored in pieces under the per-value size limit
 const BACKUPS = 10; // cloud backups kept per backup key (the oldest go first)
 const B64 = /^[A-Za-z0-9+/=]+$/;
+const CODE_ALPHABET = "23456789ABCDEFGHJKLMNPQRSTUVWXYZ"; // no 0/O, 1/I
 const LOCK_AFTER = 8; // wrong passwords in a row …
 const LOCK_MS = 15 * 60 * 1000; // … lock the account for 15 minutes
 
@@ -69,6 +70,7 @@ export const LIMITS = {
   notify: [10, 60 * 60 * 1000], // "Notify me" sign-ups, per address and hour
   register: [20, 60 * 60 * 1000], // new accounts, per address and hour (a class behind one address still fits)
   speech: [30, 60 * 1000], // words checked by speech recognition (Safari), per address and minute
+  forgot: [6, 60 * 60 * 1000], // "forgot password" emails, per address and hour
 };
 const busy = (minutes = 1) => json(429, { error: `Too many requests — try again in ${minutes === 1 ? "a minute" : `${minutes} minutes`}` });
 /** The in-memory limit for a kind of request; a 429 response when it is used up, else null. */
@@ -187,6 +189,52 @@ export class SyncStore extends DurableObject {
       a.verifier = await verify(newAuth, a.salt);
     }
     if (vault) a.vault = vault;
+    await this.ctx.storage.put("account", a);
+    return { ok: true };
+  }
+
+  /**
+   * Forgot password, step 1: a one-time code for this account (valid 15 minutes, at most 3 an hour).
+   * { code } for the Worker to email, or { none: true } when there is no account / too many asked.
+   */
+  async forgot(now = Date.now()) {
+    const a = await this.account();
+    if (!a) return { none: true };
+    const recent = (a.resets || []).filter((t) => now - t < 60 * 60 * 1000);
+    if (recent.length >= 3) return { none: true };
+    const bytes = crypto.getRandomValues(new Uint8Array(8));
+    const code = [...bytes].map((b) => CODE_ALPHABET[b % CODE_ALPHABET.length]).join("");
+    const salt = randomHex(8);
+    a.resets = [...recent, now];
+    a.reset = { hash: await verify(code, salt), salt, until: now + 15 * 60 * 1000, tries: 0 };
+    await this.ctx.storage.put("account", a);
+    return { code };
+  }
+
+  /**
+   * Forgot password, step 2: the code from the email sets a new login key and a new vault (made on
+   * the device from the new password). The old vault can't be opened without the old password —
+   * the new one holds the sync code of the device that does the reset.
+   */
+  async resetPassword(code, newAuth, vault, now = Date.now()) {
+    const a = await this.account();
+    const r = a?.reset;
+    if (!r || r.until < now) return { bad: true };
+    if (r.tries >= 5) {
+      delete a.reset;
+      await this.ctx.storage.put("account", a);
+      return { bad: true };
+    }
+    if (!same(await verify(code, r.salt), r.hash)) {
+      r.tries++;
+      await this.ctx.storage.put("account", a);
+      return { bad: true };
+    }
+    a.salt = randomHex(16);
+    a.verifier = await verify(newAuth, a.salt);
+    a.vault = vault;
+    a.ips = {};
+    delete a.reset;
     await this.ctx.storage.put("account", a);
     return { ok: true };
   }
@@ -337,8 +385,13 @@ export async function handleBackup(request, env, path) {
 const EMAIL = /^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,24}$/;
 const HEX64 = /^[0-9a-f]{64}$/;
 
+const stubOf = async (env, email) => {
+  const id = toHex(await crypto.subtle.digest("SHA-256", enc.encode(`bloomko-account:${email}`)));
+  return env.SYNC.get(env.SYNC.idFromName(`account:${id}`));
+};
+
 /**
- * /api/account/register | login | update | delete — POST { email, auth, vault?, new_auth? }.
+ * /api/account/register | login | update | delete | forgot | reset — POST { email, auth, vault?, new_auth? }.
  * `auth` is a key the app derives from the password; `vault` is encrypted on the device.
  */
 export async function handleAccount(request, env, action) {
@@ -349,14 +402,14 @@ export async function handleAccount(request, env, action) {
   if (!body) return json(400, { error: "invalid request" });
   const ip = await ipOf(request);
   const email = String(body?.email || "").trim().toLowerCase();
+  if (action === "forgot") return forgotPassword(request, env, body, email);
   const auth = String(body?.auth || "");
   const vault = body?.vault == null ? "" : String(body.vault);
   const newAuth = body?.new_auth == null ? "" : String(body.new_auth);
   if (!EMAIL.test(email)) return json(400, { error: "That doesn't look like an email address" });
-  if (!HEX64.test(auth) || (newAuth && !HEX64.test(newAuth))) return json(400, { error: "invalid request" });
+  if ((action !== "reset" && !HEX64.test(auth)) || (newAuth && !HEX64.test(newAuth))) return json(400, { error: "invalid request" });
   if (vault.length > 4000 || (vault && !B64.test(vault))) return json(400, { error: "invalid data" });
-  const id = toHex(await crypto.subtle.digest("SHA-256", enc.encode(`bloomko-account:${email}`)));
-  const stub = env.SYNC.get(env.SYNC.idFromName(`account:${id}`));
+  const stub = await stubOf(env, email);
   const answer = (r) =>
     r.exists ? json(409, { error: "There's already an account with this email — sign in instead" })
     : r.missing || r.wrong ? json(401, { error: "Wrong email or password" })
@@ -370,6 +423,14 @@ export async function handleAccount(request, env, action) {
   }
   if (action === "login") return answer(await stub.login(auth, ip));
   if (action === "update") return answer(await stub.update(auth, newAuth, vault, ip));
+  if (action === "reset") {
+    const code = String(body?.code || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+    if (!/^[2-9A-HJ-NP-Z]{8}$/.test(code) || !newAuth || !vault) return json(400, { error: "That code doesn't look right" });
+    const over = await strict(request, env, "forgot");
+    if (over) return over;
+    const r = await stub.resetPassword(code, newAuth, vault);
+    return r.ok ? json(200, { ok: true }) : json(400, { error: "That code is wrong or has expired — ask for a new one" });
+  }
   if (action === "delete") return answer(await stub.remove(auth, ip));
   return json(404, { error: "unknown action" });
 }
@@ -419,4 +480,38 @@ export async function handleFriends(request, env, path) {
     return r.missing ? json(404, { error: "No garden with this friend code" }) : r.already ? json(409, { error: "Already watered today" }) : json(200, r);
   }
   return json(405, { error: "not allowed" });
+}
+
+/** The plain email with the reset code (Resend; set RESEND_API_KEY, and MAIL_FROM if it isn't noreply@bloomko.eu). */
+async function mailCode(env, to, code) {
+  const nice = `${code.slice(0, 4)}-${code.slice(4)}`;
+  const r = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      from: env.MAIL_FROM || "Bloomko <noreply@bloomko.eu>",
+      to: [to],
+      subject: `Your Bloomko code: ${nice}`,
+      text: `Your code to choose a new Bloomko password: ${nice}\n\nIt works for 15 minutes. Enter it in the app (Sign in → Forgot password).\n\nDidn't ask for this? Just ignore this email — your password stays as it is.\n\nBloomko`,
+    }),
+  });
+  if (!r.ok) throw new Error(`mail ${r.status}`);
+}
+
+/** Forgot password, step 1: always the same answer, whether the email has an account or not. */
+async function forgotPassword(request, env, body, email) {
+  if (!EMAIL.test(email)) return json(400, { error: "That doesn't look like an email address" });
+  if (!env.RESEND_API_KEY) return json(503, { error: "Resetting by email isn't set up on the server yet" });
+  const over = await strict(request, env, "forgot");
+  if (over) return over;
+  const r = await (await stubOf(env, email)).forgot();
+  if (r.code) {
+    try {
+      await mailCode(env, email, r.code);
+    } catch (e) {
+      console.error("reset email failed", e.message);
+      return json(503, { error: "The email couldn't be sent — try again in a few minutes" });
+    }
+  }
+  return json(200, { ok: true });
 }

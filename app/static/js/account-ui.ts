@@ -70,7 +70,56 @@ export function accountSheet(mode: "login" | "register" = "login", { reload = tr
         mode === "register" ? field("Password again", pw2) : null,
         mode === "register" ? h("p", { class: "small muted" }, "🔒 Your password never leaves this device and your data is encrypted with it — so we can't reset a forgotten password. Keep it safe (a cloud backup key also restores your progress).") : null,
         h("div", { style: { marginTop: "12px" } }, go),
+        mode === "login" ? h("button", { class: "link-btn", onclick: () => forgotSteps(email.value) }, "Forgot password?") : null,
         h("button", { class: "link-btn", onclick: () => { mode = mode === "login" ? "register" : "login"; render(); } }, mode === "login" ? "No account yet? Create one" : "Already have an account? Sign in")
+      );
+      setTimeout(() => email.focus(), 100);
+    };
+    /** Forgot password: the email gets a code, then a new password is chosen. */
+    const forgotSteps = (prefill = "") => {
+      const email = emailInput();
+      email.value = prefill;
+      const send = h("button", { class: "btn" }, "Send me a code");
+      const enter = (to: string) => {
+        const code = h("input", { class: "input", autocomplete: "one-time-code", placeholder: "XXXX-XXXX", spellcheck: "false", style: { textTransform: "uppercase", letterSpacing: "2px" } });
+        const pw = passwordInput("new-password");
+        const pw2 = passwordInput("new-password");
+        pw2.placeholder = "Repeat the new password";
+        const save = h("button", { class: "btn" }, "Set the new password");
+        save.onclick = () =>
+          !save.disabled && busy(save, "Saving…", async () => {
+            if (pw.value !== pw2.value) throw new Error("The passwords aren't the same");
+            await api("/api/account/reset", { method: "POST", body: { email: to, code: code.value, password: pw.value } });
+            toast("🔒 New password set — you're signed in", 4000);
+            close(true);
+            if (reload) setTimeout(() => location.reload(), 700);
+          });
+        fill(
+          body,
+          h("h2", {}, "Check your email"),
+          h("p", { class: "muted small" }, `If there's an account for ${to}, we've sent it an 8-letter code (valid for 15 minutes). Look in the spam folder too.`),
+          field("Code from the email", code),
+          field("New password", pw),
+          field("New password again", pw2),
+          h("p", { class: "small muted" }, "🔒 Do this on the device where you were signed in — its progress is what the account then keeps."),
+          h("div", { style: { marginTop: "12px" } }, save),
+          h("button", { class: "link-btn", onclick: () => forgotSteps(to) }, "Send a new code")
+        );
+        setTimeout(() => code.focus(), 100);
+      };
+      send.onclick = () =>
+        !send.disabled && busy(send, "Sending…", async () => {
+          await api("/api/account/forgot", { method: "POST", body: { email: email.value } });
+          enter(email.value.trim().toLowerCase());
+        });
+      email.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.isComposing) send.click(); });
+      fill(
+        body,
+        h("h2", {}, "Forgot your password?"),
+        h("p", { class: "muted small" }, "Enter your email and we'll send you a code to choose a new one."),
+        field("Email", email),
+        h("div", { style: { marginTop: "12px" } }, send),
+        h("button", { class: "link-btn", onclick: () => render() }, "‹ Back to sign in")
       );
       setTimeout(() => email.focus(), 100);
     };

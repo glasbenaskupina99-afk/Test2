@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bloomko Heritage — tester access</title><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1c3026;--card:#243b2f;--line:#3d5a47;--text:#f4efe2;--muted:#a9b5a6;--leaf:#8cc06b;--gold:#c2a63f}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px 16px;font-family:Nunito,system-ui,sans-serif;font-weight:700;background:var(--bg);color:var(--text);line-height:1.5}
+main{width:min(460px,100%);text-align:center}
+img{display:block;margin:0 auto 6px}
+h1{font-size:30px;margin:8px 0 4px}
+p{color:var(--muted);margin:6px 0}
+.card{background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:22px;padding:20px;margin-top:20px;text-align:left}
+form{display:grid;gap:12px}
+label{font-size:14px;color:var(--muted)}
+input{padding:14px;border-radius:14px;border:2px solid var(--line);background:#1c3026;color:var(--text);font:inherit;text-align:center;letter-spacing:3px;text-transform:uppercase;font-size:20px}
+input:focus{outline:3px solid var(--leaf);outline-offset:1px}
+button{padding:14px;border:0;border-radius:14px;background:var(--leaf);color:#16271e;font:inherit;font-weight:900;font-size:17px;cursor:pointer}
+button:disabled{opacity:.6}
+.err{color:#ff9d8a;min-height:1.4em;text-align:center;font-size:15px;margin:0}
+ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:15px}
+li{margin:4px 0}
+h2{font-size:17px;margin:0 0 4px;color:var(--text)}
+.sw{display:block;text-align:center;margin-top:18px;font-size:14px}
+a{color:var(--gold)}
+</style></head>
+<body><main>
+<img src="/img/logo.png" alt="" width="96" height="96">
+<h1>Bloomko Heritage</h1>
+<p>Test version for Slovenian A1.</p>
+<div class="card">
+<form id="f" autocomplete="off">
+<label for="k">Your personal access code</label>
+<input id="k" name="k" placeholder="________" maxlength="12" autocapitalize="characters" spellcheck="false" required>
+<button id="b" type="submit">Open the app</button>
+<p class="err" id="e" role="alert"></p>
+</form>
+</div>
+<div class="card">
+<h2>While you test</h2>
+<ul>
+<li>Everything is unlocked: you can open any lesson, in any order.</li>
+<li>Your progress stays in this browser. Use the same browser and device each time.</li>
+<li>Found something odd or confusing? Write to <a href="mailto:thebloomko@gmail.com?subject=Bloomko%20Heritage%20test">thebloomko@gmail.com</a> with what you tapped and what you expected.</li>
+</ul>
+</div>
+<a class="sw" href="/test/east/">Testing Chinese or Japanese instead? Go to Bloomko East →</a>
+</main>
+<script>
+(function () {
+  var APP = "https://glasbenaskupina99-afk.github.io/Test2/preview-heritage/", PRODUCT = "heritage";
+  var f = document.getElementById("f"), k = document.getElementById("k"), b = document.getElementById("b"), e = document.getElementById("e");
+  function sha(t) {
+    return crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)).then(function (x) {
+      return Array.from(new Uint8Array(x)).map(function (y) { return y.toString(16).padStart(2, "0"); }).join("");
+    });
+  }
+  f.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var code = k.value.trim().toUpperCase().replace(/[^A-Z0-9]/g, "");
+    e.textContent = "";
+    if (!code) return;
+    b.disabled = true;
+    Promise.all([sha(code), fetch("/test/codes.json", { cache: "no-store" }).then(function (r) { return r.json(); })]).then(function (r) {
+      if ((r[1][PRODUCT] || []).indexOf(r[0]) < 0) { e.textContent = "That code doesn't work for " + "Bloomko Heritage" + ". Check it for typos."; b.disabled = false; return; }
+      location.href = APP + "#k=" + code;
+    }).catch(function () { e.textContent = "Couldn't check the code. Check your connection and try again."; b.disabled = false; });
+  });
+})();
+</script>
+</body></html>

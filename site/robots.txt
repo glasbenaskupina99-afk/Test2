@@ -1,6 +1,7 @@
 # Search engines and AI assistants are welcome: Bloomko wants to be found.
 User-agent: *
 Allow: /
+Disallow: /test/
 
 # AI search and assistants (answers about Bloomko, its word lists and stroke order pages)
 User-agent: Googlebot
@@ -17,5 +18,6 @@ User-agent: Bingbot
 User-agent: Applebot
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /test/
 
 Sitemap: https://bloomko.eu/sitemap.xml

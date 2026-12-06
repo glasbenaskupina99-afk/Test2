@@ -155,8 +155,8 @@ jobs:
         if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.publish_web) }}
         working-directory: mobile
         run: |
-          node scripts/make-preview.mjs ../www-east ../preview-out/preview
-          node scripts/make-preview.mjs ../www-heritage ../preview-out/preview-heritage
+          node scripts/make-preview.mjs ../www-east ../preview-out/preview east
+          node scripts/make-preview.mjs ../www-heritage ../preview-out/preview-heritage heritage
 
       - name: Publish locked web previews
         if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.publish_web) }}

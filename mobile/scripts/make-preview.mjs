@@ -4,11 +4,16 @@
 import { cpSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const [src = "www", out = "preview"] = process.argv.slice(2);
+const [src = "www", out = "preview", product = "east"] = process.argv.slice(2);
 // SHA-256 of the access code (the code itself is not stored anywhere in the repository).
 const CODE_HASH = "7366f3cb52ee580e0e24d705e648334fe4cf2e9f0c6af51b0dddf0e8b8ace086";
 // A second code opens the same preview in tester mode: every stone of the path and every grammar lesson is open.
 const TESTER_HASH = "ed5b1fad431ccb9d82a56cad5ae54e5712d0106f72d82849165a60533a86646b";
+
+// Personal tester codes (one per tester, SHA-256 only), separate for East and Heritage; they open tester mode too.
+// The same file is read by the sign-in pages on bloomko.eu (/test/east/ and /test/heritage/).
+const PERSONAL = JSON.parse(readFileSync(new URL("../../site/test/codes.json", import.meta.url), "utf8"))[product] || [];
+const TESTER_LIST = JSON.stringify([TESTER_HASH, ...PERSONAL]);
 
 rmSync(out, { recursive: true, force: true });
 cpSync(src, out, { recursive: true });
@@ -17,7 +22,8 @@ const gate = `<meta name="robots" content="noindex, nofollow">
 <script>
 (function () {
   var KEY = "bloomko-preview";
-  try { var k = localStorage.getItem(KEY); if (k === "${CODE_HASH}" || k === "${TESTER_HASH}") return; } catch (e) {}
+  var TESTERS = ${TESTER_LIST};
+  try { var k = localStorage.getItem(KEY); if (k === "${CODE_HASH}" || TESTERS.indexOf(k) >= 0) return; } catch (e) {}
   document.documentElement.classList.add("locked");
   var st = document.createElement("style");
   st.textContent = "html.locked body>*:not(#preview-gate){display:none!important}#preview-gate{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;background:#16271e;color:#f4efe2;font:700 17px Nunito,system-ui,sans-serif}#preview-gate form{display:flex;flex-direction:column;gap:12px;width:min(320px,86vw);text-align:center}#preview-gate input{padding:14px;border-radius:14px;border:2px solid #3d5a47;background:#1c3026;color:inherit;font:inherit;text-align:center;letter-spacing:2px;text-transform:uppercase}#preview-gate button{padding:14px;border:0;border-radius:14px;background:#8cc06b;color:#16271e;font:inherit;font-weight:900}#preview-gate small{color:#a9b5a6}";
@@ -27,6 +33,14 @@ const gate = `<meta name="robots" content="noindex, nofollow">
       return Array.from(new Uint8Array(b)).map(function (x) { return x.toString(16).padStart(2, "0"); }).join("");
     });
   }
+  // A link from the sign-in page carries the code in the #k= part (it never reaches a server).
+  var m = /[#&]k=([A-Za-z0-9]+)/.exec(location.hash);
+  if (m) sha(m[1].toUpperCase()).then(function (h) {
+    if (TESTERS.indexOf(h) < 0) return;
+    try { localStorage.setItem(KEY, h); localStorage.setItem("bloomko-tester", "1"); } catch (e) {}
+    history.replaceState(null, "", location.pathname + location.search);
+    location.reload();
+  });
   document.addEventListener("DOMContentLoaded", function () {
     var g = document.createElement("div");
     g.id = "preview-gate";
@@ -35,10 +49,10 @@ const gate = `<meta name="robots" content="noindex, nofollow">
     g.querySelector("form").addEventListener("submit", function (e) {
       e.preventDefault();
       sha(g.querySelector("input").value.trim().toUpperCase()).then(function (h) {
-        if (h !== "${CODE_HASH}" && h !== "${TESTER_HASH}") { g.querySelector(".err").textContent = "Wrong code"; return; }
+        if (h !== "${CODE_HASH}" && TESTERS.indexOf(h) < 0) { g.querySelector(".err").textContent = "Wrong code"; return; }
         try {
           localStorage.setItem(KEY, h);
-          if (h === "${TESTER_HASH}") localStorage.setItem("bloomko-tester", "1"); else localStorage.removeItem("bloomko-tester");
+          if (TESTERS.indexOf(h) >= 0) localStorage.setItem("bloomko-tester", "1"); else localStorage.removeItem("bloomko-tester");
         } catch (e) {}
         location.reload();
       });

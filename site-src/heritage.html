@@ -23,7 +23,7 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Lora:ital,wght@0,600;0,700;1,700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Lora:ital,wght@0,600;0,700;1,700&display=swap" rel="stylesheet"></noscript>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Bloomko Heritage","operatingSystem":"Android","applicationCategory":"EducationalApplication",
-   "description":"Learn lesser-known languages: Slovenian now, Icelandic soon. Slovenian A1: 564 words, 30 grammar lessons with endings in colour, pronunciation with stress, a garden where every learned word grows into a real plant, and an offline AI tutor.",
+   "description":"Learn lesser-known languages: Slovenian now, Icelandic soon. Slovenian A1: 564 words, 30 grammar lessons with endings in colour, pronunciation with stress, a garden where every learned word grows into a real plant, and short stories.",
    "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"url":"https://bloomko.eu/heritage/","inLanguage":["en","fr","es","ja"]}
   </script>
   <style>
@@ -188,7 +188,7 @@
     .ghint { text-align: center; color: rgba(51,36,27,.75); font-weight: 800; font-size: 13px; margin-top: 10px; }
 
     /* steps */
-    .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; counter-reset: step; }
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; counter-reset: step; }
     .step { position: relative; padding: 24px 18px 20px; border-radius: 22px; background: var(--surface); border: 1px solid var(--border); }
     .step::before { counter-increment: step; content: counter(step); position: absolute; top: -16px; left: 18px; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 900; background: var(--rust); color: #fffaf1; font-family: "Lora", Georgia, serif; }
     .step .ico { font-size: 30px; margin: 4px 0 8px; }
@@ -402,7 +402,6 @@
         <div class="step"><div class="ico">🗣️</div><h3>{{h.s1}}</h3><p>{{h.s1p}}</p></div>
         <div class="step"><div class="ico">🎨</div><h3>{{h.s2}}</h3><p>{{h.s2p}}</p></div>
         <div class="step"><div class="ico">🌷</div><h3>{{h.s3}}</h3><p>{{h.s3p}}</p></div>
-        <div class="step"><div class="ico">💬</div><h3>{{h.s4}}</h3><p>{{h.s4p}}</p></div>
         <div class="step"><div class="ico">⏳</div><h3>{{h.s5}}</h3><p>{{h.s5p}}</p></div>
       </div>
     </div>
@@ -416,7 +415,6 @@
       </div>
       <div class="grid reveal">
         <div class="card"><div class="ico">🗣️</div><h3>{{h.f_say}}</h3><p>{{h.f_say_p}}</p></div>
-        <div class="card"><div class="ico">💬</div><h3>{{h.f_ai}}</h3><p>{{h.f_ai_p}}</p></div>
         <div class="card"><div class="ico">✍️</div><h3>{{h.f_write}}</h3><p>{{h.f_write_p}}</p></div>
         <div class="card"><div class="ico">📷</div><h3>{{h.f_photo}}</h3><p>{{h.f_photo_p}}</p></div>
         <div class="card"><div class="ico">👥</div><h3>{{c.f_friends}} <span class="new">{{c.new}}</span></h3><p>{{c.f_friends_p}}</p></div>

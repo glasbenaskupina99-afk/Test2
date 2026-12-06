@@ -750,6 +750,24 @@ test("sign-in: \"Forgot password?\" leads to asking for an emailed code", async 
   assert.match(await sheet.innerText(), /Sign in/);
 });
 
+test("tester mode (the preview's second code): grammar lessons are open from the start, and any stone opens", async () => {
+  const { page, api } = await fresh();
+  await start(page);
+  await page.click(".tut-top .link-btn");
+  assert.equal((await api("/api/grammar/status")).unlocked, false, "locked for a new learner");
+  await page.evaluate(() => localStorage.setItem("bloomko-tester", "1"));
+  assert.equal((await api("/api/grammar/status")).unlocked, true, "open in tester mode");
+  const lesson = await api("/api/grammar/lesson");
+  assert.ok(lesson.points.length >= 1);
+  await go(page, "#/", ".home-head");
+  // A stone further along the path opens without a "walk the earlier stones first" toast.
+  const later = page.locator(".jr-stone.locked").first();
+  if (await later.count()) {
+    await later.click();
+    assert.equal(await page.locator(".toast", { hasText: "Walk the stones" }).count(), 0);
+  }
+});
+
 test("stories: tap a word for its meaning, then a short quiz", async () => {
   const { page, errors, api } = await fresh();
   await start(page);

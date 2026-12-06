@@ -25,12 +25,18 @@ function label(s) {
   return { title: "Water your garden", sub: `${s.due} words are thirsty` };
 }
 
+/** The preview opened with the tester code: nothing waits. */
+export const testerMode = () => {
+  try { return localStorage.getItem("bloomko-tester") === "1"; } catch { return false; }
+};
+
 /** A chapter is named after its units (the first three, if it has more). */
 const chapterName = (c) => (c.units.length > 3 ? `${c.units.slice(0, 3).join(" · ")} …` : c.units.join(" · "));
 
 /** Opens a stone: the next one starts, a walked one is walked again, a later one has to wait. */
 function openStone(s, state: "done" | "now" | "locked", act: JourneyActions) {
-  if (state === "locked") return toast("Walk the stones before this one first");
+  // Tester preview (its own access code): every stone is open, in any order.
+  if (state === "locked" && !testerMode()) return toast("Walk the stones before this one first");
   const again = state === "done";
   if (s.kind === "words") return act.words(s, again);
   if (s.kind === "grammar") return act.grammar(s, again);

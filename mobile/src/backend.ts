@@ -911,6 +911,10 @@ function loadGrammar(section) {
   return grammarJobs[file];
 }
 const PER_LESSON = 3;
+/** The preview opened with the tester code has every grammar lesson open. */
+const tester = () => {
+  try { return localStorage.getItem("bloomko-tester") === "1"; } catch { return false; }
+};
 /** What a grammar example highlights: its marked words, or its [bracketed] parts (Slovenian). */
 const exMark = (x) => (x?.mark?.length ? x.mark : [...String(x?.text ?? "").matchAll(/\[([^\]]*)\]/g)].map((m) => m[1]));
 /** Whether that highlight is a word ending (hiš[a]) rather than a whole word ([Kje]). */
@@ -942,7 +946,7 @@ async function grammarStatus() {
   const due = Object.entries(db.grammar.learned).filter(([id, c]) => c.due <= fmt(now()) && points.some((p) => p.id === id)).length;
   return {
     available: true, section: sec, total: points.length, learned: done, lessons, lesson: lessonNo + 1, finished,
-    unlocked: !finished && learnedWords_ >= needed, words_to_next: Math.max(0, needed - learnedWords_), due,
+    unlocked: !finished && (learnedWords_ >= needed || tester()), words_to_next: Math.max(0, needed - learnedWords_), due,
   };
 }
 

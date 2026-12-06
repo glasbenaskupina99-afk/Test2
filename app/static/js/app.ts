@@ -99,6 +99,8 @@ function loading() {
 }
 
 async function route() {
+  // A preview link carries the access code after #k= (the preview page reads it); it is not a screen.
+  if (location.hash.startsWith("#k=")) history.replaceState(null, "", location.pathname + location.search);
   const hash = location.hash || "#/";
   // Highlight the tapped tab right away, before the screen is ready.
   const tab = tabs().find(([href]) => href !== "#/" && hash.startsWith(href))?.[0] || "#/";
@@ -439,7 +441,7 @@ async function homeScreen() {
     home.learned >= 8 ? tile({ icon: SVG.target, title: "Weak spots", sub: isSl() ? "Cases, genders, topics" : home.course === "ja" ? "Kanji parts, scripts, grammar" : "Parts, tones, grammar", href: "#/weak" }) : null,
   ].filter(Boolean);
 
-  const away = () => !["", "#", "#/"].includes(location.hash); // you've gone to another screen meanwhile
+  const away = () => !["", "#", "#/"].includes(location.hash) && !location.hash.startsWith("#k="); // you've gone to another screen meanwhile
   if (home.journey) return away() ? undefined : journeyHome(home, practice, tiles);
   const units = await unitsView(home.units);
   if (away()) return;
@@ -1894,6 +1896,11 @@ enhanceSelects();
     await showTutorial({ first: true, onDone: route });
   }
   route();
+  // If the first screen is still only a spinner a few seconds later (its draw was cut short), draw it again.
+  setTimeout(() => {
+    const app = document.getElementById("app");
+    if (app?.querySelector(".spinner") && !document.querySelector(".lesson, .welcome, .tutorial, .sheet-bg")) route();
+  }, 3500);
   if (canRemind()) {
     scheduleReminders();
     document.addEventListener("visibilitychange", () => document.visibilityState === "visible" && scheduleReminders());

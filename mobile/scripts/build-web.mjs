@@ -84,6 +84,7 @@ html = html
   .replace('<script type="module" src="dist/app.js"></script>', '<script type="module" src="app.js"></script>')
   .replace("<title>Bloomko</title>", `<title>${EAST ? "Bloomko East" : "Bloomko Heritage"}</title>`)
   .replace('<html lang="en">', `<html lang="en" data-edition="${EDITION}">`)
+  .replace(/(rel="apple-touch-icon" href="[^"]*?)icon-192\.png/, EAST ? "$1icon-192.png" : "$1heritage-icon-192.png")
   .replace('<meta name="theme-color" content="#1c3026">', `<meta name="theme-color" content="${EAST ? "#1c3026" : "#f6efe3"}">`)
   // Opening animation (app only): dark from the first frame, so there is no white flash.
   .replace("<body>", () => "<body>\n" + splash());

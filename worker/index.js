@@ -7,6 +7,7 @@ import { EmailMessage } from "cloudflare:email";
 import { seo } from "./seo.js";
 import { handleAccount, handleBackup, handleFriends, handleSync, soft, strict } from "./sync.js";
 import { handleSpeech } from "./speech.js";
+import { handleBeta } from "./beta.js";
 
 // Durable Object class for app sync (bound as SYNC in wrangler.jsonc).
 export { SyncStore } from "./sync.js";
@@ -125,6 +126,13 @@ export default {
     if (url.pathname.startsWith("/api/backup/")) return handleBackup(request, env, url.pathname.slice(12));
     if (url.pathname.startsWith("/api/account/")) return handleAccount(request, env, url.pathname.slice(13));
     if (url.pathname.startsWith("/api/friends/")) return handleFriends(request, env, url.pathname.slice(13));
+    if (url.pathname.startsWith("/api/beta/")) {
+      if (request.method === "POST") {
+        const over = await soft(request, "beta");
+        if (over) return over;
+      }
+      return handleBeta(request, env, url.pathname.slice(10));
+    }
     if (url.pathname === "/api/speech") {
       if (request.method === "POST") {
         const over = await soft(request, "speech");

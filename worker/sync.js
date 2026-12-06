@@ -71,6 +71,7 @@ export const LIMITS = {
   register: [20, 60 * 60 * 1000], // new accounts, per address and hour (a class behind one address still fits)
   speech: [30, 60 * 1000], // words checked by speech recognition (Safari), per address and minute
   forgot: [6, 60 * 60 * 1000], // "forgot password" emails, per address and hour
+  beta: [120, 60 * 60 * 1000], // tester usage summaries (/api/beta/ping), per address and hour
 };
 const busy = (minutes = 1) => json(429, { error: `Too many requests — try again in ${minutes === 1 ? "a minute" : `${minutes} minutes`}` });
 /** The in-memory limit for a kind of request; a 429 response when it is used up, else null. */

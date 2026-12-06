@@ -17,6 +17,7 @@ const TESTER_HASH_2 = "21e6db0f64ef6a9162cbffa00f36ecd59295c97f6710a0aa95362d395
 const PERSONAL = JSON.parse(readFileSync(new URL("../../site/test/codes.json", import.meta.url), "utf8"))[product] || [];
 const ADMIN_LIST = JSON.stringify([TESTER_HASH, TESTER_HASH_2]);
 const USER_LIST = JSON.stringify([CODE_HASH, ...PERSONAL]);
+const PERSONAL_LIST = JSON.stringify(PERSONAL);
 
 rmSync(out, { recursive: true, force: true });
 cpSync(src, out, { recursive: true });
@@ -27,6 +28,7 @@ const gate = `<meta name="robots" content="noindex, nofollow">
   var KEY = "bloomko-preview";
   var ADMIN = ${ADMIN_LIST};
   var USERS = ${USER_LIST};
+  var PERSONAL = ${PERSONAL_LIST};
   // Tester mode (everything open) only for the owner's code; every other code clears it.
   function accept(h) {
     var admin = ADMIN.indexOf(h) >= 0;
@@ -45,6 +47,25 @@ const gate = `<meta name="robots" content="noindex, nofollow">
   }
   tryHash();
   window.addEventListener("hashchange", tryHash);
+  // Testers with a personal code share usage totals with the team (counts and minutes per day, never answers or words).
+  function report() {
+    var k;
+    try { k = localStorage.getItem(KEY); } catch (e) { return; }
+    if (PERSONAL.indexOf(k) < 0 || !window.__localApi || document.visibilityState === "hidden" && !report.last) return;
+    Promise.all([window.__localApi("/api/stats"), window.__localApi("/api/journey"), window.__localApi("/api/grammar/book").catch(function () { return {}; })]).then(function (r) {
+      var s = r[0] || {}, j = r[1] || {}, g = r[2] || {};
+      var stones = [].concat.apply([], (j.chapters || []).map(function (c) { return c.stones || []; }));
+      var snap = {
+        learned: s.learned_total, xp: s.total_xp, level: s.level, streak: s.streak, best: s.best_streak, sentences: s.sentences_total,
+        grammar: g.learned, stones: stones.filter(function (x) { return x.done; }).length, stonesTotal: stones.length, section: j.section || "",
+        days: (s.days || []).slice(0, 90).map(function (d) { return [d.day, d.xp, d.seconds || 0, d.new_words || 0, d.reviews || 0]; })
+      };
+      return fetch("https://bloomko.eu/api/beta/ping", { method: "POST", keepalive: true, headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ h: k, snap: snap }) });
+    }).then(function () { report.last = Date.now(); }).catch(function () {});
+  }
+  setTimeout(report, 20000);
+  setInterval(function () { if (document.visibilityState === "visible") report(); }, 180000);
+  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") report(); });
   try {
     var k = localStorage.getItem(KEY);
     if (ADMIN.indexOf(k) >= 0) { localStorage.setItem("bloomko-tester", "1"); return; }
@@ -62,7 +83,7 @@ const gate = `<meta name="robots" content="noindex, nofollow">
   document.addEventListener("DOMContentLoaded", function () {
     var g = document.createElement("div");
     g.id = "preview-gate";
-    g.innerHTML = '<form><div style="font-size:44px">🔒</div><b>Bloomko preview</b><small>This version is not public yet.</small><input autocomplete="off" placeholder="Access code" aria-label="Access code"><button>Open</button><small class="err"></small></form>';
+    g.innerHTML = '<form><div style="font-size:44px">🔒</div><b>Bloomko preview</b><small>This version is not public yet. Testers with a personal code share usage totals (minutes, words learned, never answers) with the team.</small><input autocomplete="off" placeholder="Access code" aria-label="Access code"><button>Open</button><small class="err"></small></form>';
     document.body.appendChild(g);
     g.querySelector("form").addEventListener("submit", function (e) {
       e.preventDefault();

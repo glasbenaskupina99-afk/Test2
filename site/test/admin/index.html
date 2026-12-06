@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bloomko — tester statistics</title><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1c3026;--card:#243b2f;--line:#3d5a47;--text:#f4efe2;--muted:#a9b5a6;--leaf:#8cc06b;--gold:#c2a63f;--bad:#ff9d8a}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:24px 16px 60px;font-family:Nunito,system-ui,sans-serif;font-weight:700;background:var(--bg);color:var(--text);line-height:1.45}
+main{max-width:1100px;margin:0 auto}
+h1{font-size:28px;margin:0 0 4px}
+p{color:var(--muted);margin:4px 0}
+.card{background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:20px;padding:16px;margin-top:16px}
+form{display:flex;gap:10px;flex-wrap:wrap}
+input{padding:12px;border-radius:12px;border:2px solid var(--line);background:#1c3026;color:var(--text);font:inherit;letter-spacing:2px;text-transform:uppercase;min-width:0;flex:1 1 200px}
+button{padding:12px 18px;border:0;border-radius:12px;background:var(--leaf);color:#16271e;font:inherit;font-weight:900;cursor:pointer}
+button.ghost{background:transparent;border:2px solid var(--line);color:var(--text)}
+.err{color:var(--bad);min-height:1.3em;margin:8px 0 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:16px}
+.tile{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px}
+.tile b{display:block;font-size:26px;color:var(--text)}.tile span{font-size:13px;color:var(--muted)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.tools select{padding:10px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--text);font:inherit}
+.wrap{overflow-x:auto;margin-top:12px;border:2px solid var(--line);border-radius:16px}
+table{border-collapse:collapse;width:100%;min-width:860px;font-size:14px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.5px;background:var(--card);cursor:pointer;user-select:none}
+tr:last-child td{border-bottom:0}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.name{background:transparent;border:0;border-bottom:1px dashed var(--line);color:var(--text);font:inherit;width:120px;padding:2px;text-transform:none;letter-spacing:0;flex:none}
+.pill{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;border:1px solid var(--line)}
+.east{color:#e8d48a}.heritage{color:#9cc5e8}
+.spark{display:inline-flex;gap:2px;align-items:flex-end;height:22px}
+.spark i{display:block;width:6px;background:var(--leaf);border-radius:2px;min-height:2px}
+.spark i.z{background:var(--line)}
+.dim{color:var(--muted)}.never td{color:var(--muted)}
+</style></head>
+<body><main>
+<h1>Tester statistics</h1>
+<p>Who is testing, how much, and how far they got. Totals only: no answers, no words.</p>
+<div class="card" id="login">
+<form id="f" autocomplete="off"><input id="k" placeholder="Your owner code" autocapitalize="characters" spellcheck="false" required><button>Show</button></form>
+<p class="err" id="e" role="alert"></p>
+</div>
+<div id="out" hidden>
+<div class="tiles" id="tiles"></div>
+<div class="tools"><button class="ghost" id="reload">Refresh</button>
+<label class="dim">Show <select id="appf"><option value="">East and Heritage</option><option value="east">East</option><option value="heritage">Heritage</option></select></label>
+<span class="dim" id="upd"></span></div>
+<div class="wrap"><table><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="dim" style="margin-top:10px">Names are only saved in this browser. "Active time" is the time the app was open and in use. Last 14 days: one bar per day (taller = more minutes).</p>
+</div>
+</main>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var HASH = "", DATA = null, SORT = { k: "last", dir: -1 };
+  function sha(t) {
+    return crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)).then(function (x) {
+      return Array.from(new Uint8Array(x)).map(function (y) { return y.toString(16).padStart(2, "0"); }).join("");
+    });
+  }
+  function names() { try { return JSON.parse(localStorage.getItem("bloomko-tester-names") || "{}"); } catch (e) { return {}; } }
+  function setName(id, v) { var n = names(); if (v) n[id] = v; else delete n[id]; try { localStorage.setItem("bloomko-tester-names", JSON.stringify(n)); } catch (e) {} }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function ago(ts, now) {
+    if (!ts) return "never";
+    var m = Math.round((now - ts) / 60000);
+    if (m < 2) return "just now";
+    if (m < 90) return m + " min ago";
+    var h = Math.round(m / 60);
+    if (h < 36) return h + " h ago";
+    return Math.round(h / 24) + " days ago";
+  }
+  function dur(sec) { var m = Math.round(sec / 60); return m < 60 ? m + " min" : Math.floor(m / 60) + " h " + ("0" + (m % 60)).slice(-2) + " min"; }
+  function dayKey(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+  function enrich(t) {
+    var days = (t.days || []).filter(function (d) { return d[1] > 0 || d[2] > 0 || d[4] > 0 || d[3] > 0; });
+    t.activeDays = days.length;
+    t.seconds = days.reduce(function (a, d) { return a + d[2]; }, 0);
+    t.reviews = days.reduce(function (a, d) { return a + d[4]; }, 0);
+    var by = {}; (t.days || []).forEach(function (d) { by[d[0]] = d[2]; });
+    var last14 = [], max = 1, now = new Date();
+    for (var i = 13; i >= 0; i--) { var d = new Date(now); d.setDate(now.getDate() - i); var v = by[dayKey(d)] || 0; last14.push(v); if (v > max) max = v; }
+    t.spark = last14.map(function (v) { return v ? '<i title="' + Math.round(v / 60) + ' min" style="height:' + Math.max(3, Math.round(22 * v / max)) + 'px"></i>' : '<i class="z" style="height:2px"></i>'; }).join("");
+    t.week = last14.slice(7).reduce(function (a, v) { return a + v; }, 0);
+    t.id = t.app + "-" + t.n;
+    return t;
+  }
+  var COLS = [
+    ["Tester", "id"], ["App", "app"], ["Last seen", "last"], ["Active days", "activeDays"], ["Active time", "seconds"], ["Last 7 days", "week"],
+    ["Words learned", "learned"], ["Path", "stones"], ["Grammar", "grammar"], ["Reviews", "reviews"], ["XP", "xp"], ["Streak", "streak"], ["Last 14 days", null]
+  ];
+  function render() {
+    var f = $("appf").value, now = DATA.now, nm = names();
+    var rows = DATA.testers.map(enrich).filter(function (t) { return !f || t.app === f; });
+    rows.sort(function (a, b) {
+      var k = SORT.k, x = a[k], y = b[k];
+      if (typeof x === "string") return SORT.dir * x.localeCompare(y, undefined, { numeric: true });
+      return SORT.dir * ((x || 0) - (y || 0));
+    });
+    // Codes that never opened the app
+    var seen = {}; DATA.testers.forEach(function (t) { seen[t.app + "-" + t.n] = 1; });
+    var never = [];
+    ["east", "heritage"].forEach(function (app) {
+      if (f && f !== app) return;
+      (DATA.codes[app] || []).forEach(function (_, i) { if (!seen[app + "-" + (i + 1)]) never.push({ app: app, n: i + 1, id: app + "-" + (i + 1) }); });
+    });
+    $("head").innerHTML = COLS.map(function (c) { return "<th" + (c[1] ? ' data-k="' + c[1] + '"' : "") + ">" + c[0] + (SORT.k === c[1] ? (SORT.dir < 0 ? " ▾" : " ▴") : "") + "</th>"; }).join("");
+    function nameCell(t) { return '<input class="name" data-id="' + t.id + '" placeholder="#' + t.n + '" value="' + esc(nm[t.id] || "") + '" aria-label="Name of tester ' + t.n + '">'; }
+    var html = rows.map(function (t) {
+      return "<tr><td>" + nameCell(t) + '</td><td><span class="pill ' + t.app + '">' + (t.app === "east" ? "East" : "Heritage") + "</span></td><td>" + ago(t.last, now) + '</td><td class="num">' + t.activeDays + '</td><td class="num">' + dur(t.seconds) + '</td><td class="num">' + dur(t.week) + '</td><td class="num">' + t.learned + '</td><td class="num">' + t.stones + "/" + (t.stonesTotal || "?") + '</td><td class="num">' + t.grammar + '</td><td class="num">' + t.reviews + '</td><td class="num">' + t.xp + '</td><td class="num">' + t.streak + ' <span class="dim">(' + t.best + ')</span></td><td><span class="spark">' + t.spark + "</span></td></tr>";
+    }).join("");
+    html += never.map(function (t) { return '<tr class="never"><td>' + nameCell(t) + '</td><td><span class="pill ' + t.app + '">' + (t.app === "east" ? "East" : "Heritage") + '</span></td><td colspan="11">never opened</td></tr>'; }).join("");
+    $("rows").innerHTML = html;
+    var week = now - 7 * 864e5;
+    var tot = rows.reduce(function (a, t) { a.sec += t.seconds; a.learned += t.learned; if (t.last > week) a.active++; return a; }, { sec: 0, learned: 0, active: 0 });
+    $("tiles").innerHTML = [
+      [rows.length + " / " + (rows.length + never.length), "testers who have opened the app"],
+      [tot.active, "active in the last 7 days"],
+      [dur(tot.sec), "total active time"],
+      [tot.learned, "words learned, all testers"]
+    ].map(function (x) { return '<div class="tile"><b>' + x[0] + "</b><span>" + x[1] + "</span></div>"; }).join("");
+    $("upd").textContent = "Updated " + new Date(now).toLocaleTimeString();
+  }
+  function load() {
+    return Promise.all([
+      fetch("/api/beta/stats", { headers: { "X-Admin": HASH }, cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
+      fetch("/test/codes.json", { cache: "no-store" }).then(function (r) { return r.json(); })
+    ]).then(function (r) { DATA = r[0]; DATA.codes = r[1]; $("login").hidden = true; $("out").hidden = false; render(); });
+  }
+  $("f").addEventListener("submit", function (e) {
+    e.preventDefault(); $("e").textContent = "";
+    sha($("k").value.trim().toUpperCase().replace(/[^A-Z0-9]/g, "")).then(function (h) {
+      HASH = h;
+      return load().then(function () { try { sessionStorage.setItem("bloomko-admin", h); } catch (x) {} });
+    }).catch(function (err) { $("e").textContent = String(err.message) === "403" ? "That code has no access." : "Couldn't load the statistics. Try again."; });
+  });
+  $("reload").addEventListener("click", function () { load().catch(function () {}); });
+  $("appf").addEventListener("change", function () { render(); });
+  $("head").addEventListener("click", function (e) { var k = e.target.getAttribute && e.target.getAttribute("data-k"); if (!k) return; SORT = { k: k, dir: SORT.k === k ? -SORT.dir : (k === "id" || k === "app" ? 1 : -1) }; render(); });
+  $("rows").addEventListener("change", function (e) { if (e.target.classList.contains("name")) setName(e.target.getAttribute("data-id"), e.target.value.trim()); });
+  try { var h0 = sessionStorage.getItem("bloomko-admin"); if (h0) { HASH = h0; load().catch(function () { $("login").hidden = false; }); } } catch (e) {}
+})();
+</script>
+</body></html>

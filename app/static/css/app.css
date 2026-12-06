@@ -1877,3 +1877,6 @@ h1, h2, .section-title { font-family: var(--heading); font-weight: 700; letter-s
 .st-c1 { --sp: #c0683f; }
 .st-c2 { --sp: #6a9a4f; }
 .st-c3 { --sp: #9a5fb0; }
+
+/* The plant in the streak sheet sits in the middle of its card. */
+.sheet.garden .garden-hero { justify-content: center; margin-top: 4px; cursor: default; }

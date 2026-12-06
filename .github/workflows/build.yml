@@ -114,6 +114,8 @@ jobs:
         run: |
           EDITION=heritage npm run build
           rm -rf ../www-heritage && cp -r www ../www-heritage
+          # The WebView shows its background until the first screen is drawn: linen for Heritage, not East's green.
+          sed -i 's/"#1c3026"/"#f6efe3"/' capacitor.config.json
           npx cap sync android
 
       - name: Build APK (Heritage)

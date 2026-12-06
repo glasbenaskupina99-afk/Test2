@@ -257,7 +257,11 @@ h1, h2, h3 { color: var(--text-strong); margin: 0; font-weight: 800; }
   padding: 16px 16px calc(16px + var(--safe-bottom));
   transition: background .2s;
 }
-.lesson-foot .inner { max-width: 640px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+.lesson-foot { max-height: 72vh; max-height: 72dvh; display: flex; }
+.lesson-foot .inner { max-width: 640px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; min-height: 0; }
+/* A long explanation (the opened rule) scrolls inside the bar; the Continue button always stays in view. */
+.lesson-foot .feedback { min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.lesson-foot .inner > .btn, .lesson-foot .inner > .foot-row { flex: 0 0 auto; }
 .lesson-foot.ok { background: var(--green-light); border-top-color: transparent; }
 .lesson-foot.bad { background: var(--red-light); border-top-color: transparent; }
 .feedback { display: flex; align-items: flex-start; gap: 12px; animation: pop .25s ease-out; }

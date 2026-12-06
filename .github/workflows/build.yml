@@ -109,6 +109,18 @@ jobs:
           ./gradlew assembleEastDebug --no-daemon --stacktrace
           cp app/build/outputs/apk/east/debug/app-east-debug.apk "$GITHUB_WORKSPACE/Bloomko.apk"
 
+      # Tester APKs: the same app behind the access code (personal codes report usage totals, like the
+      # locked web previews). They are published only next to the previews, never as the public download.
+      - name: Build tester APK (East)
+        working-directory: mobile
+        run: |
+          node scripts/make-preview.mjs ../www-east ../www-tester east
+          rm -rf www && cp -r ../www-tester www
+          npx cap sync android
+          cd android
+          ./gradlew assembleEastDebug --no-daemon --stacktrace
+          cp app/build/outputs/apk/east/debug/app-east-debug.apk "$GITHUB_WORKSPACE/Bloomko-tester.apk"
+
       - name: Build web assets (Heritage)
         working-directory: mobile
         run: |
@@ -124,12 +136,24 @@ jobs:
           ./gradlew assembleHeritageDebug --no-daemon --stacktrace
           cp app/build/outputs/apk/heritage/debug/app-heritage-debug.apk "$GITHUB_WORKSPACE/BloomkoHeritage.apk"
 
+      - name: Build tester APK (Heritage)
+        working-directory: mobile
+        run: |
+          node scripts/make-preview.mjs ../www-heritage ../www-tester heritage
+          rm -rf www && cp -r ../www-tester www
+          npx cap sync android
+          cd android
+          ./gradlew assembleHeritageDebug --no-daemon --stacktrace
+          cp app/build/outputs/apk/heritage/debug/app-heritage-debug.apk "$GITHUB_WORKSPACE/BloomkoHeritage-tester.apk"
+
       - uses: actions/upload-artifact@v4
         with:
           name: Bloomko-apks
           path: |
             Bloomko.apk
             BloomkoHeritage.apk
+            Bloomko-tester.apk
+            BloomkoHeritage-tester.apk
 
       # Only when asked for: replace the whole website with the new web app (+ APK).
       - name: Prepare web app
@@ -159,6 +183,9 @@ jobs:
         run: |
           node scripts/make-preview.mjs ../www-east ../preview-out/preview east
           node scripts/make-preview.mjs ../www-heritage ../preview-out/preview-heritage heritage
+          # Tester APKs (gated by the same codes), at an unlisted address.
+          mkdir -p ../preview-out/test-apk
+          cp ../Bloomko-tester.apk ../BloomkoHeritage-tester.apk ../preview-out/test-apk/
 
       - name: Publish locked web previews
         if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.publish_web) }}

@@ -1880,3 +1880,13 @@ h1, h2, .section-title { font-family: var(--heading); font-weight: 700; letter-s
 
 /* The plant in the streak sheet sits in the middle of its card. */
 .sheet.garden .garden-hero { justify-content: center; margin-top: 4px; cursor: default; }
+
+/* Grammar question: the rule one tap away, as a sheet that never covers more than ~80% of the screen */
+.ex-kick-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.ex-kick-row .ex-kicker { margin: 0; }
+.rule-btn { flex: 0 0 auto; border: 2px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--accent-dark, var(--text)); font: inherit; font-weight: 800; font-size: 14px; padding: 6px 12px; cursor: pointer; }
+.rule-bg { z-index: 45; }
+.rule-sheet { max-height: 80vh; max-height: 80dvh; padding-bottom: 0; display: flex; flex-direction: column; gap: 10px; }
+.rule-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 18px; }
+.rule-x { border: 0; background: var(--surface-2, var(--surface)); color: var(--text); width: 34px; height: 34px; border-radius: 50%; font-size: 16px; cursor: pointer; }
+.rule-back { position: sticky; bottom: calc(12px + var(--safe-bottom)); flex: 0 0 auto; margin: 6px 0 calc(14px + var(--safe-bottom)); box-shadow: 0 -10px 12px -6px var(--bg); }

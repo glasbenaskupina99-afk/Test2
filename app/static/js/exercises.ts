@@ -698,7 +698,7 @@ export function sentenceType(ctx, s) {
  * Build the sentence (the chapter gate of the journey): tap the words in order, tap one in the
  * answer to put it back. From the third chapter on, one tile is a wrong form and stays out.
  */
-export function wordOrder(ctx, item, { kicker = "🚪 Chapter gate", why = null, audio = null } = {}) {
+export function wordOrder(ctx, item, { kicker = "🚪 Chapter gate", why = null, audio = null, help = null } = {}) {
   const sl = item.lang === "sl";
   const answer = h("div", { class: "wo-answer" });
   const end = h("span", { class: "wo-end" + (sl ? "" : " hz") }, item.end || "");
@@ -725,7 +725,7 @@ export function wordOrder(ctx, item, { kicker = "🚪 Chapter gate", why = null,
     el: h(
       "div",
       {},
-      h("div", { class: "ex-kicker purple" }, kicker),
+      help ? h("div", { class: "ex-kick-row" }, h("div", { class: "ex-kicker purple" }, kicker), help) : h("div", { class: "ex-kicker purple" }, kicker),
       h("h2", { class: "ex-title" }, item.en || "Put the words in order"),
       answer,
       bank,
@@ -917,6 +917,35 @@ function markedSentence(x, { gap = false } = {}) {
 /** Audio text for a grammar example: bundled neural clip (word audio for dynamic examples, full sentence otherwise). */
 const exampleAudio = (x) => x.audio || plainText(x.text);
 
+/** The rule behind a grammar question, one tap away before answering: a sheet over the question (tap outside, ✕ or the button to go back). */
+function ruleHelp(p) {
+  if (!p || !(p.pattern || p.explain)) return null;
+  const open = () => {
+    const close = () => bg.remove();
+    const bg = h(
+      "div",
+      { class: "sheet-bg rule-bg", onclick: (e) => e.target === bg && close() },
+      h(
+        "div",
+        { class: "sheet rule-sheet", role: "dialog", "aria-label": "Grammar rule" },
+        h("div", { class: "rule-head" }, h("b", {}, p.title || "The rule"), h("button", { class: "rule-x", "aria-label": "Back to the question", onclick: close }, "✕")),
+        p.pattern ? h("div", { class: "g-pattern hz" }, withEndings(p.pattern)) : null,
+        grammarTable(p.table),
+        richText(String(p.explain ?? "")),
+        h("button", { class: "btn rule-back", onclick: close }, "Back to the question")
+      )
+    );
+    document.body.append(bg);
+  };
+  return h("button", { class: "rule-btn", type: "button", onclick: open }, "📖 Rule");
+}
+
+/** A question's kicker with the rule button beside it. */
+const kickRow = (kicker, p) => {
+  const b = ruleHelp(p);
+  return b ? h("div", { class: "ex-kick-row" }, kicker, b) : kicker;
+};
+
 /** 1-line "Why?" explanation shown in feedback after answering a grammar exercise. */
 function whyBox(p, x) {
   const txt = x?.why || (p?.short ? `${p.title} — ${p.short}` : "");
@@ -1075,7 +1104,7 @@ function grammarChoice(ctx, p, x, options, { kicker, title, gap }) {
     return t;
   });
   return {
-    el: h("div", {}, h("div", { class: "ex-kicker blue" }, kicker), h("h2", { class: "ex-title" }, title), grammarExampleBox(x, { gap, showReading: !gap }), h("div", { class: "choices" }, tiles)),
+    el: h("div", {}, kickRow(h("div", { class: "ex-kicker blue" }, kicker), p), h("h2", { class: "ex-title" }, title), grammarExampleBox(x, { gap, showReading: !gap }), h("div", { class: "choices" }, tiles)),
     mode: "check",
     async check() {
       const ok = !!picked.correct;
@@ -1118,7 +1147,7 @@ export function grammarGender(ctx, p, x) {
     el: h(
       "div",
       {},
-      h("div", { class: "ex-kicker blue" }, "📘 Grammar"),
+      kickRow(h("div", { class: "ex-kicker blue" }, "📘 Grammar"), p),
       h("h2", { class: "ex-title" }, "Which gender is this noun?"),
       grammarExampleBox(x, { gap: false, showEn: true }),
       h("div", { class: "choices three" }, tiles)
@@ -1205,7 +1234,7 @@ export function grammarSentence(ctx, p, x, wrongSentences: string[]) {
     el: h(
       "div",
       {},
-      h("div", { class: "ex-kicker blue" }, "📘 Grammar"),
+      kickRow(h("div", { class: "ex-kicker blue" }, "📘 Grammar"), p),
       h("h2", { class: "ex-title" }, "Which sentence is right?"),
       h("div", { class: "g-example" }, h("div", { class: "g-text" }, `“${x.en}”`)),
       h("div", { class: "choices one-col" }, tiles)
@@ -1247,7 +1276,7 @@ export function grammarWordOrder(ctx, p, x) {
     if (wrong) extra = wrong.toLowerCase();
   }
   const tiles = extra ? [...words, extra] : [...words];
-  return wordOrder(ctx, { lang: "sl", text, en: x.en, tiles, answer: words, end, extra: !!extra }, { kicker: "📘 Grammar · Word order", why: whyBox(p, x), audio: exampleAudio(x) });
+  return wordOrder(ctx, { lang: "sl", text, en: x.en, tiles, answer: words, end, extra: !!extra }, { kicker: "📘 Grammar · Word order", why: whyBox(p, x), audio: exampleAudio(x), help: ruleHelp(p) });
 }
 
 /** The form of a word with the part that changes in colour (stem = what all the options share). */
@@ -1271,7 +1300,7 @@ function formDrillExercise(ctx, p, x, { kicker, title, promptEl }) {
     return t;
   });
   return {
-    el: h("div", {}, h("div", { class: "ex-kicker blue" }, kicker), h("h2", { class: "ex-title" }, title), promptEl, h("div", { class: "choices" }, tiles)),
+    el: h("div", {}, kickRow(h("div", { class: "ex-kicker blue" }, kicker), p), h("h2", { class: "ex-title" }, title), promptEl, h("div", { class: "choices" }, tiles)),
     mode: "check",
     async check() {
       const ok = picked === answer;

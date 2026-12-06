@@ -10,11 +10,12 @@ const CODE_HASH = "7366f3cb52ee580e0e24d705e648334fe4cf2e9f0c6af51b0dddf0e8b8ace
 // The owner's code opens the same preview in tester mode: every stone of the path and every grammar lesson is open.
 // Nobody else gets that: the shared code and the personal codes below work like the real app, lessons unlock step by step.
 const TESTER_HASH = "ed5b1fad431ccb9d82a56cad5ae54e5712d0106f72d82849165a60533a86646b";
+const TESTER_HASH_2 = "21e6db0f64ef6a9162cbffa00f36ecd59295c97f6710a0aa95362d3958335b88";
 
 // Personal tester codes (one per tester, SHA-256 only), separate for East and Heritage; normal progression, lessons unlock as they learn.
 // The same file is read by the sign-in pages on bloomko.eu (/test/east/ and /test/heritage/).
 const PERSONAL = JSON.parse(readFileSync(new URL("../../site/test/codes.json", import.meta.url), "utf8"))[product] || [];
-const ADMIN_LIST = JSON.stringify([TESTER_HASH]);
+const ADMIN_LIST = JSON.stringify([TESTER_HASH, TESTER_HASH_2]);
 const USER_LIST = JSON.stringify([CODE_HASH, ...PERSONAL]);
 
 rmSync(out, { recursive: true, force: true });

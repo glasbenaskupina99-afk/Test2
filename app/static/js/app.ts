@@ -863,7 +863,7 @@ async function grammarBook() {
       h("h2", { style: { margin: "0 0 4px" } }, `${b.section} grammar`),
       h("p", { class: "muted small", style: { margin: "0 0 14px" } }, b.finished ? `All ${b.total} points learned.` : `${b.learned} of ${b.total} learned · next lesson unlocks after ${b.words_to_next} more word${b.words_to_next === 1 ? "" : "s"}.`),
       needs.length
-        ? h("button", { class: "btn", style: { marginBottom: "12px" }, onclick: () => practise(needs.map((p) => p.id), "Rules practised!") }, `Practise ${needs.length} rule${needs.length === 1 ? "" : "s"} that need${needs.length === 1 ? "s" : ""} it`)
+        ? h("button", { class: "btn", style: { marginBottom: "12px" }, onclick: () => practise(needs.map((p) => p.id), "Rules practised!") }, `Practise weak and due rules (${needs.length})`)
         : null,
       h("div", { class: "g-book" }, casesSheet, b.points.map(item)),
       h("button", { class: "btn", style: { marginTop: "14px" }, onclick: () => bg.remove() }, "Close")

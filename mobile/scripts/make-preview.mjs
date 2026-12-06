@@ -7,13 +7,15 @@ import { join } from "node:path";
 const [src = "www", out = "preview", product = "east"] = process.argv.slice(2);
 // SHA-256 of the access code (the code itself is not stored anywhere in the repository).
 const CODE_HASH = "7366f3cb52ee580e0e24d705e648334fe4cf2e9f0c6af51b0dddf0e8b8ace086";
-// A second code opens the same preview in tester mode: every stone of the path and every grammar lesson is open.
+// The owner's code opens the same preview in tester mode: every stone of the path and every grammar lesson is open.
+// Nobody else gets that: the shared code and the personal codes below work like the real app, lessons unlock step by step.
 const TESTER_HASH = "ed5b1fad431ccb9d82a56cad5ae54e5712d0106f72d82849165a60533a86646b";
 
-// Personal tester codes (one per tester, SHA-256 only), separate for East and Heritage; they open tester mode too.
+// Personal tester codes (one per tester, SHA-256 only), separate for East and Heritage; normal progression, lessons unlock as they learn.
 // The same file is read by the sign-in pages on bloomko.eu (/test/east/ and /test/heritage/).
 const PERSONAL = JSON.parse(readFileSync(new URL("../../site/test/codes.json", import.meta.url), "utf8"))[product] || [];
-const TESTER_LIST = JSON.stringify([TESTER_HASH, ...PERSONAL]);
+const ADMIN_LIST = JSON.stringify([TESTER_HASH]);
+const USER_LIST = JSON.stringify([CODE_HASH, ...PERSONAL]);
 
 rmSync(out, { recursive: true, force: true });
 cpSync(src, out, { recursive: true });
@@ -22,13 +24,20 @@ const gate = `<meta name="robots" content="noindex, nofollow">
 <script>
 (function () {
   var KEY = "bloomko-preview";
-  var TESTERS = ${TESTER_LIST};
-  // A link with #k=CODE (the sign-in pages on bloomko.eu use it) switches this browser to tester mode, even if it was opened with another code before. The code stays in the browser.
+  var ADMIN = ${ADMIN_LIST};
+  var USERS = ${USER_LIST};
+  // Tester mode (everything open) only for the owner's code; every other code clears it.
+  function accept(h) {
+    var admin = ADMIN.indexOf(h) >= 0;
+    if (!admin && USERS.indexOf(h) < 0) return false;
+    try { localStorage.setItem(KEY, h); if (admin) localStorage.setItem("bloomko-tester", "1"); else localStorage.removeItem("bloomko-tester"); } catch (e) {}
+    return true;
+  }
+  // A link with #k=CODE (the sign-in pages on bloomko.eu use it) signs this browser in with that code, even if it was opened with another code before. The code stays in the browser.
   function tryHash() {
     var m = /[#&]k=([A-Za-z0-9]+)/.exec(location.hash);
     if (m) sha(m[1].toUpperCase()).then(function (h) {
-      if (TESTERS.indexOf(h) < 0) return;
-      try { localStorage.setItem(KEY, h); localStorage.setItem("bloomko-tester", "1"); } catch (e) {}
+      if (!accept(h)) return;
       history.replaceState(null, "", location.pathname + location.search);
       location.reload();
     });
@@ -37,8 +46,8 @@ const gate = `<meta name="robots" content="noindex, nofollow">
   window.addEventListener("hashchange", tryHash);
   try {
     var k = localStorage.getItem(KEY);
-    if (TESTERS.indexOf(k) >= 0) { localStorage.setItem("bloomko-tester", "1"); return; }
-    if (k === "${CODE_HASH}") return;
+    if (ADMIN.indexOf(k) >= 0) { localStorage.setItem("bloomko-tester", "1"); return; }
+    if (USERS.indexOf(k) >= 0) { localStorage.removeItem("bloomko-tester"); return; }
   } catch (e) {}
   document.documentElement.classList.add("locked");
   var st = document.createElement("style");
@@ -57,11 +66,7 @@ const gate = `<meta name="robots" content="noindex, nofollow">
     g.querySelector("form").addEventListener("submit", function (e) {
       e.preventDefault();
       sha(g.querySelector("input").value.trim().toUpperCase()).then(function (h) {
-        if (h !== "${CODE_HASH}" && TESTERS.indexOf(h) < 0) { g.querySelector(".err").textContent = "Wrong code"; return; }
-        try {
-          localStorage.setItem(KEY, h);
-          if (TESTERS.indexOf(h) >= 0) localStorage.setItem("bloomko-tester", "1"); else localStorage.removeItem("bloomko-tester");
-        } catch (e) {}
+        if (!accept(h)) { g.querySelector(".err").textContent = "Wrong code"; return; }
         location.reload();
       });
     });

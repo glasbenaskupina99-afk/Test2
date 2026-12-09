@@ -15,20 +15,20 @@
   <link rel="icon" href="/img/heritage-icon-512.png" type="image/png">
   <link rel="apple-touch-icon" href="/img/heritage-icon-512.png">
   <meta name="theme-color" content="#f6efe3">
-  <meta property="og:title" content="Bloomko Heritage — idiomas pequeños, aprendidos con cariño">
-  <meta property="og:description" content="Esloveno ya, islandés pronto. Gramática con sentido, terminaciones en color y un jardín donde cada palabra es una planta. Muy pronto en Android.">
+  <meta property="og:title" content="Bloomko Heritage — aprende esloveno desde cero">
+  <meta property="og:description" content="Un camino claro por el esloveno A1: gramática con sentido, terminaciones en color, historias cortas y un jardín donde cada palabra es una planta. Muy pronto en Android.">
   <meta property="og:image" content="https://bloomko.eu/img/heritage-icon-512.png">
   <meta property="og:url" content="https://bloomko.eu/es/heritage/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"es","mainEntity":[{"@type":"Question","name":"¿Funciona sin conexión?","acceptedAnswer":{"@type":"Answer","text":"Sí. Lecciones, repasos e historias funcionan en tu móvil. Solo necesitas internet para sincronizar y hacer copias, si quieres."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"es","mainEntity":[{"@type":"Question","name":"¿Funciona sin conexión?","acceptedAnswer":{"@type":"Answer","text":"Sí. Lecciones, repasos e historias funcionan en tu móvil. Solo necesitas internet para sincronizar y hacer copias, si quieres."}},{"@type":"Question","name":"¿Necesito saber algo de esloveno?","acceptedAnswer":{"@type":"Answer","text":"No. Bloomko Heritage empieza con tu primer saludo y llega hasta el A1."}},{"@type":"Question","name":"Ya sé algo de esloveno: ¿empiezo desde el principio?","acceptedAnswer":{"@type":"Answer","text":"No. Al abrir un nivel que no has empezado, una prueba de nivel corta encuentra dónde dejas de conocer las palabras y se salta las que ya sabes. Las lecciones de gramática siguen abiertas para que las hagas."}},{"@type":"Question","name":"¿Y si fallo una pregunta de gramática?","acceptedAnswer":{"@type":"Answer","text":"Ves por qué. Y antes de responder, «Mostrar la regla» abre la explicación y te devuelve a la pregunta."}}]}</script>
   <script>document.documentElement.classList.add("js")</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Lora:ital,wght@0,600;0,700;1,700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Lora:ital,wght@0,600;0,700;1,700&display=swap" rel="stylesheet"></noscript>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Bloomko Heritage","operatingSystem":"Android","applicationCategory":"EducationalApplication",
-   "description":"Learn lesser-known languages: Slovenian now, Icelandic soon. Slovenian A1: 564 words, 30 grammar lessons with endings in colour, pronunciation with stress, a garden where every learned word grows into a real plant, and short stories.",
+   "description":"Learn Slovenian from zero. Slovenian A1: a clear learning path, 564 words, 30 grammar lessons with endings in colour, 14 short stories, pronunciation with stress, and a garden where every learned word grows into a real plant.",
    "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"url":"https://bloomko.eu/heritage/","inLanguage":["en","fr","es","ja"]}
   </script>
   <style>
@@ -296,6 +296,16 @@
       .bed { grid-template-columns: repeat(4, 1fr); }
       .bedwrap { padding: 18px 12px 14px; }
     }
+    .split .path-list li { padding-left: 0; }
+    .split .path-list li::before { content: none; }
+    .trail { background: var(--surface); border: 1px solid var(--border); border-radius: 24px; padding: 22px 20px 26px; box-shadow: 0 10px 30px rgba(74,54,40,.08); }
+    .trail-sign { font-weight: 800; color: var(--strong); margin-bottom: 16px; font-size: .95rem; }
+    .trail-row { display: flex; justify-content: space-between; gap: 8px; margin: 12px 0; }
+    .trail-row.r { flex-direction: row-reverse; }
+    .st { font-style: normal; flex: 1; max-width: 56px; aspect-ratio: 1; border-radius: 50% 46% 52% 48%; display: grid; place-items: center; font-size: 1.35rem; background: var(--surface-2); border: 2px solid var(--border); opacity: .55; }
+    .st.done { opacity: 1; background: #e3ecd2; border-color: #a9c18a; }
+    .st.now { opacity: 1; background: #fff; border-color: #c46a3a; box-shadow: 0 0 0 4px rgba(196,106,58,.18); }
+    .st.gate { opacity: .8; }
   </style>
 </head>
 <body>
@@ -310,8 +320,9 @@
       </div>
       <div class="navlinks">
         <a class="navlink" href="#demo">Vídeo</a>
-        <a class="navlink" href="#garden">El jardín</a>
+        <a class="navlink" href="#path">El camino</a>
         <a class="navlink" href="#grammar">Gramática</a>
+        <a class="navlink" href="#garden">El jardín</a>
         <a class="navlink" href="#faq">Preguntas</a>
         <a class="navlink ext" href="/slovenian/">Esloveno</a>
       </div>
@@ -321,10 +332,10 @@
 
     <header class="hero">
       <div>
-        <a class="badge-new" href="#garden"><b>2.1</b> Cada palabra eslovena que aprendes ya es una planta de verdad 🌷</a>
-        <h1>Aprende esloveno <em>Una lengua pequeña, aprendida con cariño.</em></h1>
-        <p class="lead">Los idiomas que casi todas las apps olvidan también merecen una buena app. Bloomko Heritage empieza con el <b>esloveno</b>, y el <b>islandés</b> llega pronto: gramática paso a paso, <b>terminaciones en color</b>, pronunciación con el acento marcado, historias cortas y un jardín donde cada palabra que aprendes crece como una planta.</p>
-        <div class="tags"><span>🇸🇮 Esloveno A1</span><span>🇮🇸 Islandés · pronto</span><span>🎨 Terminaciones en color</span><span>🌷 Una planta por palabra</span><span>📖 Historias cortas</span></div>
+        <a class="badge-new" href="#path"><b>2.1</b> Nuevo: un camino claro por el esloveno A1, piedra a piedra 🪨</a>
+        <h1>Aprende esloveno <em>De tu primera palabra a frases de verdad.</em></h1>
+        <p class="lead">Bloomko Heritage está hecha para una sola cosa: <b>aprender esloveno</b>. Un camino claro de lecciones cortas, gramática paso a paso con las <b>terminaciones en color</b>, pronunciación con el acento marcado, 14 historias cortas y un jardín donde cada palabra que aprendes crece como una planta.</p>
+        <div class="tags"><span>🇸🇮 Esloveno A1</span><span>🪨 Un camino claro</span><span>🎨 Terminaciones en color</span><span>📖 14 historias cortas</span><span>🌷 Una planta por palabra</span></div>
         <form class="notify" data-notify>
           <input type="email" name="email" placeholder="tu@email.com" autocomplete="email" required aria-label="Tu correo electrónico">
           <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -343,7 +354,7 @@
       <div class="stat"><b>564</b><span>palabras en esloveno</span></div>
       <div class="stat"><b>30</b><span>lecciones de gramática</span></div>
       <div class="stat"><b>91</b><span>ejercicios de terminaciones</span></div>
-      <div class="stat"><b>28</b><span>tipos de plantas</span></div>
+      <div class="stat"><b>14</b><span>historias cortas</span></div>
       <div class="stat"><b>100%</b><span>funciona sin conexión</span></div>
     </div>
   </div>
@@ -360,13 +371,30 @@
     </div>
   </section>
 
+  <section id="path">
+    <div class="wrap split rev">
+      <div class="text reveal">
+        <div class="eyebrow">🪨 El camino</div>
+        <h2>Siempre sabes qué aprender ahora</h2>
+        <p>El esloveno A1 es un único camino, dividido en capítulos de palabras por temas: saludos, familia, comida, la ciudad. En él hay piedras, y las abres una a una:</p>
+        <ul class="path-list"><li>🌱 <b>Piedras de palabras:</b> 5 palabras nuevas cada vez, con audio y la sílaba acentuada</li><li>🎨 <b>Piedras de gramática:</b> una lección corta justo cuando aparece una regla nueva en tus palabras</li><li>📖 <b>Historias:</b> una historia se abre cuando ya conoces casi todas sus palabras</li><li>🏁 <b>La puerta del capítulo:</b> ordena frases del capítulo</li><li>🧭 <b>¿Ya sabes algo de esloveno?</b> Una prueba de nivel corta se salta lo que ya sabes</li></ul>
+      </div>
+      <div class="trail reveal" aria-hidden="true">
+        <div class="trail-sign">🇸🇮 Esloveno A1 · 23 unidades · 564 palabras</div>
+        <div class="trail-row"><i class="st done">🌱</i><i class="st done">🌱</i><i class="st done">🎨</i><i class="st now">🌱</i><i class="st">🌱</i></div>
+        <div class="trail-row r"><i class="st">📖</i><i class="st">🌱</i><i class="st">🎨</i><i class="st">🌱</i><i class="st gate">🏁</i></div>
+        <div class="trail-row"><i class="st">🌱</i><i class="st">🌱</i><i class="st">🎨</i><i class="st">🌱</i><i class="st">📖</i></div>
+      </div>
+    </div>
+  </section>
+
   <section id="grammar">
     <div class="wrap split">
       <div class="text reveal">
         <h2>Por fin, una gramática con sentido</h2>
         <p>El esloveno tiene casos, tres géneros e incluso el dual. Bloomko Heritage los aborda uno a uno, con ejemplos reales, y la parte que cambia siempre está en color: ves el patrón en lugar de memorizar tablas.</p>
         <div class="example">hiš<span class="end">a</span> → v hiš<span class="end">i</span> → brez hiš<span class="end">e</span><br>Grem v trgovin<span class="end">o</span>.</div>
-        <ul><li>30 lecciones: género, «biti», los grupos verbales, todos los casos, el dual, el pasado y el futuro</li><li>Ejercicios de terminaciones: elige la forma correcta y entiende por qué</li><li>Una gramática de consulta siempre a mano</li></ul>
+        <ul><li>30 lecciones: género, «biti», los grupos verbales, todos los casos, el dual, el pasado y el futuro</li><li>Ejercicios de terminaciones: elige la forma correcta y entiende por qué</li><li>¿Te atascas en una pregunta? «Mostrar la regla» abre la explicación y te devuelve a ella</li><li>Una gramática de consulta siempre a mano</li></ul>
       </div>
       <div class="shot reveal"><div class="phone"><img src="/img/es/heritage-drill.webp" alt="Un ejercicio de terminaciones en Bloomko Heritage" loading="lazy" width="280" height="606"></div></div>
     </div>
@@ -419,6 +447,10 @@
         <p>Lecciones diarias cortas, historias cortas y un jardín que crece cada día que practicas.</p>
       </div>
       <div class="grid reveal">
+        <div class="card"><div class="ico">🪨</div><h3>Un camino, no un montón de palabras <span class="new">nuevo</span></h3><p>Capítulos, piedras y una puerta al final de cada uno: siempre ves lo que viene.</p></div>
+        <div class="card"><div class="ico">🧭</div><h3>Empieza donde estás <span class="new">nuevo</span></h3><p>Una prueba de nivel corta se salta las palabras que ya sabes, para no empezar de cero otra vez.</p></div>
+        <div class="card"><div class="ico">💡</div><h3>Mostrar la regla <span class="new">nuevo</span></h3><p>En un ejercicio de gramática, lee primero la explicación y vuelve a la misma pregunta.</p></div>
+        <div class="card"><div class="ico">📖</div><h3>Historias que puedes tocar</h3><p>14 historias cortas en esloveno. Toca cualquier palabra para ver su significado y su lugar en tu jardín.</p></div>
         <div class="card"><div class="ico">🗣️</div><h3>Pronuncia bien</h3><p>Cada palabra con su sílaba tónica y audio, además de una comprobación de tu propia pronunciación.</p></div>
         <div class="card"><div class="ico">✍️</div><h3>Escribe, teclea y di</h3><p>Frases, dictados y práctica de escucha hechos con las palabras que has aprendido.</p></div>
         <div class="card"><div class="ico">📷</div><h3>Palabras desde fotos</h3><p>Apunta la cámara a un menú o un cartel y convierte las palabras nuevas en tu propia lista.</p></div>
@@ -453,13 +485,11 @@
   <section>
     <div class="wrap">
       <div class="section-head reveal">
-        <h2>Esloveno ya, islandés pronto</h2>
-        <p>Heritage es para idiomas con una gran cultura y pocos estudiantes. El esloveno ya está aquí y el islandés está en camino; dinos cuál te gustaría aprender después.</p>
+        <h2>Hecha para aprender esloveno</h2>
+        <p>Todo en Bloomko Heritage gira en torno al esloveno: sus casos, su dual, su acento. Empieza con tu primer saludo y recorre el A1.</p>
       </div>
       <div class="langs reveal">
-        <div class="lang now"><span class="flag">🇸🇮</span><div><b>Slovenščina</b><span>Disponible · A1</span></div></div>
-        <div class="lang soon"><span class="flag">🇮🇸</span><div><b>Íslenska</b><span>Islandés · pronto</span></div></div>
-        <a class="lang next" href="mailto:thebloomko@gmail.com?subject=Bloomko%20Heritage%3A%20next%20language"><span class="flag">🌍</span><div><b>¿Tu idioma?</b><span>Galés, maltés, euskera, estonio… cuéntanoslo</span></div></a>
+        <div class="lang now"><span class="flag">🇸🇮</span><div><b>Slovenščina</b><span>Disponible · A1 · 564 palabras</span></div></div>
       </div>
       <div class="uilangs reveal" aria-label="App en:"><span>App en:</span><a href="/heritage/" hreflang="en" lang="en">English</a><a href="/fr/heritage/" hreflang="fr" lang="fr">Français</a><a href="/es/heritage/" hreflang="es" lang="es">Español</a><a href="/ja/heritage/" hreflang="ja" lang="ja">日本語</a></div>
       <p class="vote">¿Buscas chino o japonés? Viven en <a href="/es/">Bloomko East</a>.</p>
@@ -482,14 +512,14 @@
   <section id="faq">
     <div class="wrap">
       <div class="section-head reveal"><h2>Preguntas y respuestas</h2></div>
-      <div class="faq reveal"><details><summary>¿Funciona sin conexión?</summary><p>Sí. Lecciones, repasos e historias funcionan en tu móvil. Solo necesitas internet para sincronizar y hacer copias, si quieres.</p></details></div>
+      <div class="faq reveal"><details><summary>¿Funciona sin conexión?</summary><p>Sí. Lecciones, repasos e historias funcionan en tu móvil. Solo necesitas internet para sincronizar y hacer copias, si quieres.</p></details><details><summary>¿Necesito saber algo de esloveno?</summary><p>No. Bloomko Heritage empieza con tu primer saludo y llega hasta el A1.</p></details><details><summary>Ya sé algo de esloveno: ¿empiezo desde el principio?</summary><p>No. Al abrir un nivel que no has empezado, una prueba de nivel corta encuentra dónde dejas de conocer las palabras y se salta las que ya sabes. Las lecciones de gramática siguen abiertas para que las hagas.</p></details><details><summary>¿Y si fallo una pregunta de gramática?</summary><p>Ves por qué. Y antes de responder, «Mostrar la regla» abre la explicación y te devuelve a la pregunta.</p></details></div>
     </div>
   </section>
 
   <div class="final" id="join">
     <img src="/img/heritage-logo.png" alt="Bloomko Heritage" loading="lazy">
     <h2>Acceso anticipado</h2>
-    <p>Bloomko Heritage está casi listo. Deja tu correo y serás de los primeros en probarlo en Android.</p>
+    <p>Bloomko Heritage está casi lista. Deja tu correo y estarás entre los primeros en aprender esloveno con ella en Android.</p>
     <ul class="perks"><li>🌱 Sé de los primeros en probarla</li><li>💬 Dinos qué construir después</li><li>🎁 Descarga gratuita</li></ul>
     <form class="notify center" data-notify>
       <input type="email" name="email" placeholder="tu@email.com" autocomplete="email" required aria-label="Tu correo electrónico">

@@ -1,6 +1,6 @@
 # Bloomko
 
-> Bloomko comes as two apps: Bloomko East (Chinese and Japanese) and Bloomko Heritage (lesser-known languages: Slovenian, Icelandic coming soon). Bloomko is a free language-learning app for Android (coming soon). Learners write Chinese characters, Japanese kanji and kana by hand, stroke by stroke, and the app checks every stroke. Progress is tracked with spaced repetition (FSRS) and a calm "garden": a streak plant that grows when you practise.
+> Bloomko comes as two apps: Bloomko East (Chinese and Japanese) and Bloomko Heritage (learn Slovenian from zero). Bloomko is a free language-learning app for Android (coming soon). Learners write Chinese characters, Japanese kanji and kana by hand, stroke by stroke, and the app checks every stroke. Progress is tracked with spaced repetition (FSRS) and a calm "garden": a streak plant that grows when you practise.
 
 Website: https://bloomko.eu · Contact: thebloomko@gmail.com
 
@@ -23,10 +23,8 @@ Bloomko East:
 - Japanese: hiragana & katakana, JLPT N5–N3, about 3,500 words.
 - Character map: every course character linked to the parts it is built from.
 
-Bloomko Heritage (https://bloomko.eu/heritage/), for lesser-known languages:
-- Slovenian A1: 564 words, 30 grammar lessons explained in English with word endings shown in colour, 91 ending drills, pronunciation with stress marks.
-- Icelandic: coming soon.
-- More small languages planned (learners can suggest which).
+Bloomko Heritage (https://bloomko.eu/heritage/), for learning Slovenian:
+- Slovenian A1: a clear learning path (chapters with word stones, grammar stones, stories and a gate of sentences to put in order), 564 words, 30 grammar lessons explained in English with word endings shown in colour (and a "Show the rule" button inside grammar exercises), 91 ending drills, 14 short stories, a placement test that skips what you already know, pronunciation with stress marks.
 
 ## Free word pages
 - [Chinese words by HSK level](https://bloomko.eu/chinese/): meaning, pinyin, animated stroke order, memory trick and example for each word.

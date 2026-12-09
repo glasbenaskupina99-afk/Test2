@@ -15,20 +15,20 @@
   <link rel="icon" href="/img/heritage-icon-512.png" type="image/png">
   <link rel="apple-touch-icon" href="/img/heritage-icon-512.png">
   <meta name="theme-color" content="#f6efe3">
-  <meta property="og:title" content="Bloomko Heritage — 小さな言語を、愛をこめて">
-  <meta property="og:description" content="今はスロベニア語、もうすぐアイスランド語。わかりやすい文法、色つきの語尾、言葉が植物になる庭。近日Androidで公開。">
+  <meta property="og:title" content="Bloomko Heritage — ゼロから学ぶスロベニア語">
+  <meta property="og:description" content="スロベニア語A1をたどる、わかりやすい道。意味が通る文法、色つきの語尾、短いストーリー、言葉が植物になる庭。近日Androidで公開。">
   <meta property="og:image" content="https://bloomko.eu/img/heritage-icon-512.png">
   <meta property="og:url" content="https://bloomko.eu/ja/heritage/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"オフラインで使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。レッスン、復習、ストーリーはスマホの中で動きます。インターネットが必要なのは、使う場合の同期・バックアップだけです。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"オフラインで使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。レッスン、復習、ストーリーはスマホの中で動きます。インターネットが必要なのは、使う場合の同期・バックアップだけです。"}},{"@type":"Question","name":"スロベニア語を少し知っている必要はありますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。Bloomko Heritageは最初のあいさつから始まり、A1まで進みます。"}},{"@type":"Question","name":"すでに少し知っています。最初から始めるのですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。まだ始めていないレベルを開くと、短いレベル確認テストが知らない単語が出てくる場所を見つけ、知っている単語をスキップします。文法レッスンは、そのまま取り組めます。"}},{"@type":"Question","name":"文法問題を間違えたら？","acceptedAnswer":{"@type":"Answer","text":"理由が表示されます。また答える前に「規則を見る」を押すと、説明を開き、そのまま問題に戻れます。"}}]}</script>
   <script>document.documentElement.classList.add("js")</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Lora:ital,wght@0,600;0,700;1,700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Lora:ital,wght@0,600;0,700;1,700&display=swap" rel="stylesheet"></noscript>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Bloomko Heritage","operatingSystem":"Android","applicationCategory":"EducationalApplication",
-   "description":"Learn lesser-known languages: Slovenian now, Icelandic soon. Slovenian A1: 564 words, 30 grammar lessons with endings in colour, pronunciation with stress, a garden where every learned word grows into a real plant, and short stories.",
+   "description":"Learn Slovenian from zero. Slovenian A1: a clear learning path, 564 words, 30 grammar lessons with endings in colour, 14 short stories, pronunciation with stress, and a garden where every learned word grows into a real plant.",
    "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"url":"https://bloomko.eu/heritage/","inLanguage":["en","fr","es","ja"]}
   </script>
   <style>
@@ -296,6 +296,16 @@
       .bed { grid-template-columns: repeat(4, 1fr); }
       .bedwrap { padding: 18px 12px 14px; }
     }
+    .split .path-list li { padding-left: 0; }
+    .split .path-list li::before { content: none; }
+    .trail { background: var(--surface); border: 1px solid var(--border); border-radius: 24px; padding: 22px 20px 26px; box-shadow: 0 10px 30px rgba(74,54,40,.08); }
+    .trail-sign { font-weight: 800; color: var(--strong); margin-bottom: 16px; font-size: .95rem; }
+    .trail-row { display: flex; justify-content: space-between; gap: 8px; margin: 12px 0; }
+    .trail-row.r { flex-direction: row-reverse; }
+    .st { font-style: normal; flex: 1; max-width: 56px; aspect-ratio: 1; border-radius: 50% 46% 52% 48%; display: grid; place-items: center; font-size: 1.35rem; background: var(--surface-2); border: 2px solid var(--border); opacity: .55; }
+    .st.done { opacity: 1; background: #e3ecd2; border-color: #a9c18a; }
+    .st.now { opacity: 1; background: #fff; border-color: #c46a3a; box-shadow: 0 0 0 4px rgba(196,106,58,.18); }
+    .st.gate { opacity: .8; }
   </style>
 </head>
 <body>
@@ -310,8 +320,9 @@
       </div>
       <div class="navlinks">
         <a class="navlink" href="#demo">動画</a>
-        <a class="navlink" href="#garden">庭</a>
+        <a class="navlink" href="#path">学習の道</a>
         <a class="navlink" href="#grammar">文法</a>
+        <a class="navlink" href="#garden">庭</a>
         <a class="navlink" href="#faq">よくある質問</a>
         <a class="navlink ext" href="/slovenian/">スロベニア語</a>
       </div>
@@ -321,10 +332,10 @@
 
     <header class="hero">
       <div>
-        <a class="badge-new" href="#garden"><b>2.1</b> 覚えたスロベニア語が本物の植物になりました 🌷</a>
-        <h1>スロベニア語を学ぼう <em>小さな言語を、心をこめて。</em></h1>
-        <p class="lead">多くのアプリが扱わない言語にも、いいアプリがあっていいはず。Bloomko Heritageは<b>スロベニア語</b>から始まり、<b>アイスランド語</b>も近日登場。一歩ずつ進む文法、<b>色分けされた語尾</b>、アクセント記号つきの発音、短いストーリー、そして覚えた言葉が植物として育つ庭。</p>
-        <div class="tags"><span>🇸🇮 スロベニア語 A1</span><span>🇮🇸 アイスランド語 · 近日</span><span>🎨 語尾を色で表示</span><span>🌷 1語に1本の植物</span><span>📖 短いストーリー</span></div>
+        <a class="badge-new" href="#path"><b>2.1</b> 新登場：スロベニア語A1を一歩ずつ進む「道」 🪨</a>
+        <h1>スロベニア語を学ぼう <em>最初の一語から、本物の文章まで。</em></h1>
+        <p class="lead">Bloomko Heritageは、<b>スロベニア語を学ぶ</b>ためだけに作られたアプリです。短いレッスンがつながるわかりやすい道、一歩ずつ進む文法と<b>色分けされた語尾</b>、アクセント記号つきの発音、14の短いストーリー、そして覚えた言葉が植物として育つ庭。</p>
+        <div class="tags"><span>🇸🇮 スロベニア語 A1</span><span>🪨 わかりやすい道</span><span>🎨 語尾を色で表示</span><span>📖 14の短いストーリー</span><span>🌷 1語に1本の植物</span></div>
         <form class="notify" data-notify>
           <input type="email" name="email" placeholder="you@email.com" autocomplete="email" required aria-label="メールアドレス">
           <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -343,7 +354,7 @@
       <div class="stat"><b>564</b><span>スロベニア語の単語</span></div>
       <div class="stat"><b>30</b><span>文法レッスン</span></div>
       <div class="stat"><b>91</b><span>語尾ドリル</span></div>
-      <div class="stat"><b>28</b><span>植物の種類</span></div>
+      <div class="stat"><b>14</b><span>短いストーリー</span></div>
       <div class="stat"><b>100%</b><span>オフラインで使える</span></div>
     </div>
   </div>
@@ -360,13 +371,30 @@
     </div>
   </section>
 
+  <section id="path">
+    <div class="wrap split rev">
+      <div class="text reveal">
+        <div class="eyebrow">🪨 学習の道</div>
+        <h2>次に何を学ぶか、いつもわかる</h2>
+        <p>スロベニア語A1は一本の道で、あいさつ・家族・食べ物・町などテーマごとの章に分かれています。道には石があり、一つずつ開いていきます。</p>
+        <ul class="path-list"><li>🌱 <b>単語の石：</b>一度に新しい単語5つ。音声とアクセントのある音節つき</li><li>🎨 <b>文法の石：</b>新しい規則が単語に出てくる、ちょうどそのタイミングで短いレッスン</li><li>📖 <b>ストーリー：</b>その単語をほとんど覚えると、物語が開きます</li><li>🏁 <b>章の関門：</b>その章の文を正しい順番に並べます</li><li>🧭 <b>すでに少し話せる？</b>短いレベル確認テストで、知っている部分をスキップ</li></ul>
+      </div>
+      <div class="trail reveal" aria-hidden="true">
+        <div class="trail-sign">🇸🇮 スロベニア語A1 · 23ユニット · 564語</div>
+        <div class="trail-row"><i class="st done">🌱</i><i class="st done">🌱</i><i class="st done">🎨</i><i class="st now">🌱</i><i class="st">🌱</i></div>
+        <div class="trail-row r"><i class="st">📖</i><i class="st">🌱</i><i class="st">🎨</i><i class="st">🌱</i><i class="st gate">🏁</i></div>
+        <div class="trail-row"><i class="st">🌱</i><i class="st">🌱</i><i class="st">🎨</i><i class="st">🌱</i><i class="st">📖</i></div>
+      </div>
+    </div>
+  </section>
+
   <section id="grammar">
     <div class="wrap split">
       <div class="text reveal">
         <h2>やっと腑に落ちる文法</h2>
         <p>スロベニア語には格、3つの性、そして双数まであります。Bloomko Heritageはそれらを一つずつ、実際の例文で扱います。変化する部分はいつも色つきなので、表を丸暗記するかわりにパターンが見えてきます。</p>
         <div class="example">hiš<span class="end">a</span> → v hiš<span class="end">i</span> → brez hiš<span class="end">e</span><br>Grem v trgovin<span class="end">o</span>.</div>
-        <ul><li>30のレッスン：性、「biti」、動詞のグループ、すべての格、双数、過去形、未来形</li><li>語尾ドリル：正しい形を選び、その理由がわかる</li><li>いつでも調べられる文法ブック</li></ul>
+        <ul><li>30のレッスン：性、「biti」、動詞のグループ、すべての格、双数、過去形、未来形</li><li>語尾ドリル：正しい形を選び、その理由がわかる</li><li>問題で迷ったら「規則を見る」。説明を開いて、そのまま問題に戻れます</li><li>いつでも調べられる文法ブック</li></ul>
       </div>
       <div class="shot reveal"><div class="phone"><img src="/img/ja/heritage-drill.webp" alt="Bloomko Heritageの語尾ドリル" loading="lazy" width="280" height="606"></div></div>
     </div>
@@ -419,6 +447,10 @@
         <p>毎日の短いレッスン、短いストーリー、そして練習するたびに育つ庭。</p>
       </div>
       <div class="grid reveal">
+        <div class="card"><div class="ico">🪨</div><h3>単語の山ではなく、道 <span class="new">新着</span></h3><p>章、石、そして各章の最後の関門。次に何をするか、いつも見えています。</p></div>
+        <div class="card"><div class="ico">🧭</div><h3>今の自分から始める <span class="new">新着</span></h3><p>短いレベル確認テストで、もう知っている単語をスキップ。毎回ゼロから始めなくて大丈夫です。</p></div>
+        <div class="card"><div class="ico">💡</div><h3>規則を見る <span class="new">新着</span></h3><p>文法問題で、先に説明を読んでから、同じ問題に戻れます。</p></div>
+        <div class="card"><div class="ico">📖</div><h3>タップして読めるストーリー</h3><p>14の短いスロベニア語ストーリー。単語をタップすると意味と、庭での居場所がわかります。</p></div>
         <div class="card"><div class="ico">🗣️</div><h3>正しく発音</h3><p>すべての単語にアクセントの位置と音声、さらに自分の発音チェックも。</p></div>
         <div class="card"><div class="ico">✍️</div><h3>書く・打つ・言う</h3><p>覚えた言葉で作る例文、書き取り、リスニング練習。</p></div>
         <div class="card"><div class="ico">📷</div><h3>写真から単語</h3><p>メニューや看板にカメラを向けて、新しい言葉を自分のリストに。</p></div>
@@ -453,13 +485,11 @@
   <section>
     <div class="wrap">
       <div class="section-head reveal">
-        <h2>今はスロベニア語、もうすぐアイスランド語</h2>
-        <p>Heritageは、豊かな文化をもちながら学習者の少ない言語のためのアプリです。スロベニア語は公開中、アイスランド語は準備中。その次に学びたい言語を教えてください。</p>
+        <h2>スロベニア語を学ぶために</h2>
+        <p>Bloomko Heritageのすべては、スロベニア語――その格、双数、アクセント――を中心に作られています。最初のあいさつから、A1まで進みましょう。</p>
       </div>
       <div class="langs reveal">
-        <div class="lang now"><span class="flag">🇸🇮</span><div><b>Slovenščina</b><span>公開中 · A1</span></div></div>
-        <div class="lang soon"><span class="flag">🇮🇸</span><div><b>Íslenska</b><span>アイスランド語 · 近日</span></div></div>
-        <a class="lang next" href="mailto:thebloomko@gmail.com?subject=Bloomko%20Heritage%3A%20next%20language"><span class="flag">🌍</span><div><b>あなたの言語は？</b><span>ウェールズ語、マルタ語、バスク語、エストニア語… 教えてください</span></div></a>
+        <div class="lang now"><span class="flag">🇸🇮</span><div><b>Slovenščina</b><span>公開中 · A1 · 564語</span></div></div>
       </div>
       <div class="uilangs reveal" aria-label="アプリの言語："><span>アプリの言語：</span><a href="/heritage/" hreflang="en" lang="en">English</a><a href="/fr/heritage/" hreflang="fr" lang="fr">Français</a><a href="/es/heritage/" hreflang="es" lang="es">Español</a><a href="/ja/heritage/" hreflang="ja" lang="ja">日本語</a></div>
       <p class="vote">中国語や日本語をお探しなら、<a href="/ja/">Bloomko East</a>へどうぞ。</p>
@@ -482,14 +512,14 @@
   <section id="faq">
     <div class="wrap">
       <div class="section-head reveal"><h2>よくある質問</h2></div>
-      <div class="faq reveal"><details><summary>オフラインで使えますか？</summary><p>はい。レッスン、復習、ストーリーはスマホの中で動きます。インターネットが必要なのは、使う場合の同期・バックアップだけです。</p></details></div>
+      <div class="faq reveal"><details><summary>オフラインで使えますか？</summary><p>はい。レッスン、復習、ストーリーはスマホの中で動きます。インターネットが必要なのは、使う場合の同期・バックアップだけです。</p></details><details><summary>スロベニア語を少し知っている必要はありますか？</summary><p>いいえ。Bloomko Heritageは最初のあいさつから始まり、A1まで進みます。</p></details><details><summary>すでに少し知っています。最初から始めるのですか？</summary><p>いいえ。まだ始めていないレベルを開くと、短いレベル確認テストが知らない単語が出てくる場所を見つけ、知っている単語をスキップします。文法レッスンは、そのまま取り組めます。</p></details><details><summary>文法問題を間違えたら？</summary><p>理由が表示されます。また答える前に「規則を見る」を押すと、説明を開き、そのまま問題に戻れます。</p></details></div>
     </div>
   </section>
 
   <div class="final" id="join">
     <img src="/img/heritage-logo.png" alt="Bloomko Heritage" loading="lazy">
     <h2>先行アクセスに登録</h2>
-    <p>Bloomko Heritageはもうすぐ完成です。メールアドレスを登録すると、Androidでいち早く試せます。</p>
+    <p>Bloomko Heritageはもうすぐ完成です。メールアドレスを残すと、Androidでスロベニア語を学べる最初の一人になれます。</p>
     <ul class="perks"><li>🌱 最初のテスターになれます</li><li>💬 次に作る機能をリクエスト</li><li>🎁 ダウンロード無料</li></ul>
     <form class="notify center" data-notify>
       <input type="email" name="email" placeholder="you@email.com" autocomplete="email" required aria-label="メールアドレス">

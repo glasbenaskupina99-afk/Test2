@@ -23,7 +23,7 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Lora:ital,wght@0,600;0,700;1,700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Lora:ital,wght@0,600;0,700;1,700&display=swap" rel="stylesheet"></noscript>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Bloomko Heritage","operatingSystem":"Android","applicationCategory":"EducationalApplication",
-   "description":"Learn lesser-known languages: Slovenian now, Icelandic soon. Slovenian A1: 564 words, 30 grammar lessons with endings in colour, pronunciation with stress, a garden where every learned word grows into a real plant, and short stories.",
+   "description":"Learn Slovenian from zero. Slovenian A1: a clear learning path, 564 words, 30 grammar lessons with endings in colour, 14 short stories, pronunciation with stress, and a garden where every learned word grows into a real plant.",
    "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"url":"https://bloomko.eu/heritage/","inLanguage":["en","fr","es","ja"]}
   </script>
   <style>
@@ -291,6 +291,16 @@
       .bed { grid-template-columns: repeat(4, 1fr); }
       .bedwrap { padding: 18px 12px 14px; }
     }
+    .split .path-list li { padding-left: 0; }
+    .split .path-list li::before { content: none; }
+    .trail { background: var(--surface); border: 1px solid var(--border); border-radius: 24px; padding: 22px 20px 26px; box-shadow: 0 10px 30px rgba(74,54,40,.08); }
+    .trail-sign { font-weight: 800; color: var(--strong); margin-bottom: 16px; font-size: .95rem; }
+    .trail-row { display: flex; justify-content: space-between; gap: 8px; margin: 12px 0; }
+    .trail-row.r { flex-direction: row-reverse; }
+    .st { font-style: normal; flex: 1; max-width: 56px; aspect-ratio: 1; border-radius: 50% 46% 52% 48%; display: grid; place-items: center; font-size: 1.35rem; background: var(--surface-2); border: 2px solid var(--border); opacity: .55; }
+    .st.done { opacity: 1; background: #e3ecd2; border-color: #a9c18a; }
+    .st.now { opacity: 1; background: #fff; border-color: #c46a3a; box-shadow: 0 0 0 4px rgba(196,106,58,.18); }
+    .st.gate { opacity: .8; }
   </style>
 </head>
 <body>
@@ -305,8 +315,9 @@
       </div>
       <div class="navlinks">
         <a class="navlink" href="#demo">{{c.nav_video}}</a>
-        <a class="navlink" href="#garden">{{h.nav_garden}}</a>
+        <a class="navlink" href="#path">{{h.nav_path}}</a>
         <a class="navlink" href="#grammar">{{h.nav_grammar}}</a>
+        <a class="navlink" href="#garden">{{h.nav_garden}}</a>
         <a class="navlink" href="#faq">{{c.nav_faq}}</a>
         <a class="navlink ext" href="/slovenian/">{{c.nav_sl_words}}</a>
       </div>
@@ -316,7 +327,7 @@
 
     <header class="hero">
       <div>
-        <a class="badge-new" href="#garden"><b>2.1</b> {{h.badge}}</a>
+        <a class="badge-new" href="#path"><b>2.1</b> {{h.badge}}</a>
         <h1>{{h.h1}}</h1>
         <p class="lead">{{h.lead}}</p>
         <div class="tags">{{h.tags}}</div>
@@ -338,7 +349,7 @@
       <div class="stat"><b>564</b><span>{{h.stat_words}}</span></div>
       <div class="stat"><b>30</b><span>{{h.stat_lessons}}</span></div>
       <div class="stat"><b>91</b><span>{{h.stat_drills}}</span></div>
-      <div class="stat"><b>28</b><span>{{c.stat_plants}}</span></div>
+      <div class="stat"><b>14</b><span>{{h.stat_stories}}</span></div>
       <div class="stat"><b>100%</b><span>{{c.stat_ai}}</span></div>
     </div>
   </div>
@@ -352,6 +363,23 @@
         <p class="note muted">{{c.video_note}}</p>
       </div>
       <div class="phone reveal"><video src="/video/heritage-demo.mp4" poster="/video/heritage-demo.jpg" controls playsinline muted preload="none" aria-label="{{c.video_h2}}"></video></div>
+    </div>
+  </section>
+
+  <section id="path">
+    <div class="wrap split rev">
+      <div class="text reveal">
+        <div class="eyebrow">🪨 {{h.path_eyebrow}}</div>
+        <h2>{{h.path_h2}}</h2>
+        <p>{{h.path_p}}</p>
+        <ul class="path-list">{{h.path_list}}</ul>
+      </div>
+      <div class="trail reveal" aria-hidden="true">
+        <div class="trail-sign">🇸🇮 {{h.path_note}}</div>
+        <div class="trail-row"><i class="st done">🌱</i><i class="st done">🌱</i><i class="st done">🎨</i><i class="st now">🌱</i><i class="st">🌱</i></div>
+        <div class="trail-row r"><i class="st">📖</i><i class="st">🌱</i><i class="st">🎨</i><i class="st">🌱</i><i class="st gate">🏁</i></div>
+        <div class="trail-row"><i class="st">🌱</i><i class="st">🌱</i><i class="st">🎨</i><i class="st">🌱</i><i class="st">📖</i></div>
+      </div>
     </div>
   </section>
 
@@ -414,6 +442,10 @@
         <p>{{h.feat_p}}</p>
       </div>
       <div class="grid reveal">
+        <div class="card"><div class="ico">🪨</div><h3>{{h.f_path}} <span class="new">{{c.new}}</span></h3><p>{{h.f_path_p}}</p></div>
+        <div class="card"><div class="ico">🧭</div><h3>{{h.f_test}} <span class="new">{{c.new}}</span></h3><p>{{h.f_test_p}}</p></div>
+        <div class="card"><div class="ico">💡</div><h3>{{h.f_rule}} <span class="new">{{c.new}}</span></h3><p>{{h.f_rule_p}}</p></div>
+        <div class="card"><div class="ico">📖</div><h3>{{h.f_stories}}</h3><p>{{h.f_stories_p}}</p></div>
         <div class="card"><div class="ico">🗣️</div><h3>{{h.f_say}}</h3><p>{{h.f_say_p}}</p></div>
         <div class="card"><div class="ico">✍️</div><h3>{{h.f_write}}</h3><p>{{h.f_write_p}}</p></div>
         <div class="card"><div class="ico">📷</div><h3>{{h.f_photo}}</h3><p>{{h.f_photo_p}}</p></div>
@@ -453,8 +485,6 @@
       </div>
       <div class="langs reveal">
         <div class="lang now"><span class="flag">🇸🇮</span><div><b>Slovenščina</b><span>{{h.sl_card}}</span></div></div>
-        <div class="lang soon"><span class="flag">🇮🇸</span><div><b>Íslenska</b><span>{{h.is_card}}</span></div></div>
-        <a class="lang next" href="mailto:thebloomko@gmail.com?subject=Bloomko%20Heritage%3A%20next%20language"><span class="flag">🌍</span><div><b>{{h.your_lang}}</b><span>{{h.your_lang_p}}</span></div></a>
       </div>
       <div class="uilangs reveal" aria-label="{{c.app_in}}"><span>{{c.app_in}}</span>{{@uilangs}}</div>
       <p class="vote">{{h.east_note}}</p>

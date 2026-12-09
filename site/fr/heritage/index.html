@@ -15,20 +15,20 @@
   <link rel="icon" href="/img/heritage-icon-512.png" type="image/png">
   <link rel="apple-touch-icon" href="/img/heritage-icon-512.png">
   <meta name="theme-color" content="#f6efe3">
-  <meta property="og:title" content="Bloomko Heritage — les petites langues, apprises avec amour">
-  <meta property="og:description" content="Le slovène maintenant, l'islandais bientôt. Une grammaire qui a du sens, des terminaisons en couleur et un jardin où chaque mot est une plante. Bientôt sur Android.">
+  <meta property="og:title" content="Bloomko Heritage — apprends le slovène à partir de zéro">
+  <meta property="og:description" content="Un parcours clair à travers le slovène A1 : une grammaire qui a du sens, des terminaisons en couleur, de courtes histoires et un jardin où chaque mot est une plante. Bientôt sur Android.">
   <meta property="og:image" content="https://bloomko.eu/img/heritage-icon-512.png">
   <meta property="og:url" content="https://bloomko.eu/fr/heritage/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Ça marche hors ligne ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Leçons, révisions et histoires fonctionnent sur ton téléphone. Internet ne sert qu'à la synchro et aux sauvegardes, si tu le veux."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Ça marche hors ligne ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Leçons, révisions et histoires fonctionnent sur ton téléphone. Internet ne sert qu'à la synchro et aux sauvegardes, si tu le veux."}},{"@type":"Question","name":"Faut-il connaître un peu de slovène ?","acceptedAnswer":{"@type":"Answer","text":"Non. Bloomko Heritage commence par ta première salutation et va jusqu'au A1."}},{"@type":"Question","name":"Je connais déjà un peu de slovène : je recommence au début ?","acceptedAnswer":{"@type":"Answer","text":"Non. Quand tu ouvres un niveau que tu n'as pas commencé, un court test de niveau trouve où tu ne connais plus les mots et saute ceux que tu sais. Les leçons de grammaire restent ouvertes pour que tu les fasses."}},{"@type":"Question","name":"Et si je me trompe à une question de grammaire ?","acceptedAnswer":{"@type":"Answer","text":"Tu vois pourquoi. Et avant de répondre, « Voir la règle » ouvre l'explication et te ramène à la question."}}]}</script>
   <script>document.documentElement.classList.add("js")</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Lora:ital,wght@0,600;0,700;1,700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Lora:ital,wght@0,600;0,700;1,700&display=swap" rel="stylesheet"></noscript>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Bloomko Heritage","operatingSystem":"Android","applicationCategory":"EducationalApplication",
-   "description":"Learn lesser-known languages: Slovenian now, Icelandic soon. Slovenian A1: 564 words, 30 grammar lessons with endings in colour, pronunciation with stress, a garden where every learned word grows into a real plant, and short stories.",
+   "description":"Learn Slovenian from zero. Slovenian A1: a clear learning path, 564 words, 30 grammar lessons with endings in colour, 14 short stories, pronunciation with stress, and a garden where every learned word grows into a real plant.",
    "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"url":"https://bloomko.eu/heritage/","inLanguage":["en","fr","es","ja"]}
   </script>
   <style>
@@ -296,6 +296,16 @@
       .bed { grid-template-columns: repeat(4, 1fr); }
       .bedwrap { padding: 18px 12px 14px; }
     }
+    .split .path-list li { padding-left: 0; }
+    .split .path-list li::before { content: none; }
+    .trail { background: var(--surface); border: 1px solid var(--border); border-radius: 24px; padding: 22px 20px 26px; box-shadow: 0 10px 30px rgba(74,54,40,.08); }
+    .trail-sign { font-weight: 800; color: var(--strong); margin-bottom: 16px; font-size: .95rem; }
+    .trail-row { display: flex; justify-content: space-between; gap: 8px; margin: 12px 0; }
+    .trail-row.r { flex-direction: row-reverse; }
+    .st { font-style: normal; flex: 1; max-width: 56px; aspect-ratio: 1; border-radius: 50% 46% 52% 48%; display: grid; place-items: center; font-size: 1.35rem; background: var(--surface-2); border: 2px solid var(--border); opacity: .55; }
+    .st.done { opacity: 1; background: #e3ecd2; border-color: #a9c18a; }
+    .st.now { opacity: 1; background: #fff; border-color: #c46a3a; box-shadow: 0 0 0 4px rgba(196,106,58,.18); }
+    .st.gate { opacity: .8; }
   </style>
 </head>
 <body>
@@ -310,8 +320,9 @@
       </div>
       <div class="navlinks">
         <a class="navlink" href="#demo">Vidéo</a>
-        <a class="navlink" href="#garden">Le jardin</a>
+        <a class="navlink" href="#path">Le parcours</a>
         <a class="navlink" href="#grammar">Grammaire</a>
+        <a class="navlink" href="#garden">Le jardin</a>
         <a class="navlink" href="#faq">FAQ</a>
         <a class="navlink ext" href="/slovenian/">Slovène</a>
       </div>
@@ -321,10 +332,10 @@
 
     <header class="hero">
       <div>
-        <a class="badge-new" href="#garden"><b>2.1</b> Chaque mot slovène appris est désormais une vraie plante 🌷</a>
-        <h1>Apprends le slovène <em>Une petite langue, apprise avec amour.</em></h1>
-        <p class="lead">Les langues que la plupart des applis oublient méritent aussi une bonne appli. Bloomko Heritage commence par le <b>slovène</b>, et l'<b>islandais</b> arrive bientôt : une grammaire prise pas à pas, <b>les terminaisons en couleur</b>, la prononciation avec l'accent tonique, de courtes histoires — et un jardin où chaque mot appris devient une plante.</p>
-        <div class="tags"><span>🇸🇮 Slovène A1</span><span>🇮🇸 Islandais · bientôt</span><span>🎨 Terminaisons en couleur</span><span>🌷 Une plante par mot</span><span>📖 Courtes histoires</span></div>
+        <a class="badge-new" href="#path"><b>2.1</b> Nouveau : un parcours clair à travers le slovène A1, pierre après pierre 🪨</a>
+        <h1>Apprends le slovène <em>Du premier mot aux vraies phrases.</em></h1>
+        <p class="lead">Bloomko Heritage est faite pour une seule chose : <b>apprendre le slovène</b>. Un parcours clair de courtes leçons, une grammaire pas à pas avec <b>les terminaisons en couleur</b>, la prononciation avec l'accent tonique, 14 courtes histoires — et un jardin où chaque mot appris devient une plante.</p>
+        <div class="tags"><span>🇸🇮 Slovène A1</span><span>🪨 Un parcours clair</span><span>🎨 Terminaisons en couleur</span><span>📖 14 courtes histoires</span><span>🌷 Une plante par mot</span></div>
         <form class="notify" data-notify>
           <input type="email" name="email" placeholder="ton@email.com" autocomplete="email" required aria-label="Ton adresse e-mail">
           <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -343,7 +354,7 @@
       <div class="stat"><b>564</b><span>mots slovènes</span></div>
       <div class="stat"><b>30</b><span>leçons de grammaire</span></div>
       <div class="stat"><b>91</b><span>exercices de terminaisons</span></div>
-      <div class="stat"><b>28</b><span>espèces de plantes</span></div>
+      <div class="stat"><b>14</b><span>courtes histoires</span></div>
       <div class="stat"><b>100%</b><span>fonctionne hors ligne</span></div>
     </div>
   </div>
@@ -360,13 +371,30 @@
     </div>
   </section>
 
+  <section id="path">
+    <div class="wrap split rev">
+      <div class="text reveal">
+        <div class="eyebrow">🪨 Le parcours</div>
+        <h2>Tu sais toujours quoi apprendre ensuite</h2>
+        <p>Le slovène A1 est un seul parcours, découpé en chapitres de mots par thèmes : salutations, famille, nourriture, la ville. Il est jalonné de pierres, que tu ouvres l'une après l'autre :</p>
+        <ul class="path-list"><li>🌱 <b>Pierres de mots :</b> 5 nouveaux mots à la fois, avec l'audio et la syllabe accentuée</li><li>🎨 <b>Pierres de grammaire :</b> une courte leçon juste au moment où une nouvelle règle apparaît dans tes mots</li><li>📖 <b>Histoires :</b> une histoire s'ouvre quand tu connais presque tous ses mots</li><li>🏁 <b>La porte du chapitre :</b> remets dans l'ordre des phrases du chapitre</li><li>🧭 <b>Tu connais déjà un peu de slovène ?</b> Un court test de niveau saute ce que tu sais</li></ul>
+      </div>
+      <div class="trail reveal" aria-hidden="true">
+        <div class="trail-sign">🇸🇮 Slovène A1 · 23 unités · 564 mots</div>
+        <div class="trail-row"><i class="st done">🌱</i><i class="st done">🌱</i><i class="st done">🎨</i><i class="st now">🌱</i><i class="st">🌱</i></div>
+        <div class="trail-row r"><i class="st">📖</i><i class="st">🌱</i><i class="st">🎨</i><i class="st">🌱</i><i class="st gate">🏁</i></div>
+        <div class="trail-row"><i class="st">🌱</i><i class="st">🌱</i><i class="st">🎨</i><i class="st">🌱</i><i class="st">📖</i></div>
+      </div>
+    </div>
+  </section>
+
   <section id="grammar">
     <div class="wrap split">
       <div class="text reveal">
         <h2>Enfin une grammaire qui a du sens</h2>
         <p>Le slovène a des cas, trois genres et même un duel. Bloomko Heritage les prend un par un, avec de vrais exemples — et la partie qui change est toujours en couleur : tu vois la logique au lieu d'apprendre des tableaux par cœur.</p>
         <div class="example">hiš<span class="end">a</span> → v hiš<span class="end">i</span> → brez hiš<span class="end">e</span><br>Grem v trgovin<span class="end">o</span>.</div>
-        <ul><li>30 leçons : genre, « biti », les groupes de verbes, tous les cas, le duel, le passé, le futur</li><li>Exercices de terminaisons : choisis la bonne forme et comprends pourquoi</li><li>Une grammaire de référence à consulter à tout moment</li></ul>
+        <ul><li>30 leçons : genre, « biti », les groupes de verbes, tous les cas, le duel, le passé, le futur</li><li>Exercices de terminaisons : choisis la bonne forme et comprends pourquoi</li><li>Bloqué sur une question ? « Voir la règle » ouvre l'explication et te ramène aussitôt à la question</li><li>Une grammaire de référence à consulter à tout moment</li></ul>
       </div>
       <div class="shot reveal"><div class="phone"><img src="/img/fr/heritage-drill.webp" alt="Un exercice de terminaisons dans Bloomko Heritage" loading="lazy" width="280" height="606"></div></div>
     </div>
@@ -419,6 +447,10 @@
         <p>De courtes leçons quotidiennes, de petites histoires et un jardin qui grandit chaque jour où tu t'entraînes.</p>
       </div>
       <div class="grid reveal">
+        <div class="card"><div class="ico">🪨</div><h3>Un parcours, pas un tas de mots <span class="new">nouveau</span></h3><p>Des chapitres, des pierres et une porte à la fin de chacun : tu vois toujours la suite.</p></div>
+        <div class="card"><div class="ico">🧭</div><h3>Commence là où tu en es <span class="new">nouveau</span></h3><p>Un court test de niveau saute les mots que tu connais déjà, pour ne jamais repartir de zéro.</p></div>
+        <div class="card"><div class="ico">💡</div><h3>Voir la règle <span class="new">nouveau</span></h3><p>Dans un exercice de grammaire, lis d'abord l'explication, puis reviens à la même question.</p></div>
+        <div class="card"><div class="ico">📖</div><h3>Des histoires à toucher</h3><p>14 courtes histoires en slovène. Touche un mot pour voir son sens et sa place dans ton jardin.</p></div>
         <div class="card"><div class="ico">🗣️</div><h3>Bien prononcer</h3><p>Chaque mot avec sa syllabe accentuée et son audio, plus une vérification de ta propre prononciation.</p></div>
         <div class="card"><div class="ico">✍️</div><h3>Écrire, taper & dire</h3><p>Phrases, dictées et écoute construites à partir des mots que tu as appris.</p></div>
         <div class="card"><div class="ico">📷</div><h3>Des mots en photo</h3><p>Pointe ton appareil photo vers un menu ou un panneau et transforme les nouveaux mots en ta propre liste.</p></div>
@@ -453,13 +485,11 @@
   <section>
     <div class="wrap">
       <div class="section-head reveal">
-        <h2>Le slovène maintenant, l'islandais bientôt</h2>
-        <p>Heritage, c'est pour les langues à grande culture et à petit nombre d'apprenants. Le slovène est là, l'islandais arrive — dis-nous laquelle tu aimerais apprendre ensuite.</p>
+        <h2>Faite pour apprendre le slovène</h2>
+        <p>Tout dans Bloomko Heritage est construit autour du slovène : ses cas, son duel, son accent. Commence par ta première salutation et avance jusqu'au A1.</p>
       </div>
       <div class="langs reveal">
-        <div class="lang now"><span class="flag">🇸🇮</span><div><b>Slovenščina</b><span>Disponible · A1</span></div></div>
-        <div class="lang soon"><span class="flag">🇮🇸</span><div><b>Íslenska</b><span>Islandais · bientôt</span></div></div>
-        <a class="lang next" href="mailto:thebloomko@gmail.com?subject=Bloomko%20Heritage%3A%20next%20language"><span class="flag">🌍</span><div><b>Ta langue ?</b><span>Gallois, maltais, basque, estonien… dis-le-nous</span></div></a>
+        <div class="lang now"><span class="flag">🇸🇮</span><div><b>Slovenščina</b><span>Disponible · A1 · 564 mots</span></div></div>
       </div>
       <div class="uilangs reveal" aria-label="Appli en :"><span>Appli en :</span><a href="/heritage/" hreflang="en" lang="en">English</a><a href="/fr/heritage/" hreflang="fr" lang="fr">Français</a><a href="/es/heritage/" hreflang="es" lang="es">Español</a><a href="/ja/heritage/" hreflang="ja" lang="ja">日本語</a></div>
       <p class="vote">Tu cherches le chinois ou le japonais ? Ils vivent dans <a href="/fr/">Bloomko East</a>.</p>
@@ -482,14 +512,14 @@
   <section id="faq">
     <div class="wrap">
       <div class="section-head reveal"><h2>Questions & réponses</h2></div>
-      <div class="faq reveal"><details><summary>Ça marche hors ligne ?</summary><p>Oui. Leçons, révisions et histoires fonctionnent sur ton téléphone. Internet ne sert qu'à la synchro et aux sauvegardes, si tu le veux.</p></details></div>
+      <div class="faq reveal"><details><summary>Ça marche hors ligne ?</summary><p>Oui. Leçons, révisions et histoires fonctionnent sur ton téléphone. Internet ne sert qu'à la synchro et aux sauvegardes, si tu le veux.</p></details><details><summary>Faut-il connaître un peu de slovène ?</summary><p>Non. Bloomko Heritage commence par ta première salutation et va jusqu'au A1.</p></details><details><summary>Je connais déjà un peu de slovène : je recommence au début ?</summary><p>Non. Quand tu ouvres un niveau que tu n'as pas commencé, un court test de niveau trouve où tu ne connais plus les mots et saute ceux que tu sais. Les leçons de grammaire restent ouvertes pour que tu les fasses.</p></details><details><summary>Et si je me trompe à une question de grammaire ?</summary><p>Tu vois pourquoi. Et avant de répondre, « Voir la règle » ouvre l'explication et te ramène à la question.</p></details></div>
     </div>
   </section>
 
   <div class="final" id="join">
     <img src="/img/heritage-logo.png" alt="Bloomko Heritage" loading="lazy">
     <h2>Accès anticipé</h2>
-    <p>Bloomko Heritage est presque prêt. Laisse ton e-mail et tu seras parmi les premiers à l'essayer sur Android.</p>
+    <p>Bloomko Heritage est presque prête. Laisse ton e-mail et tu seras parmi les premiers à apprendre le slovène avec elle sur Android.</p>
     <ul class="perks"><li>🌱 Sois parmi les premiers testeurs</li><li>💬 Dis-nous quoi construire ensuite</li><li>🎁 Téléchargement gratuit</li></ul>
     <form class="notify center" data-notify>
       <input type="email" name="email" placeholder="ton@email.com" autocomplete="email" required aria-label="Ton adresse e-mail">

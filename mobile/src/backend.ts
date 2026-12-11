@@ -2516,6 +2516,9 @@ const routes = {
     return { on: true, code: f.code, name: settingsAll().display_name || "", list, inbox: (f.inbox || []).slice(-10).reverse() };
   },
 
+  // Just the code (no network): used by the tester preview report.
+  "GET /api/friends/code": () => ({ code: db.friends?.code || "" }),
+
   "POST /api/friends/enable": async () => {
     db.friends ||= { code: friends.newFriendCode(), secret: friends.newSecret(), list: [], watered: {}, inbox: [] };
     flush();

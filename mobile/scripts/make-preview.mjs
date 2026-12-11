@@ -52,12 +52,12 @@ const gate = `<meta name="robots" content="noindex, nofollow">
     var k;
     try { k = localStorage.getItem(KEY); } catch (e) { return; }
     if (PERSONAL.indexOf(k) < 0 || !window.__localApi || document.visibilityState === "hidden" && !report.last) return;
-    Promise.all([window.__localApi("/api/stats"), window.__localApi("/api/journey"), window.__localApi("/api/grammar/book").catch(function () { return {}; })]).then(function (r) {
-      var s = r[0] || {}, j = r[1] || {}, g = r[2] || {};
+    Promise.all([window.__localApi("/api/stats"), window.__localApi("/api/journey"), window.__localApi("/api/grammar/book").catch(function () { return {}; }), window.__localApi("/api/friends/code").catch(function () { return {}; })]).then(function (r) {
+      var s = r[0] || {}, j = r[1] || {}, g = r[2] || {}, fr = r[3] || {};
       var stones = [].concat.apply([], (j.chapters || []).map(function (c) { return c.stones || []; }));
       var snap = {
         learned: s.learned_total, xp: s.total_xp, level: s.level, streak: s.streak, best: s.best_streak, sentences: s.sentences_total,
-        grammar: g.learned, stones: stones.filter(function (x) { return x.done; }).length, stonesTotal: stones.length, section: j.section || "",
+        friend: fr.code || "", grammar: g.learned, stones: stones.filter(function (x) { return x.done; }).length, stonesTotal: stones.length, section: j.section || "",
         days: (s.days || []).slice(0, 90).map(function (d) { return [d.day, d.xp, d.seconds || 0, d.new_words || 0, d.reviews || 0]; })
       };
       return fetch("https://bloomko.eu/api/beta/ping", { method: "POST", keepalive: true, headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ h: k, snap: snap }) });
@@ -83,7 +83,7 @@ const gate = `<meta name="robots" content="noindex, nofollow">
   document.addEventListener("DOMContentLoaded", function () {
     var g = document.createElement("div");
     g.id = "preview-gate";
-    g.innerHTML = '<form><div style="font-size:44px">🔒</div><b>Bloomko preview</b><small>This version is not public yet. Testers with a personal code share usage totals (minutes, words learned, never answers) with the team.</small><input autocomplete="off" placeholder="Access code" aria-label="Access code"><button>Open</button><small class="err"></small></form>';
+    g.innerHTML = '<form><div style="font-size:44px">🔒</div><b>Bloomko preview</b><small>This version is not public yet. Testers with a personal code share usage totals (minutes, words learned, friend code, never answers) with the team.</small><input autocomplete="off" placeholder="Access code" aria-label="Access code"><button>Open</button><small class="err"></small></form>';
     document.body.appendChild(g);
     g.querySelector("form").addEventListener("submit", function (e) {
       e.preventDefault();

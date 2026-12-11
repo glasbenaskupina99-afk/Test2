@@ -51,6 +51,7 @@ export function cleanSnapshot(s) {
     grammar: num(s.grammar, 5000),
     stones: num(s.stones, 5000),
     stonesTotal: num(s.stonesTotal, 5000),
+    friend: /^[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(String(s.friend || "")) ? String(s.friend) : "",
     section: typeof s.section === "string" ? s.section.slice(0, 40) : "",
     days,
   };

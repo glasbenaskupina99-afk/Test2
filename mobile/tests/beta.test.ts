@@ -52,4 +52,6 @@ test("only bounded numbers and dates are kept", () => {
   assert.equal(c.section.length, 40);
   assert.equal(c.days.length, 1);
   assert.equal((c as any).answers, undefined);
+  assert.equal(cleanSnapshot({ friend: "K7QM-4TRA" }).friend, "K7QM-4TRA");
+  assert.equal(cleanSnapshot({ friend: "<b>x</b>" }).friend, "");
 });

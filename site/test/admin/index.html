@@ -27,6 +27,7 @@ th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);whit
 th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.5px;background:var(--card);cursor:pointer;user-select:none}
 tr:last-child td{border-bottom:0}
 td.num{text-align:right;font-variant-numeric:tabular-nums}
+.code{font-family:ui-monospace,Menlo,monospace;letter-spacing:.04em;white-space:nowrap}
 .name{background:transparent;border:0;border-bottom:1px dashed var(--line);color:var(--text);font:inherit;width:120px;padding:2px;text-transform:none;letter-spacing:0;flex:none}
 .pill{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;border:1px solid var(--line)}
 .east{color:#e8d48a}.heritage{color:#9cc5e8}
@@ -89,7 +90,7 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
   }
   var COLS = [
     ["Tester", "id"], ["App", "app"], ["Last seen", "last"], ["Active days", "activeDays"], ["Active time", "seconds"], ["Last 7 days", "week"],
-    ["Words learned", "learned"], ["Path", "stones"], ["Grammar", "grammar"], ["Reviews", "reviews"], ["XP", "xp"], ["Streak", "streak"], ["Last 14 days", null]
+    ["Words learned", "learned"], ["Path", "stones"], ["Grammar", "grammar"], ["Reviews", "reviews"], ["XP", "xp"], ["Streak", "streak"], ["Friend code", "friend"], ["Last 14 days", null]
   ];
   function render() {
     var f = $("appf").value, now = DATA.now, nm = names();
@@ -109,9 +110,9 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
     $("head").innerHTML = COLS.map(function (c) { return "<th" + (c[1] ? ' data-k="' + c[1] + '"' : "") + ">" + c[0] + (SORT.k === c[1] ? (SORT.dir < 0 ? " ▾" : " ▴") : "") + "</th>"; }).join("");
     function nameCell(t) { return '<input class="name" data-id="' + t.id + '" placeholder="#' + t.n + '" value="' + esc(nm[t.id] || "") + '" aria-label="Name of tester ' + t.n + '">'; }
     var html = rows.map(function (t) {
-      return "<tr><td>" + nameCell(t) + '</td><td><span class="pill ' + t.app + '">' + (t.app === "east" ? "East" : "Heritage") + "</span></td><td>" + ago(t.last, now) + '</td><td class="num">' + t.activeDays + '</td><td class="num">' + dur(t.seconds) + '</td><td class="num">' + dur(t.week) + '</td><td class="num">' + t.learned + '</td><td class="num">' + t.stones + "/" + (t.stonesTotal || "?") + '</td><td class="num">' + t.grammar + '</td><td class="num">' + t.reviews + '</td><td class="num">' + t.xp + '</td><td class="num">' + t.streak + ' <span class="dim">(' + t.best + ')</span></td><td><span class="spark">' + t.spark + "</span></td></tr>";
+      return "<tr><td>" + nameCell(t) + '</td><td><span class="pill ' + t.app + '">' + (t.app === "east" ? "East" : "Heritage") + "</span></td><td>" + ago(t.last, now) + '</td><td class="num">' + t.activeDays + '</td><td class="num">' + dur(t.seconds) + '</td><td class="num">' + dur(t.week) + '</td><td class="num">' + t.learned + '</td><td class="num">' + t.stones + "/" + (t.stonesTotal || "?") + '</td><td class="num">' + t.grammar + '</td><td class="num">' + t.reviews + '</td><td class="num">' + t.xp + '</td><td class="num">' + t.streak + ' <span class="dim">(' + t.best + ')</span></td><td class="code">' + esc(t.friend || "–") + '</td><td><span class="spark">' + t.spark + "</span></td></tr>";
     }).join("");
-    html += never.map(function (t) { return '<tr class="never"><td>' + nameCell(t) + '</td><td><span class="pill ' + t.app + '">' + (t.app === "east" ? "East" : "Heritage") + '</span></td><td colspan="11">never opened</td></tr>'; }).join("");
+    html += never.map(function (t) { return '<tr class="never"><td>' + nameCell(t) + '</td><td><span class="pill ' + t.app + '">' + (t.app === "east" ? "East" : "Heritage") + '</span></td><td colspan="12">never opened</td></tr>'; }).join("");
     $("rows").innerHTML = html;
     var week = now - 7 * 864e5;
     var tot = rows.reduce(function (a, t) { a.sec += t.seconds; a.learned += t.learned; if (t.last > week) a.active++; return a; }, { sec: 0, learned: 0, active: 0 });

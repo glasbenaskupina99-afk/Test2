@@ -13,6 +13,8 @@ const GENDER = { m: "masculine", ž: "feminine", s: "neuter", mn: "plural only" 
 export const genderTag = (word) => (word.gender ? h("span", { class: `tag gender g-${word.gender}` }, `${word.gender} · ${GENDER[word.gender] || ""}`) : null);
 
 const speakerBtn = (text, cls = "speaker") => iconBtn("speaker", cls, () => speak(text), "Listen");
+/** A sentence (or word) with a small replay button in front, so it can be heard again. */
+const sayRow = (audio, node) => h("div", { class: "row", style: { alignItems: "center", gap: "10px" } }, speakerBtn(audio, "speaker sm"), node);
 const slowBtn = (text) => iconBtn("slow", "speaker sm", () => speak(text, { slow: true }), "Listen slowly");
 
 /** "hiragana" / "katakana" for words of the kana course, else null. */
@@ -33,9 +35,16 @@ function solution(word, extra?) {
   return h(
     "div",
     {},
-    h("span", { class: "hz" }, word.hanzi),
-    word.gender ? [" ", genderTag(word)] : null,
-    word.pinyin && word.pinyin !== word.hanzi ? [" · ", word.pinyin] : null,
+    sayRow(
+      sayText(word),
+      h(
+        "div",
+        {},
+        h("span", { class: "hz" }, word.hanzi),
+        word.gender ? [" ", genderTag(word)] : null,
+        word.pinyin && word.pinyin !== word.hanzi ? [" · ", word.pinyin] : null
+      )
+    ),
     h("div", { class: "notranslate" }, word.english),
     extra ? h("div", { class: "small" }, extra) : null
   );
@@ -619,7 +628,7 @@ function sentenceSolution(s, extra?) {
   return h(
     "div",
     {},
-    h("div", { class: "hz" }, s.zh),
+    sayRow(s.zh, h("div", { class: "hz" }, s.zh)),
     h("div", { class: "small" }, s.pinyin),
     extra ? h("div", { class: "small", style: { marginTop: "4px" } }, extra) : null
   );
@@ -720,7 +729,7 @@ export function wordOrder(ctx, item, { kicker = "🚪 Chapter gate", why = null,
   bank.append(...order);
   answer.append(end);
   const same = (a: string[], b: string[]) => (sl ? a.join(" ").toLowerCase() === b.join(" ").toLowerCase() : a.join("") === b.join(""));
-  const sentence = () => h("div", { class: (sl ? "" : "hz ") + "wo-solution" }, item.text);
+  const sentence = () => sayRow(audio || item.text, h("div", { class: (sl ? "" : "hz ") + "wo-solution" }, item.text));
   return {
     el: h(
       "div",
@@ -1117,7 +1126,7 @@ function grammarChoice(ctx, p, x, options, { kicker, title, gap }) {
         ok,
         grade: ok ? 2 : 0,
         title: ok ? "Correct!" : "Correct answer:",
-        detail: h("div", {}, h("div", { class: "hz" }, markedSentence(x)), h("div", { class: "small" }, x.en), whyBox(p, x)),
+        detail: h("div", {}, sayRow(exampleAudio(x), h("div", { class: "hz" }, markedSentence(x))), h("div", { class: "small" }, x.en), whyBox(p, x)),
       };
     },
   };
@@ -1164,7 +1173,7 @@ export function grammarGender(ctx, p, x) {
         ok,
         grade: ok ? 2 : 0,
         title: ok ? "Correct!" : "Correct answer:",
-        detail: h("div", {}, h("div", { class: "hz" }, markedSentence(x)), h("div", { class: "small" }, `${x.gender} · ${GENDER[x.gender] || ""} — ${x.en}`), whyBox(p, x)),
+        detail: h("div", {}, sayRow(exampleAudio(x), h("div", { class: "hz" }, markedSentence(x))), h("div", { class: "small" }, `${x.gender} · ${GENDER[x.gender] || ""} — ${x.en}`), whyBox(p, x)),
       };
     },
   };
@@ -1251,7 +1260,7 @@ export function grammarSentence(ctx, p, x, wrongSentences: string[]) {
         ok,
         grade: ok ? 2 : 0,
         title: ok ? "Correct!" : "Correct answer:",
-        detail: h("div", {}, h("div", { class: "hz" }, markedSentence(x)), h("div", { class: "small" }, x.en), whyBox(p, x)),
+        detail: h("div", {}, sayRow(exampleAudio(x), h("div", { class: "hz" }, markedSentence(x))), h("div", { class: "small" }, x.en), whyBox(p, x)),
       };
     },
   };
@@ -1313,7 +1322,7 @@ function formDrillExercise(ctx, p, x, { kicker, title, promptEl }) {
         ok,
         grade: ok ? 2 : 0,
         title: ok ? "Correct!" : "Correct answer:",
-        detail: h("div", {}, h("div", { class: "hz" }, markedSentence(x)), h("div", { class: "small" }, x.en), whyBox(p, x)),
+        detail: h("div", {}, sayRow(exampleAudio(x), h("div", { class: "hz" }, markedSentence(x))), h("div", { class: "small" }, x.en), whyBox(p, x)),
       };
     },
   };
@@ -1338,12 +1347,14 @@ export function grammarDialogue(ctx, p, x) {
       "div",
       { class: "g-turn g-turn-q" },
       h("span", { class: "g-who" }, "A"),
+      speakerBtn(x.dialogue.q, "speaker sm"),
       h("div", {}, h("div", { class: "g-q-text hz" }, x.dialogue.q), x.dialogue.q_en ? h("div", { class: "small muted" }, x.dialogue.q_en) : null)
     ),
     h(
       "div",
       { class: "g-turn g-turn-a" },
       h("span", { class: "g-who me" }, "B"),
+      speakerBtn(exampleAudio(x), "speaker sm"),
       h("div", {}, h("div", { class: "g-text hz" }, markedSentence(x, { gap: true })), h("div", { class: "g-en small" }, x.en))
     )
   );
@@ -1362,7 +1373,7 @@ export function grammarTransform(ctx, p, x) {
     x.fresh ? h("div", { class: "g-fresh-tag" }, "✨ From your words") : null,
     h("div", { class: "g-from" }, h("div", { class: "hz" }, x.transform.from), x.transform.from_en ? h("div", { class: "small muted" }, x.transform.from_en) : null),
     h("div", { class: "g-arrow small" }, "↓ ", x.transform.prompt),
-    h("div", { class: "g-text hz" }, markedSentence(x, { gap: true })),
+    sayRow(exampleAudio(x), h("div", { class: "g-text hz" }, markedSentence(x, { gap: true }))),
     h("div", { class: "g-en small" }, x.en)
   );
   return formDrillExercise(ctx, p, x, {
@@ -1379,7 +1390,7 @@ export function dictation(ctx, item) {
   const play = () => speak(item.text);
   setTimeout(play, 400);
   const audio = h("div", { class: "row", style: { justifyContent: "center", margin: "6px 0 14px" } }, speakerBtn(item.text), slowBtn(item.text));
-  const solutionEl = (extra?) => h("div", {}, h("div", { class: "hz" }, item.text), item.reading && item.reading !== item.text ? h("div", { class: "small" }, item.reading) : null, h("div", { class: "small" }, item.en), extra ? h("div", { class: "small" }, extra) : null);
+  const solutionEl = (extra?) => h("div", {}, sayRow(item.text, h("div", { class: "hz" }, item.text)), item.reading && item.reading !== item.text ? h("div", { class: "small" }, item.reading) : null, h("div", { class: "small" }, item.en), extra ? h("div", { class: "small" }, extra) : null);
   if (isSl()) {
     const input = h("input", { class: "input", autocomplete: "off", autocapitalize: "off", spellcheck: "false", placeholder: "Type what you hear", oninput: () => ctx.setReady(!!input.value.trim()), onkeydown: (e) => e.key === "Enter" && input.value.trim() && ctx.submit() });
     return {
@@ -1438,7 +1449,7 @@ export function listenChoose(ctx, item, others) {
     async check() {
       const ok = picked === item.en;
       tiles.forEach((t, i) => { if (options[i] === item.en) t.classList.add("correct"); else if (options[i] === picked) t.classList.add("wrong"); });
-      return { ok, grade: ok ? 2 : 0, title: ok ? "Correct!" : "Correct answer:", detail: h("div", {}, h("div", { class: "hz" }, item.text), h("div", { class: "small" }, item.reading || ""), h("div", { class: "small" }, item.en)) };
+      return { ok, grade: ok ? 2 : 0, title: ok ? "Correct!" : "Correct answer:", detail: h("div", {}, sayRow(item.text, h("div", { class: "hz" }, item.text)), h("div", { class: "small" }, item.reading || ""), h("div", { class: "small" }, item.en)) };
     },
   };
 }

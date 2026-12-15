@@ -48,6 +48,9 @@ export function runLesson({ steps, title = "Lesson", endTitle = "Lesson complete
   let graded = 0;
   let xp = 0;
   let combo = 0;
+  // Back button: pos can step back to look at an earlier question; maxPos is how far the lesson has really got.
+  let maxPos = 0;
+  let answeredFrontier = false; // the question at maxPos was answered (its Continue not yet pressed)
   const started = Date.now();
 
   // Progress as a row of leaves that fill in as the lesson goes on.
@@ -55,6 +58,7 @@ export function runLesson({ steps, title = "Lesson", endTitle = "Lesson complete
   const leafSvg = '<svg viewBox="0 0 24 24"><path d="M5 19C5 10 11 5 20 4c0 9-5 15-14 15z"/></svg>';
   const leaves = Array.from({ length: LEAVES }, () => h("span", { class: "lp-leaf", html: leafSvg }));
   const bar = h("div", { class: "leaf-progress", role: "progressbar", "aria-valuemin": "0", "aria-valuemax": "100" }, leaves);
+  const backBtn = h("button", { class: "icon-btn lesson-back", "aria-label": "Back to the previous question", title: "Back", style: { visibility: "hidden" }, onclick: () => back() }, "←");
   const comboEl = h("div", { class: "stat fire", style: { minWidth: "48px", justifyContent: "flex-end" } });
   const body = h("div", { class: "lesson-body" });
   const footInner = h("div", { class: "inner" });
@@ -66,6 +70,7 @@ export function runLesson({ steps, title = "Lesson", endTitle = "Lesson complete
       "div",
       { class: "lesson-top" },
       h("button", { class: "icon-btn", "aria-label": "Quit", onclick: quit }, "✕"),
+      backBtn,
       bar,
       comboEl
     ),
@@ -79,11 +84,12 @@ export function runLesson({ steps, title = "Lesson", endTitle = "Lesson complete
   const finished = new Promise((r) => (resolveLesson = r));
 
   function updateBar() {
-    const pct = Math.round((100 * pos) / Math.max(queue.length, 1));
-    const filled = Math.round((LEAVES * pos) / Math.max(queue.length, 1));
+    const pct = Math.round((100 * maxPos) / Math.max(queue.length, 1));
+    const filled = Math.round((LEAVES * maxPos) / Math.max(queue.length, 1));
     leaves.forEach((l, i) => l.classList.toggle("on", i < filled));
     bar.setAttribute("aria-valuenow", String(pct));
-    comboEl.textContent = combo >= 3 ? `🔥${combo}` : "";
+    comboEl.textContent = pos < maxPos ? "↺ Review" : combo >= 3 ? `🔥${combo}` : "";
+    backBtn.style.visibility = pos > 0 && pos < queue.length ? "visible" : "hidden";
   }
 
   function close(result) {
@@ -96,7 +102,7 @@ export function runLesson({ steps, title = "Lesson", endTitle = "Lesson complete
   }
 
   async function quit() {
-    if (pos === 0) return close(null);
+    if (maxPos === 0) return close(null);
     const ok = await confirmDialog({
       icon: "🌱", title: "Quit this lesson?", message: "Progress from answered questions is kept.",
       cancelLabel: "Keep learning", confirmLabel: "Quit", danger: true,
@@ -112,6 +118,7 @@ export function runLesson({ steps, title = "Lesson", endTitle = "Lesson complete
   function show() {
     current?.destroy?.();
     stopMic();
+    maxPos = Math.max(maxPos, pos);
     updateBar();
     // A quick double tap on Continue mustn't also press the next step's button in the same place.
     footInner.style.pointerEvents = "none";
@@ -161,10 +168,15 @@ export function runLesson({ steps, title = "Lesson", endTitle = "Lesson complete
   }
 
   async function feedback(step, res) {
-    const extra = step.after ? (await step.after(res).catch(() => null)) || {} : {};
+    // Looking at an earlier question again: nothing counts twice (no XP, no streak, no repeat).
+    const review = pos < maxPos;
+    const extra = !review && step.after ? (await step.after(res).catch(() => null)) || {} : {};
     if (!root.isConnected) return; // the lesson was closed meanwhile
-    graded++;
-    if (res.ok) { correct++; combo++; } else combo = 0;
+    if (!review) {
+      graded++;
+      if (res.ok) { correct++; combo++; } else combo = 0;
+      answeredFrontier = true;
+    }
     (res.ok ? playCorrect : playWrong)();
     xp += extra.xp || 0;
     if (extra.requeue) queue.push(extra.requeue);
@@ -186,7 +198,16 @@ export function runLesson({ steps, title = "Lesson", endTitle = "Lesson complete
   }
 
   function next() {
-    pos++;
+    if (pos < maxPos) pos = answeredFrontier ? maxPos + 1 : maxPos; // back from a look at an earlier question: carry on where you were
+    else pos++;
+    if (pos > maxPos) answeredFrontier = false;
+    show();
+  }
+
+  /** One question back (read-only in effect: answers given again don't count). */
+  function back() {
+    if (pos <= 0) return;
+    pos--;
     show();
   }
 

@@ -252,6 +252,9 @@ h1, h2, h3 { color: var(--text-strong); margin: 0; font-weight: 800; }
   flex: 1; overflow-y: auto; width: 100%; max-width: 640px; margin: 0 auto;
   padding: 10px 16px 24px; display: flex; flex-direction: column;
 }
+/* An answered question stays as it was; speakers, the rule and translations still work. */
+.lesson-body.answered .choice { cursor: default; }
+.icon-btn:disabled { opacity: .4; cursor: default; }
 .lesson-foot {
   border-top: 2px solid var(--border); background: var(--bg);
   padding: 16px 16px calc(16px + var(--safe-bottom));

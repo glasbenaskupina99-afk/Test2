@@ -881,9 +881,9 @@ export const plainText = (t) => String(t ?? "").replace(/[[\]]/g, "");
 /** What an example highlights: its marked words (Chinese, Japanese) or its [bracketed] parts (Slovenian). */
 export const marksOf = (x) => ((x?.mark || []).filter(Boolean).length ? x.mark.filter(Boolean) : [...String(x?.text ?? "").matchAll(/\[([^\]]*)\]/g)].map((m) => m[1]));
 
-/** Grammar explanation: paragraphs (blank line), "• " bullet lists, **bold** and [endings] in colour. */
+/** Grammar explanation: paragraphs (blank line), "• " bullet lists, **bold**, *italic* and [endings] in colour. */
 export function richText(text, cls = "g-explain") {
-  const inline = (str) => str.split(/(\*\*[^*]+\*\*)/).map((seg) => (seg.startsWith("**") && seg.endsWith("**") ? h("b", {}, withEndings(seg.slice(2, -2))) : withEndings(seg)));
+  const inline = (str) => str.split(/(\*\*[^*]+\*\*|\*[^*\s](?:[^*]*[^*\s])?\*)/).map((seg) => (/^\*\*[^*]+\*\*$/.test(seg) ? h("b", {}, withEndings(seg.slice(2, -2))) : /^\*[^*]+\*$/.test(seg) ? h("i", {}, withEndings(seg.slice(1, -1))) : withEndings(seg)));
   return h(
     "div",
     { class: cls },
@@ -1023,6 +1023,7 @@ export function slCasesCheatSheet() {
 
 function grammarExampleBox(x, { gap = false, showReading = true, fresh = false, showEn = false } = {}) {
   const isFresh = fresh || !!x.fresh;
+  // With a gap there is no speaker: hearing the sentence would give the answer away (it is read after answering).
   // In gap/drill quizzes show the English meaning right away so the target form is unambiguous.
   const en = showEn || gap
     ? h("div", { class: "g-en small" }, x.en)
@@ -1031,7 +1032,7 @@ function grammarExampleBox(x, { gap = false, showReading = true, fresh = false, 
     "div",
     { class: "g-example" + (isFresh ? " g-fresh" : "") },
     isFresh ? h("div", { class: "g-fresh-tag" }, "✨ From your words") : null,
-    h("div", { class: "row", style: { alignItems: "center", gap: "10px" } }, speakerBtn(exampleAudio(x)), h("div", { class: "g-text hz" }, markedSentence(x, { gap }))),
+    h("div", { class: "row", style: { alignItems: "center", gap: "10px" } }, gap ? null : speakerBtn(exampleAudio(x)), h("div", { class: "g-text hz" }, markedSentence(x, { gap }))),
     showReading && x.reading && x.reading !== x.text ? h("div", { class: "g-reading small muted" }, x.reading) : null,
     en
   );
@@ -1354,7 +1355,6 @@ export function grammarDialogue(ctx, p, x) {
       "div",
       { class: "g-turn g-turn-a" },
       h("span", { class: "g-who me" }, "B"),
-      speakerBtn(exampleAudio(x), "speaker sm"),
       h("div", {}, h("div", { class: "g-text hz" }, markedSentence(x, { gap: true })), h("div", { class: "g-en small" }, x.en))
     )
   );
@@ -1373,7 +1373,7 @@ export function grammarTransform(ctx, p, x) {
     x.fresh ? h("div", { class: "g-fresh-tag" }, "✨ From your words") : null,
     h("div", { class: "g-from" }, h("div", { class: "hz" }, x.transform.from), x.transform.from_en ? h("div", { class: "small muted" }, x.transform.from_en) : null),
     h("div", { class: "g-arrow small" }, "↓ ", x.transform.prompt),
-    sayRow(exampleAudio(x), h("div", { class: "g-text hz" }, markedSentence(x, { gap: true }))),
+    h("div", { class: "g-text hz" }, markedSentence(x, { gap: true })),
     h("div", { class: "g-en small" }, x.en)
   );
   return formDrillExercise(ctx, p, x, {

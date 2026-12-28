@@ -5,7 +5,7 @@ import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const dir = new URL("../app/static/js/", import.meta.url).pathname;
-const files = readdirSync(dir).filter((f) => f.endsWith(".js"));
+const files = readdirSync(dir).filter((f) => f.endsWith(".ts"));
 const out = new Set();
 
 function looksLikeText(s) {
@@ -53,14 +53,14 @@ for (const f of files) {
 }
 // Messages and labels from the app's local backend (errors, Talk topics …).
 const mobile = new URL("../mobile/src/", import.meta.url).pathname;
-for (const f of ["backend.js", "sync.js"]) {
+for (const f of ["backend.ts", "sync.ts"]) {
   const src = readFileSync(join(mobile, f), "utf8");
   for (const m of src.matchAll(/(["'`])((?:\\.|(?!\1)[^\\\n])*)\1/g)) {
     const s = m[2].replace(/\$\{[^}]*\}/g, "{0}");
     if (/^[A-Z\u{1F300}-\u{1FAFF}\u2600-\u27BF]/u.test(s) && / [a-z]/.test(s) && looksLikeText(s) && !/[\u3040-\u9fff]/.test(s)) out.add(s);
   }
 }
-for (const m of readFileSync(join(mobile, "ai.js"), "utf8").matchAll(/AIError\((["'`])((?:\\.|(?!\1)[^\\\n])*)\1/g)) out.add(m[2].replace(/\$\{[^}]*\}/g, "{0}"));
+for (const m of readFileSync(join(mobile, "ai.ts"), "utf8").matchAll(/AIError\((["'`])((?:\\.|(?!\1)[^\\\n])*)\1/g)) out.add(m[2].replace(/\$\{[^}]*\}/g, "{0}"));
 
 const list = [...out].sort();
 writeFileSync(new URL("../app/data/i18n/ui-strings.json", import.meta.url), JSON.stringify(list, null, 1));

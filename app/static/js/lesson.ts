@@ -36,6 +36,17 @@ function gardenArt(mood) {
   </svg>`;
 }
 
+/** A page of the lesson: its exercise, the buttons or feedback under it, and whether it has been answered. */
+interface View {
+  step: any;
+  ex: any;
+  foot: Node[];
+  footClass: string;
+  answered: boolean;
+  pending: any;
+  dropped: boolean;
+}
+
 /**
  * steps: [{ make(ctx) -> exercise, after?(result) -> Promise<{xp?, requeue?: step}> }]
  * Returns a promise resolving with a summary when the lesson ends (or null if quit).
@@ -50,7 +61,9 @@ export function runLesson({ steps, title = "Lesson", endTitle = "Lesson complete
   let combo = 0;
   // Back button: pos can step back to look at an earlier question; maxPos is how far the lesson has really got.
   let maxPos = 0;
-  let answeredFrontier = false; // the question at maxPos was answered (its Continue not yet pressed)
+  // Every page as it was left (the exercise, your answer and its feedback), so Back shows that very page.
+  const views: View[] = [];
+  let checking = false; // an answer is being checked or saved: Back waits for it
   const started = Date.now();
 
   // Progress as a row of leaves that fill in as the lesson goes on.
@@ -90,10 +103,11 @@ export function runLesson({ steps, title = "Lesson", endTitle = "Lesson complete
     bar.setAttribute("aria-valuenow", String(pct));
     comboEl.textContent = pos < maxPos ? "↺ Review" : combo >= 3 ? `🔥${combo}` : "";
     backBtn.style.visibility = pos > 0 && pos < queue.length ? "visible" : "hidden";
+    backBtn.disabled = checking;
   }
 
   function close(result) {
-    current?.destroy?.();
+    for (const v of views) v?.ex.destroy?.();
     stopMic();
     stopSpeaking();
     root.remove();
@@ -115,32 +129,73 @@ export function runLesson({ steps, title = "Lesson", endTitle = "Lesson complete
     footInner.replaceChildren(...nodes.filter((n) => n != null));
   }
 
+  /** Shows the page at pos: as it was left, or a new one. */
   function show() {
-    current?.destroy?.();
-    stopMic();
+    leave();
     maxPos = Math.max(maxPos, pos);
+    checking = false;
     updateBar();
     // A quick double tap on Continue mustn't also press the next step's button in the same place.
     footInner.style.pointerEvents = "none";
     setTimeout(() => (footInner.style.pointerEvents = ""), 300);
-    if (pos >= queue.length) return end();
-    const step = queue[pos];
+    if (pos >= queue.length) {
+      body.classList.remove("answered");
+      return end();
+    }
+    const view = (views[pos] ||= makeView(queue[pos]));
+    current = view.ex;
+    body.classList.toggle("answered", view.answered);
+    body.replaceChildren(view.ex.el);
+    body.scrollTop = 0;
+    setFoot(...view.foot);
+    if (view.answered) foot.className = view.footClass;
+    // Answered in the moment Back was pressed (the last stroke of a character): it counts now.
+    if (view.pending) {
+      const res = view.pending;
+      view.pending = null;
+      feedback(view, res);
+    }
+  }
+
+  /** Leaves the page on screen: sound and microphone stop; an unanswered question keeps what was typed or picked. */
+  function leave() {
+    stopMic();
+    if (!current) return;
+    stopSpeaking();
+    const i = views.findIndex((v) => v?.ex === current);
+    const view = views[i];
+    // A speaking exercise can't be put back once its microphone is off: it starts afresh.
+    const restart = !view?.answered && !!current.el.querySelector(".mic");
+    if (!view || view.answered || restart) current.destroy?.();
+    if (view && restart) {
+      view.dropped = true;
+      views[i] = null;
+    }
+    current = null;
+  }
+
+  function makeView(step): View {
+    const view: View = { step, ex: null, foot: [], footClass: "", answered: false, pending: null, dropped: false };
     let checkBtn = null;
     let done = false;
-    const ctx = {
-      setReady: (v) => checkBtn && (checkBtn.disabled = !v),
-      finish: (res) => !done && ((done = true), feedback(step, res)),
-      submit: () => checkBtn && !checkBtn.disabled && checkBtn.click(),
-      skip: () => !done && ((done = true), next()),
+    const moveOn = () => {
+      if (views[pos] === view) next();
     };
-    current = step.make(ctx);
-    body.replaceChildren(current.el);
-    body.scrollTop = 0;
-
-    const skipBtn = current.skip ? h("button", { class: "btn ghost", onclick: () => ctx.skip() }, current.skip) : null;
-    if (current.mode === "continue") {
-      setFoot(h("button", { class: "btn", onclick: () => !done && ((done = true), next()) }, "Continue"));
-    } else if (current.mode === "check") {
+    const ctx = {
+      setReady: (v) => checkBtn && !done && (checkBtn.disabled = !v),
+      finish: (res) => {
+        if (done || view.dropped) return;
+        done = true;
+        if (views[pos] === view) feedback(view, res);
+        else view.pending = res;
+      },
+      submit: () => checkBtn && !checkBtn.disabled && checkBtn.click(),
+      skip: () => !done && moveOn(),
+    };
+    const ex = (view.ex = step.make(ctx));
+    if (ex.mode === "continue") {
+      view.foot = [h("button", { class: "btn", onclick: moveOn }, "Continue")];
+    } else if (ex.mode === "check") {
       checkBtn = h(
         "button",
         {
@@ -149,10 +204,13 @@ export function runLesson({ steps, title = "Lesson", endTitle = "Lesson complete
           onclick: async () => {
             checkBtn.disabled = true;
             checkBtn.textContent = "Checking…";
+            checking = true;
+            updateBar();
             try {
-              const res = await current.check();
-              ctx.finish(res);
+              ctx.finish(await ex.check());
             } catch (e) {
+              checking = false;
+              updateBar();
               checkBtn.disabled = false;
               checkBtn.textContent = "Check";
               alert(e.message);
@@ -161,52 +219,56 @@ export function runLesson({ steps, title = "Lesson", endTitle = "Lesson complete
         },
         "Check"
       );
-      setFoot(checkBtn);
+      view.foot = [checkBtn];
     } else {
-      setFoot(skipBtn || h("div", { class: "muted small center" }, "Finish the exercise to continue"));
+      view.foot = [ex.skip ? h("button", { class: "btn ghost", onclick: () => ctx.skip() }, ex.skip) : h("div", { class: "muted small center" }, "Finish the exercise to continue")];
     }
+    return view;
   }
 
-  async function feedback(step, res) {
-    // Looking at an earlier question again: nothing counts twice (no XP, no streak, no repeat).
-    const review = pos < maxPos;
-    const extra = !review && step.after ? (await step.after(res).catch(() => null)) || {} : {};
+  async function feedback(view: View, res) {
+    const { step } = view;
+    checking = true;
+    updateBar();
+    const extra = step.after ? (await step.after(res).catch(() => null)) || {} : {};
     if (!root.isConnected) return; // the lesson was closed meanwhile
-    if (!review) {
-      graded++;
-      if (res.ok) { correct++; combo++; } else combo = 0;
-      answeredFrontier = true;
-    }
+    checking = false;
+    graded++;
+    if (res.ok) { correct++; combo++; } else combo = 0;
+    view.answered = true;
     (res.ok ? playCorrect : playWrong)();
     xp += extra.xp || 0;
     if (extra.requeue) queue.push(extra.requeue);
     updateBar();
 
-    foot.className = "lesson-foot " + (res.ok ? "ok" : "bad");
-    let advanced = false;
-    const cont = h("button", { class: "btn", onclick: () => !advanced && ((advanced = true), next()) }, "Continue");
-    footInner.replaceChildren(
+    const cont = h("button", { class: "btn", onclick: () => views[pos] === view && next() }, "Continue");
+    view.footClass = "lesson-foot " + (res.ok ? "ok" : "bad");
+    view.foot = [
       h(
         "div",
         { class: "feedback" },
         h("div", { class: "fb-ico" }, res.ok ? "✔️" : "✖️"),
         h("div", {}, h("h3", {}, res.title || (res.ok ? "Nice!" : "Not quite")), res.detail ? h("div", { class: "detail" }, res.detail) : null)
       ),
-      cont
-    );
+      cont,
+    ];
+    setFoot(...view.foot);
+    foot.className = view.footClass;
+    for (const el of body.querySelectorAll<HTMLInputElement>("input, textarea")) el.readOnly = true;
+    for (const el of body.querySelectorAll<HTMLButtonElement>(".choice, .wo-tile, .mic")) el.disabled = true;
+    body.classList.add("answered"); // the answer stays as it is; speakers still work
     cont.focus();
   }
 
   function next() {
-    if (pos < maxPos) pos = answeredFrontier ? maxPos + 1 : maxPos; // back from a look at an earlier question: carry on where you were
+    if (pos < maxPos) pos = views[maxPos]?.answered ? maxPos + 1 : maxPos; // back from a look at an earlier page: carry on where you were
     else pos++;
-    if (pos > maxPos) answeredFrontier = false;
     show();
   }
 
-  /** One question back (read-only in effect: answers given again don't count). */
+  /** One page back, to look at it again (nothing counts twice). */
   function back() {
-    if (pos <= 0) return;
+    if (pos <= 0 || checking) return;
     pos--;
     show();
   }

@@ -36,6 +36,9 @@ async function idOf(code) {
   return hex(await crypto.subtle.digest("SHA-256", enc.encode(`bloomko-sync:${code}`)));
 }
 
+/** A short mark shared by the devices that sync with each other, and by nobody else. */
+export const mark = async (code: string) => hex(await crypto.subtle.digest("SHA-256", enc.encode(`bloomko-sync-mark:${code}`))).slice(0, 12);
+
 /** AES key from a code (sync code or backup key); the salt keeps sync and backup keys apart. */
 async function keyOf(code: string, salt = "bloomko-sync-v1") {
   const base = await crypto.subtle.importKey("raw", enc.encode(code), "PBKDF2", false, ["deriveKey"]);

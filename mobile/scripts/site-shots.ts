@@ -122,7 +122,7 @@ async function shoot(lang: string) {
     await page.waitForSelector(".lesson", { timeout: 15000 });
     // Through the grammar intros to the first ending drill (the gap with its basic form).
     for (let i = 0; i < 40 && !(await page.locator(".lesson .g-base").count()); i++) {
-      const c = page.locator(".lesson .choice").first();
+      const c = page.locator(".lesson .choice:not([disabled])").first();
       if (await c.isVisible().catch(() => false)) await c.click();
       const b = page.locator(".lesson .lesson-foot .btn").last();
       if (await b.isVisible().catch(() => false)) await b.click().catch(() => {});

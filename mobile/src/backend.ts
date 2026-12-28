@@ -2516,8 +2516,9 @@ const routes = {
     return { on: true, code: f.code, name: settingsAll().display_name || "", list, inbox: (f.inbox || []).slice(-10).reverse() };
   },
 
-  // Just the code (no network): used by the tester preview report.
-  "GET /api/friends/code": () => ({ code: db.friends?.code || "" }),
+  // Used by the tester preview report (no network): the friend code, and a mark that is the same on devices
+  // that sync with each other (a hash; the sync code can't be worked out from it).
+  "GET /api/friends/code": async () => ({ code: db.friends?.code || "", sync: db.sync?.code ? await sync.mark(db.sync.code) : "" }),
 
   "POST /api/friends/enable": async () => {
     db.friends ||= { code: friends.newFriendCode(), secret: friends.newSecret(), list: [], watered: {}, inbox: [] };

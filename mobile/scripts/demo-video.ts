@@ -128,7 +128,7 @@ async function step(p: Page, ws: any[]) {
   const text = await p.locator(".lesson").innerText().catch(() => "");
   const quoted = (text.match(/“([^”]+)”/) || [])[1];
   const word = ws.find((w) => w.english === quoted) || ws.find((w) => text.includes(w.hanzi) && w.hanzi.length > 1) || ws.find((w) => text.includes(w.hanzi));
-  const choices = p.locator(".lesson .choice");
+  const choices = p.locator(".lesson .choice:not([disabled])");
   const input = p.locator(".lesson-body input.input, .lesson-body textarea");
   if (await p.locator(".lesson .writer svg").count()) {
     await wait(700);

@@ -21,7 +21,7 @@
   <meta property="og:url" content="https://bloomko.eu/heritage/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_GB">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Does it work offline?","acceptedAnswer":{"@type":"Answer","text":"Yes. Lessons, reviews and stories run on your phone. You only need the internet for sync and backups, if you want them."}},{"@type":"Question","name":"Do I need to know any Slovenian?","acceptedAnswer":{"@type":"Answer","text":"No. Bloomko Heritage starts with your first greeting and goes up to A1."}},{"@type":"Question","name":"I already know some Slovenian — do I start at the beginning?","acceptedAnswer":{"@type":"Answer","text":"No. When you open a level you haven’t started, a short placement test finds where you stop knowing the words, and skips the ones you know. Grammar lessons stay open for you to do."}},{"@type":"Question","name":"What if I get a grammar question wrong?","acceptedAnswer":{"@type":"Answer","text":"You see why. And before you answer, “Show the rule” opens the explanation and takes you back to the question."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Does it work offline?","acceptedAnswer":{"@type":"Answer","text":"Yes. Lessons, reviews and stories run on your phone. You only need the internet for sync and backups, if you want them."}},{"@type":"Question","name":"Do I need to know any Slovenian?","acceptedAnswer":{"@type":"Answer","text":"No. Bloomko Heritage starts with your first greeting and goes up to A1."}},{"@type":"Question","name":"I already know some Slovenian — do I start at the beginning?","acceptedAnswer":{"@type":"Answer","text":"No. When you open a level you haven’t started, a short placement test finds where you stop knowing the words, and skips the ones you know. Grammar lessons stay open for you to do."}},{"@type":"Question","name":"What if I get a grammar question wrong?","acceptedAnswer":{"@type":"Answer","text":"You see why. And before you answer, “Rule” opens the explanation and takes you back to the question."}}]}</script>
   <script>document.documentElement.classList.add("js")</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -150,7 +150,7 @@
     .split p { color: var(--muted); font-size: 18px; margin: 0 0 14px; }
     .split ul { padding: 0; margin: 18px 0 0; list-style: none; }
     .split li { padding-left: 30px; position: relative; margin: 10px 0; font-size: 17px; }
-    .split li::before { content: "✕"; position: absolute; left: 4px; color: var(--rust); font-size: 13px; top: 3px; }
+    .split li::before { content: "✓"; position: absolute; left: 4px; color: var(--green, #4c7a4a); font-weight: 900; top: 0; }
     .example { margin-top: 18px; padding: 16px 20px; border-radius: 18px; background: var(--surface); border: 1px solid var(--border); font-family: "Lora", Georgia, serif; font-size: 22px; color: var(--strong); line-height: 1.7; }
 
 
@@ -394,7 +394,7 @@
         <h2>Grammar that finally makes sense</h2>
         <p>Slovenian has cases, three genders and even a dual. Bloomko Heritage takes them one at a time, with real examples — and the part that changes is always in colour, so you see the pattern instead of memorising tables.</p>
         <div class="example">hiš<span class="end">a</span> → v hiš<span class="end">i</span> → brez hiš<span class="end">e</span><br>Grem v trgovin<span class="end">o</span>.</div>
-        <ul><li>30 lessons: gender, “biti”, the verb groups, every case, dual, past, future</li><li>Ending drills: pick the right form and see why</li><li>Stuck on a question? “Show the rule” opens the explanation and takes you straight back to it</li><li>A grammar book you can look things up in any time</li></ul>
+        <ul><li>30 lessons: gender, “biti”, the verb groups, every case, dual, past, future</li><li>Ending drills: pick the right form and see why</li><li>Stuck on a question? “Rule” opens the explanation and takes you straight back to it</li><li>A grammar book you can look things up in any time</li></ul>
       </div>
       <div class="shot reveal"><div class="phone"><img src="/img/en/heritage-drill.webp" alt="An ending drill in Bloomko Heritage" loading="lazy" width="280" height="606"></div></div>
     </div>
@@ -449,8 +449,8 @@
       <div class="grid reveal">
         <div class="card"><div class="ico">🪨</div><h3>A path, not a pile of words <span class="new">new</span></h3><p>Chapters, stones and a gate at the end of each — you always see what comes next.</p></div>
         <div class="card"><div class="ico">🧭</div><h3>Start where you are <span class="new">new</span></h3><p>A short placement test skips the words you already know, so you never start from zero again.</p></div>
-        <div class="card"><div class="ico">💡</div><h3>Show the rule <span class="new">new</span></h3><p>In a grammar exercise, read the explanation first — then go back to the same question.</p></div>
-        <div class="card"><div class="ico">📖</div><h3>Stories you can tap</h3><p>14 short Slovenian stories. Tap any word for its meaning and its place in your garden.</p></div>
+        <div class="card"><div class="ico">💡</div><h3>Rule <span class="new">new</span></h3><p>In a grammar exercise, read the explanation first — then go back to the same question.</p></div>
+        <div class="card"><div class="ico">📖</div><h3>Stories you can tap</h3><p>14 short Slovenian stories. Tap any word to hear it and see its meaning.</p></div>
         <div class="card"><div class="ico">🗣️</div><h3>Say it right</h3><p>Every word with its stressed syllable and audio, plus a check of your own pronunciation.</p></div>
         <div class="card"><div class="ico">✍️</div><h3>Write, type & say</h3><p>Sentences, dictation and listening practice built from the words you've learned.</p></div>
         <div class="card"><div class="ico">📷</div><h3>Words from photos</h3><p>Point your camera at a menu or a sign and turn the new words into your own list.</p></div>
@@ -512,7 +512,7 @@
   <section id="faq">
     <div class="wrap">
       <div class="section-head reveal"><h2>Questions & answers</h2></div>
-      <div class="faq reveal"><details><summary>Does it work offline?</summary><p>Yes. Lessons, reviews and stories run on your phone. You only need the internet for sync and backups, if you want them.</p></details><details><summary>Do I need to know any Slovenian?</summary><p>No. Bloomko Heritage starts with your first greeting and goes up to A1.</p></details><details><summary>I already know some Slovenian — do I start at the beginning?</summary><p>No. When you open a level you haven’t started, a short placement test finds where you stop knowing the words, and skips the ones you know. Grammar lessons stay open for you to do.</p></details><details><summary>What if I get a grammar question wrong?</summary><p>You see why. And before you answer, “Show the rule” opens the explanation and takes you back to the question.</p></details></div>
+      <div class="faq reveal"><details><summary>Does it work offline?</summary><p>Yes. Lessons, reviews and stories run on your phone. You only need the internet for sync and backups, if you want them.</p></details><details><summary>Do I need to know any Slovenian?</summary><p>No. Bloomko Heritage starts with your first greeting and goes up to A1.</p></details><details><summary>I already know some Slovenian — do I start at the beginning?</summary><p>No. When you open a level you haven’t started, a short placement test finds where you stop knowing the words, and skips the ones you know. Grammar lessons stay open for you to do.</p></details><details><summary>What if I get a grammar question wrong?</summary><p>You see why. And before you answer, “Rule” opens the explanation and takes you back to the question.</p></details></div>
     </div>
   </section>
 

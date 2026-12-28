@@ -112,7 +112,11 @@ async function answer(page: Page, words: any[]) {
     await page.locator(".lesson-foot .btn").last().click();
   } else {
     const skip = page.locator(".lesson button", { hasText: /can.t (speak|listen)|skip/i });
-    if (await skip.count()) await skip.first().click();
+    if (await skip.count()) {
+      // Skipping goes straight on to the next page; its button is not ours to press (on the last one it closes the lesson).
+      await skip.first().click();
+      return void (await page.waitForTimeout(150));
+    }
   }
   const cont = page.locator(".lesson-foot .btn").last();
   await cont.waitFor({ timeout: 5000 }).catch(() => {});
@@ -420,6 +424,58 @@ test("chapter gate: build the chapter's sentences; a wrong order comes back unti
   assert.deepEqual(errors, []);
 });
 
+test("lesson: Back shows the page as it was left, and nothing counts twice", async () => {
+  const { page, errors } = await fresh();
+  await start(page);
+  await page.click(".tut-top .link-btn");
+  await page.click(".primary-go");
+  await page.locator(".sheet .mode", { hasText: "Choice only" }).click();
+  await page.waitForSelector(".lesson");
+  const back = page.locator(".lesson-back");
+  const foot = page.locator(".lesson-foot");
+  const main = page.locator(".lesson-foot .btn").last();
+  const settle = () => page.waitForTimeout(350); // the buttons rest for a moment on every new page
+  assert.equal(await back.isVisible(), false, "nothing before the first page");
+  await main.click(); // the new word → its first question
+  await page.waitForSelector(".lesson .choice");
+  await settle();
+  // Something picked but not checked yet is still picked after a look back.
+  await page.locator(".lesson .choice").nth(1).click();
+  await back.click();
+  assert.match(await page.locator(".lesson .ex-kicker").innerText(), /new word/i);
+  await settle();
+  await main.click();
+  await settle();
+  assert.equal(await page.locator(".lesson .choice").nth(1).evaluate((e) => e.classList.contains("selected")), true, "the picked answer is kept");
+  // Back waits while the answer is being saved, so the feedback can't land on another page.
+  await page.evaluate(() => {
+    const o = window.__localApi;
+    (window as any).__saves = 0;
+    window.__localApi = async (p: any, x: any) => {
+      if (String(p).includes("/learn/complete")) { (window as any).__saves++; await new Promise((r) => setTimeout(r, 500)); }
+      return o(p, x);
+    };
+  });
+  await main.click();
+  assert.equal(await back.isDisabled(), true);
+  await page.waitForSelector(".lesson-foot .feedback");
+  assert.equal(await back.isDisabled(), false);
+  const said = await foot.innerText();
+  await main.click(); // on to the next page, then back: the same answer and feedback
+  await settle();
+  const leaves = await page.locator(".lp-leaf.on").count();
+  await back.click();
+  assert.equal(await foot.innerText(), said, "the feedback is shown again");
+  assert.ok(await page.locator(".lesson .choice.correct").count());
+  await settle();
+  await main.click();
+  await settle();
+  assert.equal(await page.locator(".lp-leaf.on").count(), leaves);
+  assert.equal(await page.evaluate(() => (window as any).__saves), 1, "the answer was saved once");
+  assert.equal(await page.locator(".lesson-foot .feedback").count(), 0, "carries on where the lesson was");
+  assert.deepEqual(errors, []);
+});
+
 test("practice: due words come back and can be reviewed", async () => {
   const { page, errors, api } = await fresh();
   await start(page);
@@ -656,6 +712,7 @@ test("grammar quizzes: practical usage only (gaps, forms, right sentence, gender
       if (title === "Fill in the gap" || title === "Which form fits?" || title === "Complete the reply" || title === "Change the sentence") {
         practical++;
         assert.ok(await page.locator(".lesson .g-example .g-gap").count(), "the sentence has a blank");
+        assert.equal(await page.locator(".lesson .g-example :is(.g-gap, .row:has(.g-gap)) ~ .speaker, .lesson .g-example .row:has(.g-gap) .speaker, .lesson .g-turn-a .speaker").count(), 0, "no speaker that gives the answer away");
         assert.ok((await page.locator(".lesson .choice").count()) >= 2, "there are answers to choose from");
         for (const t of await page.locator(".lesson .choice").allInnerTexts()) assert.ok(t.trim(), "no empty answer");
       } else if (title === "Which sentence is right?" || title === "Which gender is this noun?") {
@@ -795,7 +852,7 @@ test("stories: tap a word for its meaning, then a short quiz", async () => {
   }
   await page.click(".story-reader .lesson-foot .btn");
   for (let i = 0; i < 20 && !(await page.locator(".lesson-done, .done-screen, .lesson .end").count()); i++) {
-    const c = page.locator(".lesson .choice").first();
+    const c = page.locator(".lesson .choice:not([disabled])").first();
     if (await c.isVisible().catch(() => false)) await c.click();
     const b = page.locator(".lesson .lesson-foot .btn").last();
     if (await b.isVisible().catch(() => false)) await b.click().catch(() => {});

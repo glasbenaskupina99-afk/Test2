@@ -21,7 +21,7 @@
   <meta property="og:url" content="https://bloomko.eu/ja/heritage/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"オフラインで使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。レッスン、復習、ストーリーはスマホの中で動きます。インターネットが必要なのは、使う場合の同期・バックアップだけです。"}},{"@type":"Question","name":"スロベニア語を少し知っている必要はありますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。Bloomko Heritageは最初のあいさつから始まり、A1まで進みます。"}},{"@type":"Question","name":"すでに少し知っています。最初から始めるのですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。まだ始めていないレベルを開くと、短いレベル確認テストが知らない単語が出てくる場所を見つけ、知っている単語をスキップします。文法レッスンは、そのまま取り組めます。"}},{"@type":"Question","name":"文法問題を間違えたら？","acceptedAnswer":{"@type":"Answer","text":"理由が表示されます。また答える前に「規則を見る」を押すと、説明を開き、そのまま問題に戻れます。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"オフラインで使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。レッスン、復習、ストーリーはスマホの中で動きます。インターネットが必要なのは、使う場合の同期・バックアップだけです。"}},{"@type":"Question","name":"スロベニア語を少し知っている必要はありますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。Bloomko Heritageは最初のあいさつから始まり、A1まで進みます。"}},{"@type":"Question","name":"すでに少し知っています。最初から始めるのですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。まだ始めていないレベルを開くと、短いレベル確認テストが知らない単語が出てくる場所を見つけ、知っている単語をスキップします。文法レッスンは、そのまま取り組めます。"}},{"@type":"Question","name":"文法問題を間違えたら？","acceptedAnswer":{"@type":"Answer","text":"理由が表示されます。また答える前に「ルール」を押すと、説明を開き、そのまま問題に戻れます。"}}]}</script>
   <script>document.documentElement.classList.add("js")</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -150,7 +150,7 @@
     .split p { color: var(--muted); font-size: 18px; margin: 0 0 14px; }
     .split ul { padding: 0; margin: 18px 0 0; list-style: none; }
     .split li { padding-left: 30px; position: relative; margin: 10px 0; font-size: 17px; }
-    .split li::before { content: "✕"; position: absolute; left: 4px; color: var(--rust); font-size: 13px; top: 3px; }
+    .split li::before { content: "✓"; position: absolute; left: 4px; color: var(--green, #4c7a4a); font-weight: 900; top: 0; }
     .example { margin-top: 18px; padding: 16px 20px; border-radius: 18px; background: var(--surface); border: 1px solid var(--border); font-family: "Lora", Georgia, serif; font-size: 22px; color: var(--strong); line-height: 1.7; }
 
 
@@ -394,7 +394,7 @@
         <h2>やっと腑に落ちる文法</h2>
         <p>スロベニア語には格、3つの性、そして双数まであります。Bloomko Heritageはそれらを一つずつ、実際の例文で扱います。変化する部分はいつも色つきなので、表を丸暗記するかわりにパターンが見えてきます。</p>
         <div class="example">hiš<span class="end">a</span> → v hiš<span class="end">i</span> → brez hiš<span class="end">e</span><br>Grem v trgovin<span class="end">o</span>.</div>
-        <ul><li>30のレッスン：性、「biti」、動詞のグループ、すべての格、双数、過去形、未来形</li><li>語尾ドリル：正しい形を選び、その理由がわかる</li><li>問題で迷ったら「規則を見る」。説明を開いて、そのまま問題に戻れます</li><li>いつでも調べられる文法ブック</li></ul>
+        <ul><li>30のレッスン：性、「biti」、動詞のグループ、すべての格、双数、過去形、未来形</li><li>語尾ドリル：正しい形を選び、その理由がわかる</li><li>問題で迷ったら「ルール」。説明を開いて、そのまま問題に戻れます</li><li>いつでも調べられる文法ブック</li></ul>
       </div>
       <div class="shot reveal"><div class="phone"><img src="/img/ja/heritage-drill.webp" alt="Bloomko Heritageの語尾ドリル" loading="lazy" width="280" height="606"></div></div>
     </div>
@@ -449,8 +449,8 @@
       <div class="grid reveal">
         <div class="card"><div class="ico">🪨</div><h3>単語の山ではなく、道 <span class="new">新着</span></h3><p>章、石、そして各章の最後の関門。次に何をするか、いつも見えています。</p></div>
         <div class="card"><div class="ico">🧭</div><h3>今の自分から始める <span class="new">新着</span></h3><p>短いレベル確認テストで、もう知っている単語をスキップ。毎回ゼロから始めなくて大丈夫です。</p></div>
-        <div class="card"><div class="ico">💡</div><h3>規則を見る <span class="new">新着</span></h3><p>文法問題で、先に説明を読んでから、同じ問題に戻れます。</p></div>
-        <div class="card"><div class="ico">📖</div><h3>タップして読めるストーリー</h3><p>14の短いスロベニア語ストーリー。単語をタップすると意味と、庭での居場所がわかります。</p></div>
+        <div class="card"><div class="ico">💡</div><h3>ルール <span class="new">新着</span></h3><p>文法問題で、先に説明を読んでから、同じ問題に戻れます。</p></div>
+        <div class="card"><div class="ico">📖</div><h3>タップして読めるストーリー</h3><p>14の短いスロベニア語ストーリー。単語をタップすると意味がわかり、発音も聞けます。</p></div>
         <div class="card"><div class="ico">🗣️</div><h3>正しく発音</h3><p>すべての単語にアクセントの位置と音声、さらに自分の発音チェックも。</p></div>
         <div class="card"><div class="ico">✍️</div><h3>書く・打つ・言う</h3><p>覚えた言葉で作る例文、書き取り、リスニング練習。</p></div>
         <div class="card"><div class="ico">📷</div><h3>写真から単語</h3><p>メニューや看板にカメラを向けて、新しい言葉を自分のリストに。</p></div>
@@ -512,7 +512,7 @@
   <section id="faq">
     <div class="wrap">
       <div class="section-head reveal"><h2>よくある質問</h2></div>
-      <div class="faq reveal"><details><summary>オフラインで使えますか？</summary><p>はい。レッスン、復習、ストーリーはスマホの中で動きます。インターネットが必要なのは、使う場合の同期・バックアップだけです。</p></details><details><summary>スロベニア語を少し知っている必要はありますか？</summary><p>いいえ。Bloomko Heritageは最初のあいさつから始まり、A1まで進みます。</p></details><details><summary>すでに少し知っています。最初から始めるのですか？</summary><p>いいえ。まだ始めていないレベルを開くと、短いレベル確認テストが知らない単語が出てくる場所を見つけ、知っている単語をスキップします。文法レッスンは、そのまま取り組めます。</p></details><details><summary>文法問題を間違えたら？</summary><p>理由が表示されます。また答える前に「規則を見る」を押すと、説明を開き、そのまま問題に戻れます。</p></details></div>
+      <div class="faq reveal"><details><summary>オフラインで使えますか？</summary><p>はい。レッスン、復習、ストーリーはスマホの中で動きます。インターネットが必要なのは、使う場合の同期・バックアップだけです。</p></details><details><summary>スロベニア語を少し知っている必要はありますか？</summary><p>いいえ。Bloomko Heritageは最初のあいさつから始まり、A1まで進みます。</p></details><details><summary>すでに少し知っています。最初から始めるのですか？</summary><p>いいえ。まだ始めていないレベルを開くと、短いレベル確認テストが知らない単語が出てくる場所を見つけ、知っている単語をスキップします。文法レッスンは、そのまま取り組めます。</p></details><details><summary>文法問題を間違えたら？</summary><p>理由が表示されます。また答える前に「ルール」を押すと、説明を開き、そのまま問題に戻れます。</p></details></div>
     </div>
   </section>
 
